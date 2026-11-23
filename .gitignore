@@ -1,0 +1,31 @@
+# IDE (patterns without a leading slash match in every subfolder)
+.idea/
+.vscode/
+*.iml
+
+# Python
+__pycache__/
+*.py[cod]
+.ipynb_checkpoints/
+venv/
+.venv/
+
+# Operating system
+Thumbs.db
+desktop.ini
+.DS_Store
+
+# Data: all pickle files are ignored except the shared defect-pattern dataset
+*.pkl
+!data/WM-811k Wafermap/LSWMD_patterns.pkl
+*.tmp
+
+# Model weights and large arrays (deep learning)
+# *.npy
+# *.npz
+# *.pt
+# *.pth
+# *.h5
+
+# Secrets
+.env
