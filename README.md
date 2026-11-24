@@ -41,13 +41,13 @@ Recognise the type of defect pattern on a wafer: Center, Donut, Edge-Loc, Edge-R
 
 Compare several classification models with different settings and choose the best one. Show which defect types are easy to recognise and which get confused with each other, with special attention to the rare classes (Near-full has only about 140 wafers).
 
-### Eneko – Defect pattern clustering
+### Ruben – Defect pattern clustering
 
 Group the defective wafers into clusters without using their labels, then check how well the clusters match the real defect types. This shows whether defect patterns form natural groups that a system could discover on its own, which matters because most wafer maps in a real fab are never labelled.
 
 Compare several clustering methods and settings, and show which defect types separate easily and which mix together (for example Loc with Edge-Loc, or Center with Donut).
 
-### Ruben – Deep learning: learned representations of wafer maps
+### Eneko – Deep learning: learned representations of wafer maps
 
 Let a neural network learn its own description of each wafer map instead of using the features designed by people. An autoencoder compresses each map into a short vector (an embedding) and learns to rebuild the map from it. It needs no labels, so it can also learn from the many wafers that were never labelled.
 
