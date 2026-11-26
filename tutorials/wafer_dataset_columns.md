@@ -1,9 +1,9 @@
-### WM-811K cleaned dataset: column reference
+﻿### WM-811K cleaned dataset: column reference
 
 This document describes every column in the two cleaned wafer files:
 
-- `LSWMD_labeled.pkl` – 169,681 wafers, all 8 defect types plus normal wafers (`none`)
-- `LSWMD_patterns.pkl` – 25,411 wafers, only the 8 defect types
+- `LSWMD_labeled.pkl` â€“ 169,681 wafers, all 8 defect types plus normal wafers (`none`)
+- `LSWMD_patterns.pkl` â€“ 25,411 wafers, only the 8 defect types
 
 Both files have exactly the same columns. Each row is one wafer.
 
@@ -19,7 +19,7 @@ Used only to identify and trace wafers. **Never used as model inputs.**
 | ------------ | ---------------------------------------------------------------------------------------------------------------------------------------------------------------------------------- |
 | `origIndex`  | Row number of this wafer in the original `LSWMD.pkl` file. Lets us trace any wafer back to the raw data.                                                                           |
 | `lotName`    | Name of the production lot, e.g. `lot1234`. A lot is a batch of up to 25 wafers processed together on the same machines at the same time, so wafers from one lot are very similar. |
-| `waferIndex` | Position of the wafer within its lot (1–25).                                                                                                                                       |
+| `waferIndex` | Position of the wafer within its lot (1â€“25).                                                                                                                                       |
 | `mapHash`    | A short fingerprint of the wafer map. Two wafers with identical maps have identical hashes. It was used to find and remove duplicated wafers during cleaning.                      |
 
 ---
@@ -52,7 +52,7 @@ What the 8 patterns look like:
 
 | Column | Meaning                                                                                                                                                                                                                                                                                                                                                                                                                |
 | ------ | ---------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------- |
-| `fold` | Number 0–4 that assigns the wafer to one of 5 equal parts of the data. **Fold 0 is the final test set** and is used only once, at the very end. **Folds 1–4 are used for training and for choosing model settings** (cross-validation). All wafers from one lot are always in the same fold, so a model is always tested on lots it has never seen. Each defect type is spread as evenly as possible over the 5 folds. |
+| `fold` | Number 0â€“4 that assigns the wafer to one of 5 equal parts of the data. **Fold 0 is the final test set** and is used only once, at the very end. **Folds 1â€“4 are used for training and for choosing model settings** (cross-validation). All wafers from one lot are always in the same fold, so a model is always tested on lots it has never seen. Each defect type is spread as evenly as possible over the 5 folds. |
 
 ---
 
@@ -60,9 +60,9 @@ What the 8 patterns look like:
 
 | Column     | Meaning                                                                                                                                                                                                                                                              |
 | ---------- | -------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------- |
-| `waferMap` | The wafer map itself: a 2-D grid of numbers, one number per position. `0` = no die (area outside the round wafer), `1` = good die, `2` = defective die. Maps have different sizes, from 15×15 to about 212×204, because different products have different die sizes. |
+| `waferMap` | The wafer map itself: a 2-D grid of numbers, one number per position. `0` = no die (area outside the round wafer), `1` = good die, `2` = defective die. Maps have different sizes, from 15Ă—15 to about 212Ă—204, because different products have different die sizes. |
 
-Because the maps have different sizes, they cannot be used directly by classical machine learning models. All columns in groups 6–9 are numbers computed from this map that describe it in a fixed-length form.
+Because the maps have different sizes, they cannot be used directly by classical machine learning models. All columns in groups 6â€“9 are numbers computed from this map that describe it in a fixed-length form.
 
 ---
 
@@ -82,15 +82,15 @@ Simple facts about each map. Useful for understanding the data. **Not part of th
 
 ### 6. Density features (13 columns): *where* the defects are
 
-The map is divided into a 5×5 grid that scales with the map size, so every wafer gets the same regions. From this grid 13 regions are taken: 4 strips along the edges and 9 blocks in the middle.
+The map is divided into a 5Ă—5 grid that scales with the map size, so every wafer gets the same regions. From this grid 13 regions are taken: 4 strips along the edges and 9 blocks in the middle.
 
 ```
               dens_top
-        ┌─────────────────────┐
-        │  r1c1   r1c2   r1c3 │
-dens_   │  r2c1   r2c2   r2c3 │   dens_
-left    │  r3c1   r3c2   r3c3 │   right
-        └─────────────────────┘
+        â”Śâ”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”
+        â”‚  r1c1   r1c2   r1c3 â”‚
+dens_   â”‚  r2c1   r2c2   r2c3 â”‚   dens_
+left    â”‚  r3c1   r3c2   r3c3 â”‚   right
+        â””â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”
              dens_bottom
 ```
 
@@ -99,7 +99,7 @@ Each value is the **share of defective dies in that region**: defective dies div
 | Columns                                              | Region                                                                                                                  |
 | ---------------------------------------------------- | ----------------------------------------------------------------------------------------------------------------------- |
 | `dens_top`, `dens_bottom`, `dens_left`, `dens_right` | The 4 edge strips, each one fifth of the map wide. The corners belong to two strips at once.                            |
-| `dens_inner_r1c1` … `dens_inner_r3c3`                | The 9 inner blocks, named by row (`r1`–`r3`) and column (`c1`–`c3`). `dens_inner_r2c2` is the very centre of the wafer. |
+| `dens_inner_r1c1` â€¦ `dens_inner_r3c3`                | The 9 inner blocks, named by row (`r1`â€“`r3`) and column (`c1`â€“`c3`). `dens_inner_r2c2` is the very centre of the wafer. |
 
 Example: a `Center` wafer has a high `dens_inner_r2c2`; an `Edge-Ring` wafer has high values in the 4 edge strips and low values inside.
 
@@ -107,17 +107,17 @@ Example: a `Center` wafer has a high `dens_inner_r2c2`; an `Edge-Ring` wafer has
 
 ### 7. Radon features (40 columns): *shape* and *direction* of the defects
 
-These features come from the **Radon transform**. The idea is similar to a CT scan: straight lines (rays) are passed through the wafer, and for every ray we count how many defective dies it crosses. This is done for many ray positions and for many angles (0° to 180°).
+These features come from the **Radon transform**. The idea is similar to a CT scan: straight lines (rays) are passed through the wafer, and for every ray we count how many defective dies it crosses. This is done for many ray positions and for many angles (0Â° to 180Â°).
 
 The ray position is described by a number from **01 to 20**:
-`01` = a ray touching one edge of the wafer, `10`–`11` = a ray through the centre, `20` = a ray touching the opposite edge.
+`01` = a ray touching one edge of the wafer, `10`â€“`11` = a ray through the centre, `20` = a ray touching the opposite edge.
 
 For each of the 20 positions the ray is rotated through all angles, giving many counts. Two numbers are kept:
 
 | Columns                           | Meaning                                                                                                                                                                                                                                                                                                                       |
 | --------------------------------- | ----------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------- |
-| `radon_mean_01` … `radon_mean_20` | The **average** number of defects on a ray at this position. Shows *where* the defects lie: a peak in the middle positions means defects in the centre, peaks at both ends mean a ring at the edge.                                                                                                                           |
-| `radon_std_01` … `radon_std_20`   | The **standard deviation** of the counts when the ray is rotated. Shows *whether the pattern has a direction*. A line (`Scratch`) gives many defects when the ray runs along it and almost none when it crosses it, so the value is high. Round shapes (`Center`, rings) look the same from every angle, so the value is low. |
+| `radon_mean_01` â€¦ `radon_mean_20` | The **average** number of defects on a ray at this position. Shows *where* the defects lie: a peak in the middle positions means defects in the centre, peaks at both ends mean a ring at the edge.                                                                                                                           |
+| `radon_std_01` â€¦ `radon_std_20`   | The **standard deviation** of the counts when the ray is rotated. Shows *whether the pattern has a direction*. A line (`Scratch`) gives many defects when the ray runs along it and almost none when it crosses it, so the value is high. Round shapes (`Center`, rings) look the same from every angle, so the value is low. |
 
 Both profiles are divided by the size of the map, so wafers of different sizes are comparable.
 
@@ -162,4 +162,4 @@ Added on top of the standard feature set from the literature.
 | `FEATURES_59` | groups 6 + 7 + 8 (standard set from Wu et al., 2015) | 59    |
 | `FEATURES_61` | `FEATURES_59` + group 9                              | 61    |
 
-Both lists are defined in `code/data_preprocessing/wafer_features.py` and can be imported from there. Groups 1–5 are **not** model inputs.
+Both lists are defined in `code/data_preprocessing/wafer_features_extraction.py` and can be imported from there. Groups 1â€“5 are **not** model inputs.
