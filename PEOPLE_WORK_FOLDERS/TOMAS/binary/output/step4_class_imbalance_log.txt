@@ -1,0 +1,53 @@
+
+===== run started 2026-11-29 21:32 =====
+Training wafers (folds 1-4): 135,869, features: 61, defect share: 15.1%
+
+[21:33] Gradient Boosting | none: 6 settings x 4 folds ...
+    best: learning_rate=0.02, max_leaf_nodes=63  PR AUC 0.9843 (+/- 0.0014)  F2@0.5 0.927  best threshold 0.159  [4.2 min, saved]
+[21:37] Gradient Boosting | class weights: 6 settings x 4 folds ...
+    best: learning_rate=0.1, max_leaf_nodes=63  PR AUC 0.9833 (+/- 0.0012)  F2@0.5 0.942  best threshold 0.402  [1.9 min, saved]
+[21:39] Gradient Boosting | undersampling: 6 settings x 4 folds ...
+    best: learning_rate=0.1, max_leaf_nodes=63  PR AUC 0.9820 (+/- 0.0013)  F2@0.5 0.940  best threshold 0.563  [1.3 min, saved]
+[21:40] Gradient Boosting | SMOTE: 6 settings x 4 folds ...
+    best: learning_rate=0.05, max_leaf_nodes=127  PR AUC 0.9854 (+/- 0.0015)  F2@0.5 0.938  best threshold 0.127  [9.2 min, saved]
+[21:49] Logistic Regression | none: 4 settings x 4 folds ...
+    best: C=10  PR AUC 0.9695 (+/- 0.0018)  F2@0.5 0.896  best threshold 0.150  [0.2 min, saved]
+[21:49] Logistic Regression | class weights: 4 settings x 4 folds ...
+    best: C=100  PR AUC 0.9698 (+/- 0.0018)  F2@0.5 0.923  best threshold 0.507  [0.1 min, saved]
+[21:49] Logistic Regression | undersampling: 4 settings x 4 folds ...
+    best: C=1000  PR AUC 0.9696 (+/- 0.0019)  F2@0.5 0.922  best threshold 0.516  [0.1 min, saved]
+[21:50] Logistic Regression | SMOTE: 4 settings x 4 folds ...
+    best: C=1  PR AUC 0.9697 (+/- 0.0018)  F2@0.5 0.922  best threshold 0.488  [0.5 min, saved]
+
+Cross-validation results, mean of 4 folds (@0.5 = default threshold; @best = best-F2 threshold on out-of-fold scores, optimistic):
+              model      strategy                          best settings  PR_AUC  PR_AUC_std  F2@0.5  recall@0.5  precision@0.5  best threshold  F2@best  recall@best  precision@best  minutes
+  Gradient Boosting          none  learning_rate=0.02, max_leaf_nodes=63  0.9843      0.0014  0.9269      0.9188         0.9612          0.1592   0.9451       0.9597          0.8911   4.2001
+  Gradient Boosting class weights   learning_rate=0.1, max_leaf_nodes=63  0.9833      0.0012  0.9422      0.9527         0.9026          0.4022   0.9434       0.9607          0.8801   1.8786
+  Gradient Boosting undersampling   learning_rate=0.1, max_leaf_nodes=63  0.9820      0.0013  0.9401      0.9627         0.8595          0.5626   0.9408       0.9594          0.8730   1.2776
+  Gradient Boosting         SMOTE learning_rate=0.05, max_leaf_nodes=127  0.9854      0.0015  0.9378      0.9366         0.9425          0.1272   0.9459       0.9607          0.8909   9.2366
+Logistic Regression          none                                   C=10  0.9695      0.0018  0.8956      0.8820         0.9541          0.1498   0.9223       0.9432          0.8470   0.1939
+Logistic Regression class weights                                  C=100  0.9698      0.0018  0.9226      0.9442         0.8453          0.5070   0.9228       0.9438          0.8475   0.1497
+Logistic Regression undersampling                                 C=1000  0.9696      0.0019  0.9222      0.9443         0.8433          0.5162   0.9224       0.9427          0.8494   0.0690
+Logistic Regression         SMOTE                                    C=1  0.9697      0.0018  0.9223      0.9417         0.8521          0.4884   0.9224       0.9432          0.8479   0.5240
+
+Paired difference to 'none' on the same folds (positive = strategy better):
+              model      strategy  dPR_AUC mean  dPR_AUC min  dPR_AUC max folds better  dF2@0.5  drecall@0.5  dprecision@0.5
+  Gradient Boosting class weights       -0.0010      -0.0014      -0.0006          0/4   0.0153       0.0340         -0.0585
+  Gradient Boosting undersampling       -0.0023      -0.0024      -0.0021          0/4   0.0132       0.0440         -0.1017
+  Gradient Boosting         SMOTE        0.0011       0.0005       0.0019          4/4   0.0108       0.0178         -0.0187
+Logistic Regression class weights        0.0003      -0.0003       0.0007          3/4   0.0271       0.0622         -0.1088
+Logistic Regression undersampling        0.0000      -0.0008       0.0006          2/4   0.0267       0.0623         -0.1108
+Logistic Regression         SMOTE        0.0001      -0.0002       0.0004          2/4   0.0267       0.0597         -0.1020
+
+Out-of-fold metrics at threshold 0.5:
+                                        F2  recall  precision  specificity  G-mean    MCC  accuracy  PR_AUC  ROC_AUC     TP    FN    FP      TN
+Gradient Boosting | none             0.927   0.919      0.961        0.993   0.955  0.929     0.982   0.984    0.996  18898  1671   763  114537
+Gradient Boosting | class weights    0.942   0.953      0.903        0.982   0.967  0.914     0.977   0.983    0.995  19596   973  2113  113187
+Gradient Boosting | undersampling    0.940   0.963      0.860        0.972   0.967  0.893     0.971   0.982    0.995  19803   766  3236  112064
+Gradient Boosting | SMOTE            0.938   0.937      0.943        0.990   0.963  0.929     0.982   0.985    0.996  19265  1304  1174  114126
+Logistic Regression | none           0.896   0.882      0.954        0.992   0.936  0.903     0.976   0.969    0.990  18144  2425   873  114427
+Logistic Regression | class weights  0.923   0.944      0.845        0.969   0.957  0.873     0.965   0.970    0.991  19421  1148  3554  111746
+Logistic Regression | undersampling  0.922   0.944      0.843        0.969   0.956  0.872     0.965   0.970    0.991  19423  1146  3610  111690
+Logistic Regression | SMOTE          0.922   0.942      0.852        0.971   0.956  0.876     0.966   0.970    0.991  19369  1200  3364  111936
+
+[21:50] saved tables, scores, figure and log to C:\Users\tomas\DANE_komputera\Studia\Semestr_V\Machine Learning\Projekt ML\github\PEOPLE_WORK_FOLDERS\TOMAS\binary\output

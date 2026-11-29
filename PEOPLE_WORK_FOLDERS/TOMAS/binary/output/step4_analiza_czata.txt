@@ -1,0 +1,75 @@
+To, co dostaliśmy, potwierdza naszą hipotezę prawie w całości. Tłumaczę po kolei, prostymi słowami.
+
+### Co zrobiliśmy
+Wzięliśmy dwa modele (Gradient Boosting i regresję logistyczną) i każdy wytrenowaliśmy na 4 sposoby:
+- na prawdziwych danych 85:15 (**none**);
+- z „karą” 5,6 razy większą za przeoczony defekt (**class weights**);
+- po wyrzuceniu części normalnych wafli do proporcji 50:50 (**undersampling**);
+- po dorobieniu sztucznych wafli z defektem do 50:50 (**SMOTE**).
+
+Za każdym razem sprawdzaliśmy model na prawdziwych proporcjach 85:15. Pytanie brzmiało: czy któryś sposób sprawia, że model **naprawdę lepiej odróżnia** wafle z defektem od normalnych, czy tylko **zmienia, jak często mówi „defekt”**?
+
+### Wynik 1: zdolność odróżniania (PR AUC) prawie się nie zmienia
+To lewy panel wykresu i kolumna PR_AUC:
+
+| | none | class weights | undersampling | SMOTE |
+|---|---|---|---|---|
+| Gradient Boosting | 0,9843 | 0,9833 | 0,9820 | 0,9854 |
+| Regresja logistyczna | 0,9695 | 0,9698 | 0,9696 | 0,9697 |
+
+Różnice są na trzecim–czwartym miejscu po przecinku. Dla porównania: różnica między Gradient Boosting a regresją logistyczną to 0,015, czyli wybór modelu ma ok. 10 razy większe znaczenie niż wybór strategii.
+
+**Jak czytać tabelę porównania parami** (`Paired difference to 'none'`): dla każdego foldu liczymy „strategia minus none” na dokładnie tych samych waflach walidacyjnych. Tak odpada wpływ tego, że jeden fold jest łatwiejszy od drugiego.
+- **Gradient Boosting + undersampling**: −0,0023, gorszy w 4 na 4 foldach (0/4 better). Wyrzucenie ok. 70 tys. normalnych wafli kosztuje, bo model traci informację o tym, jak wygląda „normalność”. To samo widzieliśmy w krzywej uczenia.
+- **Gradient Boosting + class weights**: −0,0010, gorszy w 4 na 4. Mały, ale konsekwentny spadek.
+- **Gradient Boosting + SMOTE**: +0,0011, lepszy w 4 na 4 (od +0,0005 do +0,0019). Jedyna strategia, która konsekwentnie pomaga, ale zysk jest malutki, a liczy się ponad 2 razy dłużej (9,2 min kontra 4,2 min).
+- **Regresja logistyczna**: wszystkie różnice ±0,0003, wynik 2–3 na 4. Czysty szum, strategie nic nie zmieniają. To się zgadza z teorią: w regresji logistycznej ważenie klas przesuwa głównie wyraz wolny, czyli całą skalę wyników w górę, a nie kształt granicy.
+
+### Wynik 2: przy progu 0,5 strategie bardzo się różnią
+To środkowy panel (pełne znaczniki) i surowe liczby błędów:
+
+| Gradient Boosting, próg 0,5 | przeoczone defekty (FN) | fałszywe alarmy (FP) |
+|---|---|---|
+| none | 1671 | 763 |
+| class weights | 973 | 2113 |
+| undersampling | 766 | 3236 |
+| SMOTE | 1304 | 1174 |
+
+Undersampling **przepoławia przeoczenia, ale za cenę ponad 4 razy więcej fałszywych alarmów**. Model nie zrobił się mądrzejszy, tylko częściej krzyczy „defekt”. To jest dokładnie przesunięcie progu.
+
+### Wynik 3: po dobraniu progu wszystkie strategie wychodzą prawie tak samo
+To kluczowy dowód hipotezy: puste znaczniki na środkowym panelu i kolumny `@best`.
+
+| Gradient Boosting | F2 przy 0,5 | najlepszy próg | F2 przy najlepszym progu |
+|---|---|---|---|
+| none | 0,927 | 0,159 | **0,945** |
+| class weights | 0,942 | 0,402 | 0,943 |
+| undersampling | 0,940 | 0,563 | 0,941 |
+| SMOTE | 0,938 | 0,127 | **0,946** |
+
+Przy progu 0,5 „none” wygląda najgorzej. Gdy każdej strategii damy jej własny najlepszy próg, „none” ląduje praktycznie na równi z najlepszą. Każda strategia ma po prostu **inny próg optymalny**: none 0,16, wagi 0,40, undersampling 0,56. Balansowanie przesuwa wyniki modelu w górę, więc optymalny próg też idzie w górę.
+
+Na środkowym panelu widać to wprost. Pełne kółka (próg 0,5) są rozrzucone po całym wykresie. Puste kółka (najlepszy próg) zbijają się w jedno miejsce, ok. recall 0,96 i precision 0,87–0,89. U regresji logistycznej kwadraciki leżą wręcz jeden na drugim.
+
+Jedno zaznaczenie: liczby `@best` są trochę optymistyczne, bo próg dobraliśmy na tych samych danych, na których go oceniamy. Porównanie między strategiami jest jednak uczciwe, bo każda dostała tę samą przewagę.
+
+### Wynik 4: krzywe PR (prawy panel)
+Cztery krzywe Gradient Boosting prawie się pokrywają. SMOTE (czerwona) jest minimalnie najwyżej, undersampling (zielona) minimalnie najniżej. Zgadza się to z wynikiem 1. Krzywa pokazuje wszystkie progi naraz, więc strategia może ją tylko podnieść albo opuścić. Strategie przesuwają głównie punkt, w którym na tej krzywej stoimy przy 0,5, a nie samą krzywą.
+
+### Drobne obserwacje
+- **Przedłużona siatka nic nie dała.** Gradient Boosting „none” wybrał learning rate 0,02, znów na brzegu, ale wynik 0,9843 jest identyczny jak w kroku 3. Zysk się wypłaszczył i dalsze przedłużanie nie ma sensu. Lekcja: **brzeg siatki jest ważny tylko wtedy, gdy wynik jeszcze rośnie**. Tu już nie rośnie.
+- **Regresja logistyczna wybiera bardzo różne C (1, 10, 100, 1000), a wynik stoi w miejscu.** C po prostu nie ma znaczenia: przy 136 tys. przykładów i 61 cechach regularyzacja prawie nic nie zmienia, a „zwycięzcę” wybiera szum na czwartym miejscu po przecinku.
+- **SMOTE ma najniższy optymalny próg (0,127), choć dane były 50:50.** To mnie zaskoczyło. Moje przypuszczenie: SMOTE dorabia sztuczne wafle **pomiędzy** istniejącymi defektami, czyli tam, gdzie model i tak jest pewny. Trudne defekty z pogranicza, podobne do normalnych wafli, nie dostają wzmocnienia, więc model nadal daje im niskie wyniki. Wagi klas działają inaczej: równo podbijają każdy defekt, także te trudne. Tego nie sprawdzaliśmy bezpośrednio, więc traktuj to jako hipotezę, a nie wniosek.
+- **Ostrzeżenie `RuntimeWarning: invalid value encountered in cast`** przy regresji logistycznej pochodzi z wewnętrznego zapisu tabeli wyników w scikit-learn. Na wyniki nie wpływa.
+
+### Wniosek do pracy
+> Strategie radzenia sobie z niezbalansowaniem klas zmieniają zdolność rozróżniania klas (PR AUC) najwyżej o ±0,002. Zmieniają za to mocno położenie modelu przy progu 0,5. Po dobraniu progu pod F2 wszystkie strategie dają prawie ten sam wynik (Gradient Boosting: 0,941–0,946). Balansowanie danych działa więc w praktyce jak przesunięcie progu decyzyjnego, a wyrzucanie danych (undersampling) lekko szkodzi.
+
+To jest wniosek oparty na konkretnym eksperymencie, a nie powtórzenie praktyki z innych prac, gdzie balansowanie często robi się „bo tak trzeba”.
+
+### Co dalej
+Do kroku 5 (wybór progu) biorę dwa warianty:
+- **Gradient Boosting „none”**: najprostszy i 2 razy szybszy;
+- **Gradient Boosting + SMOTE**: najwyższy PR AUC, lepszy w 4 na 4 foldach.
+
+Ostateczny wybór między nimi zrobimy w kroku 6, porównując je parami. Jeśli przewaga SMOTE okaże się tak mała jak teraz, za prostszym wariantem przemawia zasada „przy równym wyniku wybierz prostsze”. Regresja logistyczna zostaje jako liniowy punkt odniesienia.
