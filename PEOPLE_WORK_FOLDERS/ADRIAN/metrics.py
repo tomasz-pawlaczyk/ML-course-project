@@ -12,7 +12,7 @@ def summarize_results(results):
     for metric in SCORING:
         scores = results[f"test_{metric}"]
 
-        summary[f"{metric}_mean"] = scores.mean()
-        summary[f"{metric}_std"] = scores.std()
+        summary[f"{metric}_mean"] = float(f"{scores.mean():.4f}")
+        summary[f"{metric}_std"] = float(f"{scores.std():.4f}")
 
     return summary
