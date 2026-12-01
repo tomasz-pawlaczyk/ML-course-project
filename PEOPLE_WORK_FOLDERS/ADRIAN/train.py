@@ -3,12 +3,12 @@ from sklearn.model_selection import cross_validate
 from metrics import SCORING, summarize_results
 
 
-def cross_validation(model, X_train, y_train, cv):
+def evaluate_cv(model, split):
     results = cross_validate(
         model,
-        X_train,
-        y_train,
-        cv=cv,
+        split.X_train,
+        split.y_train,
+        cv=split.cv,
         scoring=SCORING,
         error_score="raise"
     )

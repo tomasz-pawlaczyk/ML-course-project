@@ -10,7 +10,7 @@ TRAIN_DIR = Path(__file__).resolve().parents[1]
 sys.path.insert(0, str(ROOT / "code" / "data_preprocessing"))
 sys.path.insert(0, str(TRAIN_DIR))
 
-from train import cross_validation
+from train import evaluate_cv
 from wafer_load_and_scale import load_split, make_pipeline
 
 
@@ -25,7 +25,7 @@ def main():
     for name, dummy in models.items():
 
         model = make_pipeline(dummy, scaler=None)
-        results = cross_validation(model, split.X_train, split.y_train, split.cv)
+        results = evaluate_cv(model, split)
 
         print("\n", name)
         pprint(results)
