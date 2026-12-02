@@ -1,0 +1,30 @@
+{
+  "image_size": 128,
+  "pixel_categories": {
+    "0": "background",
+    "1": "good_die",
+    "2": "defective_die"
+  },
+  "preprocessing": "downsize_only_nearest_then_centered_zero_padding",
+  "latent_dim": 64,
+  "batch_size": 32,
+  "epochs": 5,
+  "learning_rate": 0.001,
+  "seed": 42,
+  "training_order": "fixed_numpy_permutation_reused_each_epoch",
+  "train_folds": [
+    1,
+    2,
+    3
+  ],
+  "validation_fold": 4,
+  "reserved_test_fold": 0,
+  "pixel_class_weights": [
+    0.7743064165115356,
+    2.5105056762695312,
+    6.115769863128662
+  ],
+  "checkpoint": "final_epoch_5",
+  "tensorflow_version": "2.20.0",
+  "keras_version": "3.15.1"
+}
