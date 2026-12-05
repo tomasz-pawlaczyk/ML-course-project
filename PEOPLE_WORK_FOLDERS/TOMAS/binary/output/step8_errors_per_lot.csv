@@ -1,0 +1,2148 @@
+lotName,wafers,errors,missed,false_alarms,labels
+lot18041,19,17,17,0,Edge-Ring 19
+lot44793,25,7,1,6,"none 17, Edge-Ring 7, Scratch 1"
+lot44807,25,5,4,1,"none 15, Edge-Ring 8, Random 1, Edge-Loc 1"
+lot46104,25,5,0,5,"Random 18, none 6, Center 1"
+lot46110,25,5,1,4,"none 22, Center 2, Loc 1"
+lot45630,23,5,0,5,"Center 14, none 6, Edge-Loc 3"
+lot45531,25,5,2,3,"none 20, Center 4, Edge-Loc 1"
+lot44779,25,5,4,1,"none 21, Edge-Ring 4"
+lot15356,25,5,0,5,none 25
+lot45340,25,4,1,3,"none 23, Edge-Loc 1, Loc 1"
+lot45628,25,4,1,3,"Center 16, none 8, Edge-Loc 1"
+lot13021,15,4,4,0,Edge-Ring 15
+lot45308,25,4,0,4,"none 18, Edge-Loc 7"
+lot45520,25,4,0,4,"none 24, Edge-Loc 1"
+lot42709,25,4,3,1,"none 22, Loc 1, Edge-Loc 1, Center 1"
+lot15679,25,4,0,4,"none 24, Scratch 1"
+lot42373,25,4,1,3,"none 21, Loc 2, Edge-Loc 1, Center 1"
+lot41111,20,4,1,3,"none 19, Scratch 1"
+lot45640,23,4,1,3,"Loc 10, none 8, Center 5"
+lot47509,25,3,2,1,"none 18, Edge-Ring 3, Edge-Loc 2, Loc 2"
+lot47506,25,3,0,3,"none 16, Edge-Loc 4, Loc 3, Edge-Ring 2"
+lot45283,25,3,2,1,"none 21, Edge-Loc 3, Center 1"
+lot45624,23,3,1,2,"Center 19, none 2, Loc 1, Edge-Loc 1"
+lot43589,25,3,3,0,"none 20, Edge-Loc 3, Loc 1, Center 1"
+lot1290,22,3,3,0,"none 18, Scratch 4"
+lot45493,25,3,1,2,"none 20, Edge-Loc 2, Center 2, Loc 1"
+lot42040,25,3,0,3,none 25
+lot42364,25,3,0,3,"none 22, Center 2, Loc 1"
+lot42699,25,3,0,3,"none 23, Scratch 1, Loc 1"
+lot15694,18,3,0,3,"none 17, Edge-Loc 1"
+lot40409,12,3,0,3,"none 11, Loc 1"
+lot15354,24,3,0,3,none 24
+lot44179,25,3,0,3,"none 23, Near-full 1, Edge-Loc 1"
+lot43679,25,3,1,2,"none 22, Edge-Loc 3"
+lot43578,25,3,3,0,"none 15, Edge-Loc 6, Loc 3, Random 1"
+lot43701,25,3,0,3,"none 24, Edge-Loc 1"
+lot43570,25,3,1,2,"none 22, Loc 2, Random 1"
+lot46679,25,3,0,3,"none 23, Loc 1, Edge-Loc 1"
+lot45785,25,3,0,3,"none 23, Loc 2"
+lot45754,25,3,1,2,"none 23, Edge-Loc 2"
+lot45890,25,3,0,3,"none 22, Edge-Loc 2, Scratch 1"
+lot46784,25,3,0,3,"none 23, Scratch 1, Edge-Loc 1"
+lot45687,25,3,3,0,"none 22, Scratch 1, Random 1, Edge-Loc 1"
+lot45642,25,3,0,3,"Center 17, none 6, Loc 2"
+lot42720,24,3,1,2,"none 20, Loc 2, Edge-Loc 1, Scratch 1"
+lot15437,24,3,3,0,"none 20, Scratch 3, Near-full 1"
+lot40394,11,3,0,3,"none 10, Center 1"
+lot47505,25,2,0,2,"none 19, Edge-Ring 4, Edge-Loc 2"
+lot47391,25,2,1,1,"none 21, Scratch 2, Edge-Loc 2"
+lot47379,25,2,0,2,none 25
+lot47504,25,2,0,2,"none 20, Edge-Ring 2, Edge-Loc 2, Loc 1"
+lot47482,25,2,0,2,"none 22, Center 1, Loc 1, Edge-Loc 1"
+lot47368,25,2,0,2,none 25
+lot45649,23,2,1,1,"none 19, Center 2, Loc 2"
+lot45739,25,2,0,2,"none 21, Edge-Loc 4"
+lot45710,25,2,1,1,"none 23, Edge-Loc 2"
+lot45695,25,2,0,2,none 25
+lot45893,25,2,1,1,"none 20, Edge-Loc 3, Donut 2"
+lot45899,25,2,1,1,"none 20, Edge-Loc 2, Center 1, Loc 1, Scratch 1"
+lot45886,25,2,0,2,"none 24, Loc 1"
+lot45882,25,2,1,1,"none 21, Edge-Loc 3, Scratch 1"
+lot45911,25,2,0,2,"none 24, Edge-Loc 1"
+lot45951,25,2,0,2,none 25
+lot46295,25,2,1,1,"none 24, Edge-Loc 1"
+lot46274,25,2,0,2,none 25
+lot46112,25,2,1,1,"none 23, Loc 2"
+lot46142,25,2,0,2,none 25
+lot46106,25,2,1,1,"none 21, Loc 3, Scratch 1"
+lot46082,25,2,0,2,"none 19, Edge-Ring 3, Edge-Loc 3"
+lot46831,25,2,0,2,"none 23, Edge-Loc 2"
+lot46812,25,2,0,2,"none 24, Edge-Ring 1"
+lot46565,25,2,1,1,"none 24, Scratch 1"
+lot46778,25,2,0,2,"none 24, Loc 1"
+lot46534,25,2,1,1,"none 24, Loc 1"
+lot46303,25,2,0,2,"none 24, Loc 1"
+lot47361,25,2,0,2,none 25
+lot47339,25,2,1,1,"none 24, Loc 1"
+lot47298,25,2,0,2,none 25
+lot47226,25,2,0,2,"none 24, Center 1"
+lot47134,25,2,0,2,"none 24, Scratch 1"
+lot47040,25,2,1,1,"none 24, Loc 1"
+lot47036,25,2,1,1,"none 23, Edge-Loc 1, Loc 1"
+lot47016,25,2,0,2,none 25
+lot46931,25,2,0,2,"none 24, Edge-Loc 1"
+lot46896,25,2,0,2,"none 24, Loc 1"
+lot47530,25,2,0,2,"none 24, Edge-Ring 1"
+lot47524,25,2,1,1,"none 22, Edge-Loc 1, Edge-Ring 1, Scratch 1"
+lot47532,25,2,0,2,"none 19, Edge-Ring 3, Edge-Loc 3"
+lot45285,25,2,1,1,"none 23, Edge-Loc 1, Loc 1"
+lot45241,25,2,0,2,"none 21, Loc 3, Edge-Loc 1"
+lot44826,25,2,1,1,"none 23, Scratch 2"
+lot45349,25,2,1,1,"none 24, Center 1"
+lot45333,25,2,0,2,"none 21, Edge-Loc 3, Center 1"
+lot45427,25,2,1,1,"none 22, Random 1, Edge-Loc 1, Center 1"
+lot44100,25,2,0,2,"none 24, Scratch 1"
+lot44639,25,2,1,1,"none 23, Edge-Loc 1, Scratch 1"
+lot44640,25,2,0,2,"none 24, Center 1"
+lot44363,22,2,1,1,"none 20, Edge-Loc 2"
+lot44347,21,2,0,2,"none 20, Random 1"
+lot44332,21,2,0,2,"none 20, Loc 1"
+lot44289,25,2,1,1,"none 23, Loc 1, Edge-Ring 1"
+lot15087,23,2,0,2,"none 22, Random 1"
+lot43775,25,2,2,0,"none 23, Loc 1, Edge-Loc 1"
+lot43797,25,2,2,0,"none 23, Center 1, Edge-Loc 1"
+lot45276,25,2,1,1,"none 24, Loc 1"
+lot45387,25,2,0,2,"none 24, Edge-Loc 1"
+lot45382,25,2,0,2,"none 22, Edge-Loc 2, Scratch 1"
+lot45390,24,2,0,2,"none 21, Loc 2, Edge-Loc 1"
+lot1388,17,2,1,1,"Loc 9, none 7, Edge-Loc 1"
+lot45491,25,2,0,2,none 25
+lot45500,25,2,2,0,"none 23, Loc 1, Edge-Loc 1"
+lot45532,25,2,0,2,"none 22, Center 3"
+lot45526,25,2,0,2,"none 24, Edge-Loc 1"
+lot45534,25,2,1,1,"none 23, Scratch 1, Center 1"
+lot45539,25,2,2,0,"none 18, Center 5, Edge-Loc 1, Scratch 1"
+lot45612,25,2,2,0,"none 19, Edge-Ring 5, Edge-Loc 1"
+lot45601,25,2,0,2,none 25
+lot43436,23,2,0,2,none 23
+lot43498,25,2,1,1,"none 24, Loc 1"
+lot43540,25,2,1,1,"none 22, Loc 2, Near-full 1"
+lot43534,25,2,1,1,"none 24, Loc 1"
+lot43542,25,2,2,0,"none 23, Loc 1, Edge-Loc 1"
+lot43548,25,2,2,0,"none 14, Edge-Loc 9, Center 1, Random 1"
+lot43662,25,2,1,1,"none 23, Edge-Loc 1, Loc 1"
+lot43594,25,2,2,0,"none 21, Edge-Loc 2, Loc 1, Scratch 1"
+lot43706,25,2,0,2,none 25
+lot44039,25,2,2,0,"none 22, Scratch 2, Loc 1"
+lot44012,25,2,0,2,"none 21, Edge-Ring 2, Loc 1, Center 1"
+lot43835,25,2,1,1,"none 24, Loc 1"
+lot43806,25,2,2,0,"none 23, Loc 2"
+lot42631,25,2,2,0,"none 23, Loc 2"
+lot42402,25,2,2,0,"none 17, Edge-Loc 7, Edge-Ring 1"
+lot42471,25,2,1,1,"none 24, Loc 1"
+lot15474,23,2,1,1,"none 21, Random 1, Scratch 1"
+lot42343,25,2,0,2,"none 23, Loc 1, Donut 1"
+lot42372,25,2,1,1,"none 22, Loc 2, Donut 1"
+lot42391,25,2,1,1,"none 24, Loc 1"
+lot42265,24,2,0,2,"none 20, Loc 2, Center 1, Donut 1"
+lot15376,24,2,0,2,"none 23, Loc 1"
+lot42315,12,2,0,2,none 12
+lot42310,13,2,2,0,"none 10, Loc 2, Near-full 1"
+lot42191,25,2,1,1,"none 22, Scratch 2, Edge-Ring 1"
+lot42202,25,2,0,2,"none 19, Loc 3, Donut 2, Edge-Loc 1"
+lot42223,25,2,0,2,none 25
+lot42148,25,2,0,2,"none 20, Center 5"
+lot42519,25,2,1,1,"none 23, Center 1, Edge-Loc 1"
+lot42702,25,2,1,1,"none 22, Scratch 1, Loc 1, Edge-Loc 1"
+lot42959,22,2,0,2,"none 21, Edge-Loc 1"
+lot42769,25,2,1,1,"none 23, Center 1, Loc 1"
+lot15678,21,2,0,2,"none 17, Loc 2, Scratch 1, Edge-Loc 1"
+lot42013,25,2,0,2,"none 22, Loc 2, Edge-Loc 1"
+lot42143,25,2,1,1,"none 24, Scratch 1"
+lot42126,25,2,2,0,"none 22, Edge-Loc 1, Loc 1, Scratch 1"
+lot41054,20,2,1,1,"none 17, Edge-Loc 2, Scratch 1"
+lot15635,22,2,0,2,"none 21, Random 1"
+lot15631,8,2,0,2,"none 7, Random 1"
+lot41146,22,2,0,2,none 22
+lot40981,21,2,0,2,"none 20, Loc 1"
+lot40916,25,2,0,2,none 25
+lot40865,24,2,0,2,"none 22, Scratch 1, Loc 1"
+lot40864,25,2,1,1,"none 23, Loc 1, Edge-Loc 1"
+lot40827,24,2,0,2,"none 23, Edge-Loc 1"
+lot41039,21,2,0,2,none 21
+lot41027,25,2,0,2,"none 24, Edge-Loc 1"
+lot41017,24,2,0,2,none 24
+lot40793,22,2,1,1,"none 21, Scratch 1"
+lot40795,21,2,1,1,"none 20, Edge-Loc 1"
+lot40809,24,2,1,1,"none 22, Loc 2"
+lot40767,22,2,0,2,"none 19, Random 1, Edge-Loc 1, Loc 1"
+lot40609,10,2,1,1,"none 9, Loc 1"
+lot40559,10,2,1,1,"none 8, Edge-Loc 1, Loc 1"
+lot40677,23,2,0,2,none 23
+lot40707,18,2,0,2,none 18
+lot40452,11,2,0,2,none 11
+lot40481,12,2,1,1,"none 11, Loc 1"
+lot40344,12,2,1,1,"none 11, Center 1"
+lot40387,7,2,1,1,"none 6, Scratch 1"
+lot40338,24,2,0,2,"none 21, Center 2, Edge-Loc 1"
+lot285,22,2,0,2,"none 21, Edge-Loc 1"
+lot222,23,2,0,2,none 23
+lot102,20,2,1,1,"none 18, Scratch 1, Edge-Loc 1"
+lot37492,2,1,1,0,"Loc 1, Edge-Loc 1"
+lot42806,25,1,0,1,none 25
+lot42266,19,1,1,0,"none 17, Scratch 1, Edge-Loc 1"
+lot40542,7,1,0,1,none 7
+lot42618,25,1,0,1,"none 21, Loc 2, Random 1, Scratch 1"
+lot41028,23,1,0,1,none 23
+lot40535,5,1,0,1,none 5
+lot247,23,1,0,1,none 23
+lot42258,21,1,1,0,"none 16, Edge-Loc 3, Loc 2"
+lot41021,25,1,0,1,none 25
+lot246,23,1,0,1,none 23
+lot40520,12,1,1,0,"none 9, Loc 2, Edge-Loc 1"
+lot40515,6,1,0,1,none 6
+lot42247,22,1,0,1,"none 19, Donut 2, Edge-Loc 1"
+lot40510,6,1,1,0,"none 5, Loc 1"
+lot43034,22,1,0,1,none 22
+lot42612,25,1,0,1,"none 24, Edge-Loc 1"
+lot99,20,1,0,1,none 20
+lot42232,25,1,1,0,"none 18, Loc 4, Edge-Loc 2, Center 1"
+lot40704,22,1,0,1,"none 21, Loc 1"
+lot42229,25,1,0,1,"none 20, Loc 2, Edge-Loc 2, Donut 1"
+lot95,22,1,0,1,none 22
+lot40692,18,1,0,1,"none 17, Scratch 1"
+lot42227,24,1,0,1,"none 19, Loc 4, Edge-Loc 1"
+lot40686,25,1,0,1,none 25
+lot42428,25,1,0,1,none 25
+lot20935,1,1,1,0,Scratch 1
+lot43209,19,1,0,1,"none 18, Edge-Loc 1"
+lot42206,25,1,0,1,"none 24, Edge-Loc 1"
+lot42961,23,1,0,1,none 23
+lot42194,25,1,0,1,"none 21, Loc 2, Center 1, Edge-Ring 1"
+lot41141,21,1,1,0,"none 19, Loc 1, Edge-Loc 1"
+lot41137,23,1,1,0,"none 22, Loc 1"
+lot40605,8,1,1,0,"none 6, Loc 2"
+lot41135,21,1,1,0,"none 17, Loc 3, Center 1"
+lot41129,21,1,0,1,none 21
+lot41124,22,1,1,0,"none 21, Scratch 1"
+lot41123,20,1,0,1,"none 18, Loc 1, Random 1"
+lot40783,24,1,1,0,"none 22, Center 2"
+lot42958,21,1,0,1,"none 20, Edge-Loc 1"
+lot41104,17,1,1,0,"none 14, Loc 1, Edge-Loc 1, Random 1"
+lot42847,25,1,0,1,"none 23, Edge-Loc 2"
+lot40766,23,1,0,1,"none 22, Center 1"
+lot40765,22,1,0,1,"none 19, Loc 1, Edge-Loc 1, Edge-Ring 1"
+lot42844,25,1,0,1,"none 23, Edge-Ring 1, Center 1"
+lot42771,25,1,0,1,none 25
+lot17691,1,1,1,0,Scratch 1
+lot42596,25,1,0,1,none 25
+lot42836,25,1,0,1,"none 24, Edge-Loc 1"
+lot43064,22,1,0,1,"none 20, Edge-Loc 2"
+lot42750,25,1,1,0,"none 23, Scratch 2"
+lot43,22,1,0,1,none 22
+lot42742,25,1,0,1,none 25
+lot40706,21,1,0,1,"none 20, Loc 1"
+lot42998,21,1,0,1,"none 17, Edge-Loc 2, Center 1, Near-full 1"
+lot22041,1,1,1,0,Scratch 1
+lot42560,25,1,0,1,none 25
+lot42556,25,1,0,1,none 25
+lot42553,25,1,0,1,none 25
+lot42309,16,1,0,1,"none 15, Loc 1"
+lot42545,25,1,1,0,"none 24, Loc 1"
+lot42543,25,1,1,0,"none 24, Center 1"
+lot18274,1,1,1,0,Loc 1
+lot42726,25,1,0,1,"none 24, Center 1"
+lot42687,25,1,0,1,"none 24, Loc 1"
+lot42681,25,1,0,1,"none 24, Edge-Loc 1"
+lot42680,25,1,0,1,"none 23, Donut 1, Edge-Loc 1"
+lot42817,25,1,0,1,none 25
+lot43019,21,1,0,1,none 21
+lot42671,25,1,0,1,none 25
+lot26626,16,1,0,1,"none 15, Edge-Ring 1"
+lot42367,24,1,0,1,"none 16, Donut 4, Loc 3, Edge-Loc 1"
+lot42362,24,1,0,1,none 24
+lot42361,25,1,0,1,"none 17, Loc 8"
+lot40902,20,1,0,1,"none 18, Edge-Loc 2"
+lot42667,25,1,0,1,none 25
+lot42018,25,1,0,1,none 25
+lot40879,24,1,0,1,"none 23, Edge-Loc 1"
+lot40343,6,1,1,0,"none 5, Edge-Loc 1"
+lot40336,23,1,0,1,none 23
+lot16703,9,1,1,0,Scratch 9
+lot40873,24,1,0,1,"none 23, Loc 1"
+lot18616,1,1,1,0,Scratch 1
+lot41969,25,1,0,1,"none 22, Loc 3"
+lot41965,25,1,1,0,"none 24, Edge-Loc 1"
+lot40838,22,1,0,1,"none 20, Edge-Loc 1, Scratch 1"
+lot185,23,1,1,0,"none 22, Scratch 1"
+lot41964,25,1,0,1,"none 19, Loc 5, Edge-Ring 1"
+lot42345,25,1,0,1,"none 22, Edge-Loc 3"
+lot40831,25,1,0,1,"none 24, Scratch 1"
+lot40818,24,1,0,1,none 24
+lot40816,24,1,0,1,"none 23, Loc 1"
+lot42659,25,1,0,1,"none 23, Loc 1, Edge-Loc 1"
+lot42179,25,1,0,1,none 25
+lot42332,10,1,0,1,"none 7, Donut 2, Loc 1"
+lot40991,18,1,0,1,none 18
+lot42812,25,1,1,0,"none 24, Loc 1"
+lot40413,11,1,1,0,"none 10, Loc 1"
+lot40411,10,1,1,0,"none 9, Edge-Loc 1"
+lot40986,19,1,0,1,none 19
+lot22908,1,1,1,0,Scratch 1
+lot40980,18,1,0,1,"none 17, Loc 1"
+lot19107,1,1,1,0,Scratch 1
+lot42877,25,1,0,1,none 25
+lot22836,2,1,1,0,"Edge-Loc 1, Scratch 1"
+lot190,24,1,0,1,"none 23, Scratch 1"
+lot42158,25,1,0,1,"none 24, Loc 1"
+lot188,22,1,0,1,"none 21, Scratch 1"
+lot40392,9,1,0,1,none 9
+lot40964,22,1,0,1,"none 21, Edge-Loc 1"
+lot19503,1,1,0,1,none 1
+lot40368,10,1,0,1,"none 9, Center 1"
+lot40367,8,1,0,1,none 8
+lot19457,1,1,1,0,Scratch 1
+lot40361,9,1,1,0,"none 7, Scratch 1, Edge-Loc 1"
+lot42517,25,1,1,0,"none 24, Scratch 1"
+lot42516,25,1,0,1,none 25
+lot42141,25,1,1,0,"none 24, Loc 1"
+lot42138,25,1,0,1,none 25
+lot40487,14,1,1,0,"none 13, Loc 1"
+lot40941,25,1,0,1,"none 22, Random 1, Edge-Loc 1, Scratch 1"
+lot42513,25,1,0,1,"none 24, Edge-Loc 1"
+lot42127,25,1,0,1,none 25
+lot19268,1,1,0,1,none 1
+lot40925,25,1,0,1,"none 23, Loc 1, Edge-Loc 1"
+lot41097,25,1,0,1,none 25
+lot33,21,1,0,1,"none 19, Edge-Loc 1, Loc 1"
+lot40456,7,1,0,1,none 7
+lot42512,25,1,1,0,"none 24, Center 1"
+lot20019,2,1,1,0,Scratch 2
+lot42489,25,1,1,0,"none 23, Edge-Loc 1, Center 1"
+lot40450,12,1,1,0,"none 8, Edge-Loc 3, Loc 1"
+lot42645,25,1,1,0,"none 22, Loc 2, Center 1"
+lot42636,25,1,1,0,"none 21, Edge-Loc 2, Loc 1, Scratch 1"
+lot41060,20,1,0,1,"none 19, Edge-Loc 1"
+lot42291,23,1,0,1,"none 19, Donut 2, Loc 2"
+lot40419,10,1,0,1,none 10
+lot40416,10,1,0,1,none 10
+lot40571,8,1,1,0,"none 6, Edge-Ring 1, Loc 1"
+lot43147,23,1,0,1,none 23
+lot43138,22,1,0,1,"none 21, Center 1"
+lot43290,24,1,0,1,none 24
+lot43224,21,1,0,1,none 21
+lot43337,23,1,0,1,none 23
+lot43454,23,1,0,1,none 23
+lot43441,23,1,0,1,none 23
+lot43440,24,1,0,1,"none 23, Edge-Loc 1"
+lot43396,25,1,0,1,none 25
+lot43392,23,1,1,0,"none 22, Scratch 1"
+lot43387,24,1,0,1,none 24
+lot43522,25,1,0,1,none 25
+lot43511,25,1,1,0,"none 24, Center 1"
+lot43657,25,1,1,0,"none 24, Edge-Loc 1"
+lot43655,25,1,0,1,"none 24, Loc 1"
+lot43651,25,1,0,1,"none 24, Scratch 1"
+lot43617,25,1,0,1,none 25
+lot43769,25,1,1,0,"none 24, Center 1"
+lot43747,25,1,0,1,none 25
+lot43729,25,1,0,1,none 25
+lot43719,25,1,0,1,none 25
+lot43698,25,1,0,1,"none 24, Loc 1"
+lot43670,25,1,1,0,"none 22, Edge-Loc 3"
+lot151,25,1,0,1,none 25
+lot15074,25,1,1,0,"none 23, Scratch 2"
+lot43772,25,1,1,0,"none 22, Loc 1, Edge-Loc 1, Random 1"
+lot43888,25,1,0,1,none 25
+lot43875,25,1,0,1,none 25
+lot43791,25,1,1,0,"none 24, Edge-Loc 1"
+lot43957,25,1,0,1,"none 19, Edge-Ring 3, Edge-Loc 1, Loc 1, Center 1"
+lot43952,25,1,0,1,"none 24, Edge-Loc 1"
+lot43942,25,1,0,1,none 25
+lot43932,25,1,1,0,"none 22, Loc 2, Scratch 1"
+lot43913,25,1,0,1,"none 23, Random 1, Edge-Loc 1"
+lot44041,25,1,1,0,"none 24, Scratch 1"
+lot44037,25,1,1,0,"none 23, Scratch 2"
+lot44020,25,1,0,1,"none 22, Loc 1, Edge-Ring 1, Edge-Loc 1"
+lot44017,25,1,0,1,"none 22, Edge-Loc 2, Random 1"
+lot44015,25,1,1,0,"none 23, Edge-Ring 1, Loc 1"
+lot44011,25,1,0,1,"none 22, Edge-Ring 1, Loc 1, Edge-Loc 1"
+lot44008,25,1,0,1,"none 23, Loc 1, Scratch 1"
+lot44000,25,1,1,0,"none 22, Edge-Loc 1, Edge-Ring 1, Loc 1"
+lot43991,25,1,0,1,"none 23, Center 1, Edge-Ring 1"
+lot43980,25,1,1,0,"none 22, Random 1, Loc 1, Edge-Ring 1"
+lot43979,25,1,1,0,"none 19, Edge-Ring 3, Center 2, Loc 1"
+lot43977,25,1,0,1,none 25
+lot44095,25,1,0,1,none 25
+lot44083,25,1,0,1,"none 24, Loc 1"
+lot44078,25,1,0,1,"none 23, Edge-Loc 1, Loc 1"
+lot44075,25,1,0,1,none 25
+lot44189,25,1,1,0,"none 23, Near-full 1, Loc 1"
+lot44180,25,1,0,1,"none 24, Near-full 1"
+lot44148,25,1,0,1,none 25
+lot44129,25,1,0,1,none 25
+lot44318,21,1,0,1,"none 19, Center 2"
+lot44299,16,1,0,1,"none 15, Scratch 1"
+lot44282,22,1,0,1,none 22
+lot44257,20,1,0,1,none 20
+lot44240,25,1,0,1,"none 24, Center 1"
+lot44227,22,1,1,0,"none 20, Loc 1, Edge-Ring 1"
+lot44328,19,1,0,1,none 19
+lot44489,25,1,0,1,"none 23, Edge-Loc 2"
+lot44480,21,1,0,1,"none 20, Near-full 1"
+lot44472,21,1,0,1,"none 20, Loc 1"
+lot44416,22,1,1,0,"none 20, Scratch 1, Loc 1"
+lot44523,25,1,1,0,"none 24, Random 1"
+lot44521,25,1,0,1,"none 24, Near-full 1"
+lot44507,25,1,0,1,none 25
+lot44506,25,1,1,0,"none 24, Edge-Loc 1"
+lot44747,25,1,1,0,"none 24, Edge-Loc 1"
+lot44637,25,1,0,1,"none 24, Center 1"
+lot44621,25,1,0,1,none 25
+lot44843,25,1,1,0,"none 24, Edge-Loc 1"
+lot44790,25,1,1,0,"none 21, Edge-Ring 3, Edge-Loc 1"
+lot44767,25,1,0,1,none 25
+lot44894,25,1,0,1,"none 24, Random 1"
+lot44887,23,1,0,1,none 23
+lot45003,24,1,0,1,none 24
+lot44957,24,1,0,1,"none 23, Loc 1"
+lot45100,25,1,0,1,"none 24, Loc 1"
+lot45074,25,1,0,1,none 25
+lot45054,24,1,0,1,none 24
+lot45037,24,1,0,1,"none 23, Loc 1"
+lot45119,22,1,0,1,none 22
+lot45111,25,1,0,1,none 25
+lot45229,25,1,0,1,none 25
+lot45205,25,1,0,1,none 25
+lot45322,25,1,1,0,"none 20, Edge-Loc 5"
+lot45320,25,1,0,1,"none 22, Edge-Loc 3"
+lot45278,25,1,0,1,"none 19, Loc 4, Donut 2"
+lot45277,25,1,1,0,"none 23, Loc 2"
+lot45264,25,1,0,1,none 25
+lot45261,25,1,1,0,"none 22, Loc 2, Edge-Loc 1"
+lot45260,25,1,0,1,"none 24, Loc 1"
+lot45452,25,1,0,1,none 25
+lot45420,25,1,0,1,none 25
+lot45396,25,1,0,1,none 25
+lot45364,25,1,0,1,"none 23, Edge-Loc 1, Loc 1"
+lot45363,25,1,0,1,"none 20, Center 3, Edge-Loc 2"
+lot45352,25,1,0,1,"none 24, Random 1"
+lot45344,25,1,1,0,"none 20, Center 2, Scratch 1, Edge-Loc 1, Loc 1"
+lot45465,25,1,0,1,none 25
+lot45563,25,1,1,0,"none 23, Loc 1, Scratch 1"
+lot45562,25,1,1,0,"none 22, Center 3"
+lot45546,25,1,0,1,"none 23, Edge-Loc 2"
+lot45544,25,1,0,1,"none 24, Center 1"
+lot45521,25,1,0,1,none 25
+lot45510,25,1,0,1,"none 23, Edge-Loc 1, Loc 1"
+lot45508,25,1,0,1,"none 24, Edge-Loc 1"
+lot45466,25,1,0,1,"none 23, Edge-Loc 2"
+lot45610,25,1,0,1,"none 20, Edge-Loc 3, Edge-Ring 2"
+lot45588,25,1,1,0,"none 24, Loc 1"
+lot45720,25,1,1,0,"none 17, Edge-Loc 8"
+lot45718,25,1,0,1,"none 21, Loc 2, Edge-Loc 1, Edge-Ring 1"
+lot45711,25,1,0,1,"none 23, Edge-Loc 2"
+lot46913,25,1,0,1,"none 24, Scratch 1"
+lot45660,22,1,0,1,none 22
+lot45632,25,1,0,1,"Center 15, none 6, Edge-Loc 3, Loc 1"
+lot135,22,1,1,0,"none 21, Scratch 1"
+lot45821,25,1,0,1,"none 24, Scratch 1"
+lot45817,25,1,0,1,"none 23, Edge-Loc 1, Donut 1"
+lot45796,25,1,1,0,"none 22, Loc 2, Edge-Loc 1"
+lot45755,25,1,0,1,"none 21, Edge-Loc 3, Loc 1"
+lot45958,25,1,0,1,"none 23, Edge-Loc 2"
+lot45924,25,1,0,1,none 25
+lot45917,25,1,0,1,none 25
+lot45900,25,1,1,0,"none 23, Edge-Loc 1, Loc 1"
+lot45870,25,1,0,1,"none 24, Edge-Loc 1"
+lot45861,25,1,0,1,"none 21, Edge-Loc 3, Scratch 1"
+lot45854,25,1,0,1,"none 24, Loc 1"
+lot45841,25,1,1,0,"none 22, Edge-Loc 3"
+lot46021,25,1,0,1,"none 24, Loc 1"
+lot46009,24,1,0,1,none 24
+lot45982,25,1,1,0,"none 24, Loc 1"
+lot45980,25,1,0,1,none 25
+lot45969,25,1,1,0,"none 22, Edge-Loc 2, Loc 1"
+lot12016,2,1,1,0,Edge-Loc 2
+lot46043,25,1,0,1,"none 23, Center 2"
+lot46132,25,1,0,1,"none 24, Loc 1"
+lot46127,25,1,0,1,none 25
+lot46125,25,1,0,1,none 25
+lot46075,25,1,1,0,"none 23, Edge-Loc 1, Loc 1"
+lot46048,25,1,0,1,"none 23, Loc 1, Center 1"
+lot46200,25,1,0,1,none 25
+lot46199,25,1,0,1,none 25
+lot46165,25,1,0,1,"none 23, Scratch 1, Loc 1"
+lot46297,25,1,0,1,"none 24, Loc 1"
+lot46285,25,1,0,1,none 25
+lot46248,25,1,1,0,"none 22, Edge-Loc 3"
+lot46243,25,1,0,1,"none 23, Scratch 1, Edge-Loc 1"
+lot46376,25,1,1,0,"none 23, Donut 1, Scratch 1"
+lot46344,25,1,0,1,"none 24, Scratch 1"
+lot46444,25,1,1,0,"none 24, Edge-Loc 1"
+lot46425,25,1,0,1,none 25
+lot46509,24,1,0,1,none 24
+lot46492,24,1,0,1,"none 23, Edge-Loc 1"
+lot46660,25,1,1,0,"none 24, Loc 1"
+lot46649,25,1,1,0,"none 23, Scratch 1, Loc 1"
+lot46645,25,1,1,0,"none 22, Edge-Ring 2, Edge-Loc 1"
+lot46607,25,1,0,1,"none 23, Scratch 2"
+lot46588,25,1,1,0,"none 24, Edge-Loc 1"
+lot46578,25,1,0,1,"none 24, Edge-Loc 1"
+lot46747,25,1,0,1,"none 23, Edge-Loc 2"
+lot46703,23,1,0,1,none 23
+lot46682,24,1,0,1,"none 22, Loc 2"
+lot46672,25,1,0,1,"none 22, Loc 2, Scratch 1"
+lot46807,25,1,0,1,none 25
+lot46806,25,1,1,0,"none 22, Edge-Loc 3"
+lot46787,25,1,0,1,"none 23, Edge-Ring 2"
+lot46777,25,1,0,1,none 25
+lot46772,25,1,0,1,"none 23, Edge-Loc 2"
+lot46867,25,1,0,1,none 25
+lot46856,25,1,0,1,"none 24, Scratch 1"
+lot46835,25,1,0,1,"none 24, Scratch 1"
+lot46834,25,1,0,1,none 25
+lot46815,25,1,0,1,"none 23, Edge-Loc 2"
+lot46813,25,1,0,1,"none 22, Edge-Loc 2, Scratch 1"
+lot46949,25,1,0,1,none 25
+lot46948,25,1,0,1,none 25
+lot46942,25,1,0,1,none 25
+lot46911,25,1,0,1,"none 23, Edge-Loc 1, Edge-Ring 1"
+lot46909,25,1,0,1,"none 24, Edge-Loc 1"
+lot46900,25,1,0,1,none 25
+lot46899,25,1,0,1,"none 23, Edge-Loc 2"
+lot46886,25,1,0,1,"none 23, Edge-Loc 1, Loc 1"
+lot11437,1,1,1,0,Scratch 1
+lot11320,1,1,1,0,Scratch 1
+lot47058,25,1,0,1,none 25
+lot47046,25,1,0,1,"none 24, Loc 1"
+lot47035,25,1,0,1,none 25
+lot46997,24,1,0,1,"none 22, Edge-Loc 2"
+lot46996,25,1,0,1,"none 24, Scratch 1"
+lot46979,25,1,0,1,"none 24, Scratch 1"
+lot46976,25,1,0,1,"none 23, Edge-Loc 1, Scratch 1"
+lot46974,25,1,0,1,none 25
+lot47164,25,1,0,1,"none 24, Scratch 1"
+lot47158,25,1,0,1,"none 24, Scratch 1"
+lot47156,25,1,0,1,"none 24, Center 1"
+lot47154,25,1,0,1,none 25
+lot47147,25,1,1,0,"none 23, Edge-Ring 1, Edge-Loc 1"
+lot47126,25,1,0,1,none 25
+lot47099,25,1,0,1,none 25
+lot47090,25,1,0,1,none 25
+lot47074,25,1,0,1,"none 24, Loc 1"
+lot47247,25,1,0,1,none 25
+lot47244,25,1,0,1,none 25
+lot47238,25,1,0,1,"none 24, Edge-Loc 1"
+lot47213,25,1,0,1,none 25
+lot47195,25,1,0,1,none 25
+lot47178,25,1,0,1,"none 24, Scratch 1"
+lot47344,25,1,1,0,"none 22, Center 1, Loc 1, Edge-Loc 1"
+lot47342,25,1,0,1,"none 24, Loc 1"
+lot47308,25,1,0,1,none 25
+lot47289,25,1,0,1,none 25
+lot47277,25,1,1,0,"none 24, Scratch 1"
+lot47270,25,1,0,1,"none 24, Scratch 1"
+lot47254,25,1,0,1,none 25
+lot47481,25,1,0,1,"none 22, Edge-Loc 1, Scratch 1, Center 1"
+lot47459,25,1,0,1,none 25
+lot47428,25,1,0,1,"none 23, Edge-Loc 2"
+lot47415,25,1,1,0,"none 23, Loc 1, Center 1"
+lot47413,25,1,1,0,"none 23, Scratch 1, Edge-Loc 1"
+lot47395,25,1,0,1,"none 24, Scratch 1"
+lot47370,25,1,1,0,"none 22, Center 1, Loc 1, Edge-Ring 1"
+lot47499,25,1,0,1,"none 19, Loc 2, Edge-Ring 2, Near-full 1, Edge-Loc 1"
+lot47491,25,1,0,1,"none 22, Scratch 1, Edge-Loc 1, Edge-Ring 1"
+lot47487,24,1,0,1,"none 17, Scratch 2, Edge-Loc 2, Loc 2, Edge-Ring 1"
+lot11300,1,1,1,0,Scratch 1
+lot6081,1,1,1,0,Edge-Loc 1
+lot5964,1,1,1,0,Edge-Loc 1
+lot6949,1,1,0,1,none 1
+lot78,20,1,0,1,none 20
+lot23517,1,0,0,0,Loc 1
+lot23429,1,0,0,0,Scratch 1
+lot23391,1,0,0,0,Scratch 1
+lot23364,1,0,0,0,Loc 1
+lot23310,1,0,0,0,Loc 1
+lot24277,1,0,0,0,Loc 1
+lot2425,19,0,0,0,Random 19
+lot24234,1,0,0,0,Center 1
+lot24231,1,0,0,0,Loc 1
+lot24213,1,0,0,0,Loc 1
+lot24212,2,0,0,0,Loc 2
+lot24205,2,0,0,0,"Loc 1, Random 1"
+lot24199,3,0,0,0,"Edge-Loc 2, Loc 1"
+lot24186,1,0,0,0,Edge-Loc 1
+lot24178,1,0,0,0,Edge-Loc 1
+lot24073,1,0,0,0,Edge-Loc 1
+lot23983,1,0,0,0,Loc 1
+lot23969,1,0,0,0,Edge-Loc 1
+lot23943,10,0,0,0,"Center 9, Loc 1"
+lot23878,1,0,0,0,Edge-Loc 1
+lot2381,1,0,0,0,Edge-Loc 1
+lot24744,1,0,0,0,Edge-Loc 1
+lot24716,6,0,0,0,Edge-Loc 6
+lot24695,3,0,0,0,Edge-Loc 3
+lot24673,1,0,0,0,Edge-Loc 1
+lot24598,1,0,0,0,Loc 1
+lot2457,1,0,0,0,Edge-Loc 1
+lot24560,3,0,0,0,"Center 2, Loc 1"
+lot24552,1,0,0,0,Scratch 1
+lot24539,1,0,0,0,Edge-Loc 1
+lot24527,1,0,0,0,Center 1
+lot24522,14,0,0,0,Edge-Ring 14
+lot24426,1,0,0,0,Edge-Loc 1
+lot24335,3,0,0,0,"Edge-Loc 2, Loc 1"
+lot24324,1,0,0,0,Loc 1
+lot2556,1,0,0,0,Scratch 1
+lot25451,2,0,0,0,"Center 1, Loc 1"
+lot25262,2,0,0,0,"Edge-Loc 1, Edge-Ring 1"
+lot2521,24,0,0,0,Edge-Ring 24
+lot2520,24,0,0,0,Edge-Ring 24
+lot252,25,0,0,0,none 25
+lot2519,25,0,0,0,Edge-Ring 25
+lot25172,1,0,0,0,Edge-Loc 1
+lot25169,1,0,0,0,Center 1
+lot25119,1,0,0,0,Loc 1
+lot2507,25,0,0,0,Edge-Ring 25
+lot2504,25,0,0,0,Edge-Ring 25
+lot25,21,0,0,0,"none 19, Random 1, Center 1"
+lot24946,1,0,0,0,Edge-Loc 1
+lot24897,7,0,0,0,Edge-Loc 7
+lot2488,25,0,0,0,Edge-Ring 25
+lot26411,1,0,0,0,Scratch 1
+lot26406,1,0,0,0,Edge-Loc 1
+lot2640,1,0,0,0,Edge-Loc 1
+lot26288,1,0,0,0,Loc 1
+lot26187,1,0,0,0,Scratch 1
+lot26178,1,0,0,0,Edge-Loc 1
+lot26163,1,0,0,0,Edge-Loc 1
+lot26161,1,0,0,0,Edge-Loc 1
+lot2614,7,0,0,0,Edge-Ring 7
+lot26133,2,0,0,0,Loc 2
+lot2612,1,0,0,0,Edge-Loc 1
+lot26073,1,0,0,0,Loc 1
+lot25935,1,0,0,0,Center 1
+lot25752,1,0,0,0,Edge-Loc 1
+lot25635,1,0,0,0,Center 1
+lot25606,1,0,0,0,Loc 1
+lot2758,1,0,0,0,Scratch 1
+lot27544,1,0,0,0,Edge-Ring 1
+lot27513,10,0,0,0,"Edge-Ring 9, Edge-Loc 1"
+lot27308,1,0,0,0,Edge-Loc 1
+lot27231,1,0,0,0,Edge-Ring 1
+lot27,22,0,0,0,"none 21, Edge-Loc 1"
+lot26953,1,0,0,0,Edge-Ring 1
+lot26924,1,0,0,0,Edge-Ring 1
+lot2691,2,0,0,0,Edge-Ring 2
+lot2690,2,0,0,0,Edge-Ring 2
+lot2683,2,0,0,0,Edge-Loc 2
+lot26516,1,0,0,0,Loc 1
+lot26511,1,0,0,0,Edge-Loc 1
+lot26510,1,0,0,0,Loc 1
+lot26472,3,0,0,0,Edge-Loc 3
+lot29616,1,0,0,0,Edge-Ring 1
+lot29400,1,0,0,0,Edge-Ring 1
+lot29325,1,0,0,0,Edge-Ring 1
+lot293,25,0,0,0,Loc 25
+lot2920,1,0,0,0,Random 1
+lot29063,1,0,0,0,Scratch 1
+lot28773,1,0,0,0,Edge-Ring 1
+lot28613,1,0,0,0,Edge-Ring 1
+lot28289,1,0,0,0,Edge-Ring 1
+lot28103,2,0,0,0,Edge-Ring 2
+lot281,24,0,0,0,"none 23, Scratch 1"
+lot28095,4,0,0,0,Edge-Ring 4
+lot28073,2,0,0,0,Edge-Ring 2
+lot28068,2,0,0,0,"Edge-Loc 1, Edge-Ring 1"
+lot27932,1,0,0,0,Edge-Loc 1
+lot27675,1,0,0,0,Edge-Ring 1
+lot32887,1,0,0,0,Center 1
+lot32865,2,0,0,0,Center 2
+lot32788,1,0,0,0,Edge-Ring 1
+lot32775,1,0,0,0,Center 1
+lot3271,1,0,0,0,Edge-Ring 1
+lot32458,1,0,0,0,Edge-Ring 1
+lot3222,1,0,0,0,Donut 1
+lot32047,3,0,0,0,Edge-Ring 3
+lot3199,2,0,0,0,Loc 2
+lot31961,1,0,0,0,Donut 1
+lot31745,1,0,0,0,Edge-Ring 1
+lot30544,2,0,0,0,Edge-Ring 2
+lot3048,2,0,0,0,Edge-Ring 2
+lot30058,1,0,0,0,Edge-Ring 1
+lot2994,2,0,0,0,Edge-Loc 2
+lot29745,1,0,0,0,Edge-Ring 1
+lot33250,1,0,0,0,Edge-Loc 1
+lot33173,1,0,0,0,Center 1
+lot33169,1,0,0,0,Center 1
+lot33167,3,0,0,0,Center 3
+lot33133,1,0,0,0,Center 1
+lot33096,2,0,0,0,Center 2
+lot33078,4,0,0,0,Center 4
+lot33072,1,0,0,0,Center 1
+lot33011,1,0,0,0,Scratch 1
+lot3299,4,0,0,0,Edge-Ring 4
+lot32970,2,0,0,0,Center 2
+lot32947,4,0,0,0,Center 4
+lot3293,2,0,0,0,Scratch 2
+lot32899,7,0,0,0,Center 7
+lot32892,2,0,0,0,Center 2
+lot35095,1,0,0,0,Center 1
+lot35024,2,0,0,0,Center 2
+lot34972,1,0,0,0,Center 1
+lot34954,1,0,0,0,Loc 1
+lot34924,1,0,0,0,Loc 1
+lot34410,1,0,0,0,Scratch 1
+lot34325,1,0,0,0,Donut 1
+lot34071,1,0,0,0,Scratch 1
+lot3401,1,0,0,0,Scratch 1
+lot33971,1,0,0,0,Edge-Loc 1
+lot3397,1,0,0,0,Loc 1
+lot33541,1,0,0,0,Edge-Loc 1
+lot33457,1,0,0,0,Edge-Loc 1
+lot33400,1,0,0,0,Edge-Loc 1
+lot33298,3,0,0,0,Edge-Loc 3
+lot33260,2,0,0,0,Edge-Loc 2
+lot35911,1,0,0,0,Center 1
+lot35905,6,0,0,0,Center 6
+lot35902,1,0,0,0,Center 1
+lot3584,3,0,0,0,Edge-Loc 3
+lot3580,2,0,0,0,Edge-Loc 2
+lot3578,2,0,0,0,Edge-Loc 2
+lot35698,2,0,0,0,"Center 1, Scratch 1"
+lot35533,2,0,0,0,Random 2
+lot35523,1,0,0,0,Center 1
+lot35499,1,0,0,0,Loc 1
+lot35377,1,0,0,0,Loc 1
+lot3536,1,0,0,0,Edge-Loc 1
+lot35298,1,0,0,0,Loc 1
+lot35144,1,0,0,0,Center 1
+lot35132,2,0,0,0,Center 2
+lot35105,1,0,0,0,Center 1
+lot36313,2,0,0,0,Edge-Loc 2
+lot36230,1,0,0,0,Edge-Loc 1
+lot36104,2,0,0,0,Loc 2
+lot36085,1,0,0,0,Edge-Loc 1
+lot36062,1,0,0,0,Loc 1
+lot36036,1,0,0,0,Edge-Loc 1
+lot36001,5,0,0,0,"Edge-Loc 4, Loc 1"
+lot36,21,0,0,0,"none 20, Center 1"
+lot35964,11,0,0,0,Center 11
+lot35956,2,0,0,0,Center 2
+lot35953,3,0,0,0,Center 3
+lot35945,7,0,0,0,Center 7
+lot35927,4,0,0,0,Center 4
+lot35926,5,0,0,0,Center 5
+lot35919,5,0,0,0,Center 5
+lot35918,8,0,0,0,Center 8
+lot36643,3,0,0,0,Center 3
+lot36639,4,0,0,0,Center 4
+lot36633,15,0,0,0,Center 15
+lot36631,2,0,0,0,Center 2
+lot36625,1,0,0,0,Center 1
+lot36614,1,0,0,0,Edge-Loc 1
+lot36603,2,0,0,0,Center 2
+lot36595,6,0,0,0,Center 6
+lot36565,9,0,0,0,"Center 8, Edge-Loc 1"
+lot36561,1,0,0,0,Center 1
+lot36551,4,0,0,0,Center 4
+lot36549,8,0,0,0,Center 8
+lot36546,8,0,0,0,Center 8
+lot36526,1,0,0,0,Edge-Loc 1
+lot36472,4,0,0,0,Edge-Loc 4
+lot36340,1,0,0,0,Edge-Loc 1
+lot36804,1,0,0,0,Center 1
+lot36788,1,0,0,0,Center 1
+lot36770,1,0,0,0,Center 1
+lot36754,2,0,0,0,Center 2
+lot36752,8,0,0,0,Center 8
+lot36743,4,0,0,0,"Center 3, Edge-Loc 1"
+lot36741,5,0,0,0,Center 5
+lot36709,8,0,0,0,"Center 7, Edge-Loc 1"
+lot36707,6,0,0,0,Center 6
+lot36696,10,0,0,0,"Center 9, Edge-Loc 1"
+lot36688,6,0,0,0,Center 6
+lot36671,6,0,0,0,Center 6
+lot36669,9,0,0,0,Center 9
+lot36666,9,0,0,0,Center 9
+lot36661,1,0,0,0,Center 1
+lot36656,5,0,0,0,Center 5
+lot36927,6,0,0,0,Center 6
+lot36921,8,0,0,0,"Center 7, Edge-Loc 1"
+lot36917,4,0,0,0,Center 4
+lot36901,6,0,0,0,Center 6
+lot36898,7,0,0,0,Center 7
+lot36895,2,0,0,0,Center 2
+lot36894,5,0,0,0,Center 5
+lot36885,3,0,0,0,Center 3
+lot36868,7,0,0,0,Center 7
+lot36866,3,0,0,0,Center 3
+lot36837,10,0,0,0,Center 10
+lot36829,15,0,0,0,Center 15
+lot36826,8,0,0,0,"Center 7, Edge-Loc 1"
+lot36821,4,0,0,0,Center 4
+lot36817,2,0,0,0,Center 2
+lot36809,7,0,0,0,Center 7
+lot37104,2,0,0,0,"Loc 1, Edge-Loc 1"
+lot37056,1,0,0,0,Edge-Ring 1
+lot37031,1,0,0,0,Center 1
+lot37020,2,0,0,0,Center 2
+lot37018,1,0,0,0,Center 1
+lot36989,11,0,0,0,Center 11
+lot36987,1,0,0,0,Center 1
+lot36985,1,0,0,0,Center 1
+lot36969,1,0,0,0,Center 1
+lot36967,1,0,0,0,Center 1
+lot36963,6,0,0,0,Center 6
+lot36952,4,0,0,0,Center 4
+lot36943,11,0,0,0,Center 11
+lot36942,11,0,0,0,Center 11
+lot36933,2,0,0,0,Center 2
+lot36930,8,0,0,0,Center 8
+lot3813,1,0,0,0,Edge-Ring 1
+lot38100,1,0,0,0,Edge-Loc 1
+lot38050,1,0,0,0,Loc 1
+lot3802,1,0,0,0,Loc 1
+lot38016,1,0,0,0,Edge-Loc 1
+lot37925,1,0,0,0,Loc 1
+lot37899,1,0,0,0,Edge-Loc 1
+lot3786,1,0,0,0,Edge-Loc 1
+lot37571,1,0,0,0,Edge-Loc 1
+lot37518,1,0,0,0,Loc 1
+lot37516,2,0,0,0,"Random 1, Edge-Ring 1"
+lot37490,1,0,0,0,Loc 1
+lot37311,1,0,0,0,Edge-Loc 1
+lot37207,1,0,0,0,Edge-Loc 1
+lot37197,1,0,0,0,Edge-Loc 1
+lot3868,6,0,0,0,Loc 6
+lot38581,1,0,0,0,Center 1
+lot38546,1,0,0,0,Center 1
+lot38532,1,0,0,0,Edge-Loc 1
+lot38481,1,0,0,0,Edge-Loc 1
+lot3841,1,0,0,0,Edge-Loc 1
+lot38405,2,0,0,0,Edge-Loc 2
+lot38381,2,0,0,0,Edge-Loc 2
+lot38337,1,0,0,0,Loc 1
+lot38313,1,0,0,0,Edge-Loc 1
+lot38309,1,0,0,0,Edge-Loc 1
+lot38289,1,0,0,0,Random 1
+lot38265,1,0,0,0,Edge-Loc 1
+lot38222,1,0,0,0,Edge-Loc 1
+lot38161,1,0,0,0,Center 1
+lot3815,1,0,0,0,Edge-Ring 1
+lot39444,6,0,0,0,Center 6
+lot39435,7,0,0,0,Center 7
+lot39434,7,0,0,0,Center 7
+lot3936,1,0,0,0,Edge-Loc 1
+lot39211,1,0,0,0,Loc 1
+lot39193,1,0,0,0,Center 1
+lot39165,1,0,0,0,Loc 1
+lot39163,1,0,0,0,Center 1
+lot3916,5,0,0,0,"Edge-Loc 4, Edge-Ring 1"
+lot39146,1,0,0,0,Loc 1
+lot3893,2,0,0,0,Edge-Loc 2
+lot3889,1,0,0,0,Edge-Loc 1
+lot3887,1,0,0,0,Edge-Loc 1
+lot38782,1,0,0,0,Loc 1
+lot38750,1,0,0,0,Center 1
+lot38692,3,0,0,0,"Center 2, Edge-Loc 1"
+lot39604,4,0,0,0,Center 4
+lot39602,1,0,0,0,Center 1
+lot39597,1,0,0,0,Center 1
+lot39578,8,0,0,0,Center 8
+lot39558,4,0,0,0,Center 4
+lot3954,4,0,0,0,Edge-Loc 4
+lot39529,1,0,0,0,Center 1
+lot39528,1,0,0,0,Center 1
+lot39522,1,0,0,0,Center 1
+lot39520,1,0,0,0,Center 1
+lot3952,1,0,0,0,Donut 1
+lot39485,1,0,0,0,Center 1
+lot39483,1,0,0,0,Center 1
+lot39479,10,0,0,0,Center 10
+lot39468,1,0,0,0,Center 1
+lot39456,2,0,0,0,Center 2
+lot16365,1,0,0,0,Edge-Loc 1
+lot16358,3,0,0,0,Edge-Ring 3
+lot40246,4,0,0,0,Donut 4
+lot40157,1,0,0,0,Loc 1
+lot40111,1,0,0,0,Loc 1
+lot4000,2,0,0,0,Edge-Loc 2
+lot4,25,0,0,0,none 25
+lot39699,7,0,0,0,Center 7
+lot39691,8,0,0,0,"Center 7, Random 1"
+lot39675,7,0,0,0,Center 7
+lot39659,3,0,0,0,Center 3
+lot39656,1,0,0,0,Center 1
+lot39654,1,0,0,0,Center 1
+lot39631,3,0,0,0,Center 3
+lot39609,15,0,0,0,Center 15
+lot39608,3,0,0,0,Center 3
+lot16644,1,0,0,0,Scratch 1
+lot16638,2,0,0,0,Edge-Loc 2
+lot16602,24,0,0,0,Edge-Ring 24
+lot16561,1,0,0,0,Loc 1
+lot16560,1,0,0,0,Edge-Ring 1
+lot16542,1,0,0,0,Loc 1
+lot16489,1,0,0,0,Center 1
+lot1648,2,0,0,0,Edge-Ring 2
+lot16428,3,0,0,0,Edge-Ring 3
+lot16420,5,0,0,0,Edge-Ring 5
+lot16419,18,0,0,0,Edge-Ring 18
+lot16382,1,0,0,0,Loc 1
+lot16368,2,0,0,0,Edge-Loc 2
+lot40414,11,0,0,0,"none 10, Loc 1"
+lot40408,16,0,0,0,"none 14, Loc 2"
+lot40404,11,0,0,0,"none 9, Loc 2"
+lot40400,12,0,0,0,"none 9, Center 2, Edge-Loc 1"
+lot40393,11,0,0,0,none 11
+lot40375,11,0,0,0,"none 8, Edge-Loc 2, Random 1"
+lot40359,9,0,0,0,none 9
+lot40358,9,0,0,0,"none 8, Scratch 1"
+lot40356,12,0,0,0,none 12
+lot40352,5,0,0,0,none 5
+lot40478,12,0,0,0,"none 11, Center 1"
+lot40475,10,0,0,0,"none 9, Random 1"
+lot40470,9,0,0,0,none 9
+lot40460,8,0,0,0,none 8
+lot40459,13,0,0,0,"none 12, Loc 1"
+lot40453,14,0,0,0,"none 13, Loc 1"
+lot40451,10,0,0,0,none 10
+lot40449,14,0,0,0,"none 12, Edge-Loc 1, Scratch 1"
+lot40442,6,0,0,0,none 6
+lot40438,10,0,0,0,"none 7, Random 2, Edge-Loc 1"
+lot40431,10,0,0,0,"none 9, Edge-Loc 1"
+lot40567,9,0,0,0,"none 8, Random 1"
+lot40548,5,0,0,0,"none 4, Edge-Loc 1"
+lot40540,7,0,0,0,none 7
+lot40538,3,0,0,0,none 3
+lot40531,6,0,0,0,none 6
+lot40530,7,0,0,0,none 7
+lot40512,3,0,0,0,none 3
+lot40509,10,0,0,0,"none 8, Edge-Loc 1, Loc 1"
+lot40503,10,0,0,0,"none 9, Loc 1"
+lot40499,14,0,0,0,none 14
+lot40701,19,0,0,0,"none 18, Loc 1"
+lot40690,25,0,0,0,"none 23, Edge-Loc 2"
+lot40678,21,0,0,0,"none 19, Loc 2"
+lot40670,13,0,0,0,"none 12, Loc 1"
+lot40666,5,0,0,0,none 5
+lot40657,6,0,0,0,none 6
+lot40628,7,0,0,0,none 7
+lot40616,6,0,0,0,none 6
+lot40614,7,0,0,0,none 7
+lot40595,9,0,0,0,"none 7, Center 1, Loc 1"
+lot40590,10,0,0,0,"none 9, Center 1"
+lot40577,13,0,0,0,"none 12, Loc 1"
+lot40806,22,0,0,0,"none 21, Loc 1"
+lot40781,18,0,0,0,"none 16, Loc 1, Edge-Loc 1"
+lot40772,23,0,0,0,"none 21, Loc 1, Edge-Loc 1"
+lot40770,20,0,0,0,"none 19, Edge-Loc 1"
+lot40756,25,0,0,0,"none 23, Scratch 1, Edge-Loc 1"
+lot40749,25,0,0,0,"none 24, Center 1"
+lot40742,25,0,0,0,none 25
+lot40741,25,0,0,0,none 25
+lot40732,25,0,0,0,"none 24, Loc 1"
+lot40724,9,0,0,0,none 9
+lot40715,10,0,0,0,"none 9, Scratch 1"
+lot40712,19,0,0,0,"none 16, Loc 2, Scratch 1"
+lot163,20,0,0,0,"none 18, Loc 1, Edge-Loc 1"
+lot16299,2,0,0,0,Scratch 2
+lot1625,2,0,0,0,"Edge-Loc 1, Scratch 1"
+lot162,21,0,0,0,none 21
+lot16167,5,0,0,0,Edge-Loc 5
+lot16092,1,0,0,0,Edge-Loc 1
+lot1601,1,0,0,0,Edge-Loc 1
+lot15896,1,0,0,0,Center 1
+lot15823,1,0,0,0,Loc 1
+lot15809,1,0,0,0,Scratch 1
+lot15807,5,0,0,0,Center 5
+lot15803,6,0,0,0,Center 6
+lot158,23,0,0,0,"none 22, Random 1"
+lot15798,8,0,0,0,Center 8
+lot15753,2,0,0,0,Random 2
+lot15704,1,0,0,0,Loc 1
+lot40915,25,0,0,0,"none 24, Loc 1"
+lot40891,22,0,0,0,"none 21, Loc 1"
+lot40883,23,0,0,0,"none 21, Edge-Loc 1, Loc 1"
+lot40856,24,0,0,0,"none 22, Edge-Loc 1, Loc 1"
+lot4084,4,0,0,0,Edge-Loc 4
+lot40836,23,0,0,0,"none 22, Edge-Loc 1"
+lot40834,24,0,0,0,none 24
+lot40815,19,0,0,0,"none 17, Loc 2"
+lot40814,22,0,0,0,"none 21, Edge-Loc 1"
+lot40996,23,0,0,0,"none 22, Edge-Loc 1"
+lot40989,18,0,0,0,"none 16, Center 2"
+lot40977,10,0,0,0,none 10
+lot40975,14,0,0,0,"none 12, Scratch 1, Edge-Loc 1"
+lot40959,21,0,0,0,"none 20, Edge-Loc 1"
+lot40958,23,0,0,0,"none 21, Edge-Loc 1, Loc 1"
+lot40949,21,0,0,0,"none 20, Edge-Loc 1"
+lot40945,25,0,0,0,"none 23, Edge-Loc 2"
+lot40936,25,0,0,0,"none 22, Loc 3"
+lot40935,25,0,0,0,none 25
+lot41090,25,0,0,0,"none 24, Edge-Loc 1"
+lot41080,23,0,0,0,"none 22, Edge-Loc 1"
+lot41073,19,0,0,0,"none 18, Loc 1"
+lot41068,18,0,0,0,none 18
+lot41053,19,0,0,0,"none 18, Center 1"
+lot41051,19,0,0,0,"none 17, Edge-Loc 2"
+lot41046,17,0,0,0,none 17
+lot41029,25,0,0,0,"none 24, Edge-Loc 1"
+lot41023,22,0,0,0,"none 19, Loc 2, Edge-Loc 1"
+lot41015,24,0,0,0,"none 22, Edge-Loc 1, Center 1"
+lot41012,24,0,0,0,"none 19, Edge-Loc 2, Scratch 2, Loc 1"
+lot41,14,0,0,0,none 14
+lot41390,1,0,0,0,Random 1
+lot4139,3,0,0,0,Edge-Loc 3
+lot41177,22,0,0,0,none 22
+lot41172,19,0,0,0,"none 18, Edge-Loc 1"
+lot41168,22,0,0,0,"none 21, Edge-Loc 1"
+lot41161,20,0,0,0,"none 19, Scratch 1"
+lot41154,22,0,0,0,none 22
+lot41151,23,0,0,0,none 23
+lot41121,20,0,0,0,none 20
+lot4184,1,0,0,0,Edge-Loc 1
+lot15702,2,0,0,0,Edge-Loc 2
+lot15692,1,0,0,0,Edge-Loc 1
+lot15684,22,0,0,0,none 22
+lot15673,24,0,0,0,"none 23, Edge-Loc 1"
+lot15654,23,0,0,0,none 23
+lot15641,23,0,0,0,none 23
+lot15637,16,0,0,0,"none 13, Edge-Ring 1, Edge-Loc 1, Random 1"
+lot15624,25,0,0,0,none 25
+lot15600,25,0,0,0,"none 22, Random 3"
+lot1558,1,0,0,0,Edge-Loc 1
+lot15577,25,0,0,0,none 25
+lot41678,1,0,0,0,Loc 1
+lot41616,1,0,0,0,Loc 1
+lot41597,2,0,0,0,Loc 2
+lot41457,2,0,0,0,"Edge-Ring 1, Loc 1"
+lot42086,25,0,0,0,none 25
+lot42084,25,0,0,0,none 25
+lot42071,25,0,0,0,none 25
+lot42067,25,0,0,0,none 25
+lot42062,25,0,0,0,"none 24, Loc 1"
+lot42057,25,0,0,0,"none 24, Edge-Loc 1"
+lot42055,25,0,0,0,none 25
+lot42041,25,0,0,0,none 25
+lot42036,25,0,0,0,"none 21, Edge-Loc 1, Loc 1, Scratch 1, Random 1"
+lot42035,25,0,0,0,none 25
+lot42025,25,0,0,0,none 25
+lot41950,1,0,0,0,Random 1
+lot42185,25,0,0,0,"none 22, Edge-Loc 2, Donut 1"
+lot42173,25,0,0,0,none 25
+lot42167,25,0,0,0,"none 22, Loc 2, Scratch 1"
+lot42163,25,0,0,0,none 25
+lot42149,25,0,0,0,"none 24, Edge-Loc 1"
+lot42147,25,0,0,0,none 25
+lot42136,25,0,0,0,"none 24, Edge-Loc 1"
+lot42121,25,0,0,0,none 25
+lot42112,25,0,0,0,"none 24, Center 1"
+lot42100,25,0,0,0,none 25
+lot42095,25,0,0,0,none 25
+lot42288,21,0,0,0,"none 17, Edge-Loc 3, Donut 1"
+lot42264,21,0,0,0,"none 19, Donut 1, Edge-Loc 1"
+lot42243,24,0,0,0,"none 21, Donut 2, Loc 1"
+lot42236,25,0,0,0,"none 21, Loc 2, Center 1, Edge-Loc 1"
+lot42222,25,0,0,0,none 25
+lot42210,25,0,0,0,"none 24, Center 1"
+lot42200,25,0,0,0,"none 22, Loc 1, Donut 1, Edge-Loc 1"
+lot15574,24,0,0,0,none 24
+lot15570,24,0,0,0,none 24
+lot15560,24,0,0,0,none 24
+lot15558,25,0,0,0,"none 24, Near-full 1"
+lot15532,25,0,0,0,none 25
+lot15524,25,0,0,0,none 25
+lot15519,25,0,0,0,none 25
+lot15516,22,0,0,0,"none 21, Near-full 1"
+lot15488,24,0,0,0,"none 23, Edge-Loc 1"
+lot1542,1,0,0,0,Edge-Ring 1
+lot1541,1,0,0,0,Edge-Ring 1
+lot15362,20,0,0,0,"none 15, Loc 4, Center 1"
+lot42329,24,0,0,0,"none 21, Loc 3"
+lot42316,16,0,0,0,"none 13, Loc 2, Edge-Loc 1"
+lot42307,16,0,0,0,"none 15, Edge-Loc 1"
+lot42412,25,0,0,0,none 25
+lot42409,25,0,0,0,"none 24, Edge-Loc 1"
+lot42406,25,0,0,0,none 25
+lot42404,25,0,0,0,"none 24, Loc 1"
+lot42401,25,0,0,0,none 25
+lot4240,3,0,0,0,"Edge-Loc 2, Loc 1"
+lot42395,25,0,0,0,"none 18, Scratch 6, Loc 1"
+lot42386,25,0,0,0,none 25
+lot42359,25,0,0,0,"none 22, Loc 1, Donut 1, Center 1"
+lot42333,25,0,0,0,"none 24, Loc 1"
+lot15576,24,0,0,0,"none 23, Edge-Loc 1"
+lot42528,25,0,0,0,"none 24, Edge-Loc 1"
+lot42481,25,0,0,0,"none 24, Scratch 1"
+lot42474,25,0,0,0,none 25
+lot42458,25,0,0,0,"none 24, Scratch 1"
+lot42455,25,0,0,0,none 25
+lot42454,25,0,0,0,"none 24, Loc 1"
+lot42446,25,0,0,0,none 25
+lot42426,25,0,0,0,none 25
+lot42425,25,0,0,0,"none 24, Scratch 1"
+lot42420,25,0,0,0,none 25
+lot42607,25,0,0,0,none 25
+lot42605,25,0,0,0,none 25
+lot42601,25,0,0,0,"none 23, Random 1, Loc 1"
+lot42588,25,0,0,0,none 25
+lot42587,25,0,0,0,"none 24, Loc 1"
+lot42586,25,0,0,0,"none 24, Scratch 1"
+lot42580,25,0,0,0,none 25
+lot42578,25,0,0,0,none 25
+lot42569,25,0,0,0,none 25
+lot42532,25,0,0,0,none 25
+lot42675,25,0,0,0,"none 22, Edge-Loc 2, Center 1"
+lot42673,25,0,0,0,"none 23, Loc 1, Edge-Loc 1"
+lot42658,25,0,0,0,none 25
+lot42656,25,0,0,0,"none 23, Loc 2"
+lot42626,25,0,0,0,"none 24, Loc 1"
+lot42616,25,0,0,0,"none 23, Scratch 1, Edge-Loc 1"
+lot42792,25,0,0,0,"none 24, Scratch 1"
+lot42789,25,0,0,0,"none 24, Loc 1"
+lot42787,25,0,0,0,"none 24, Random 1"
+lot42778,25,0,0,0,"none 24, Near-full 1"
+lot42772,25,0,0,0,none 25
+lot42762,25,0,0,0,none 25
+lot42751,25,0,0,0,none 25
+lot42748,25,0,0,0,"none 24, Random 1"
+lot42739,25,0,0,0,"none 23, Edge-Loc 1, Loc 1"
+lot42723,25,0,0,0,none 25
+lot42719,25,0,0,0,"none 23, Edge-Loc 1, Center 1"
+lot42693,25,0,0,0,"none 23, Edge-Loc 2"
+lot42875,23,0,0,0,none 23
+lot42874,24,0,0,0,none 24
+lot42863,25,0,0,0,"none 22, Loc 3"
+lot42859,25,0,0,0,"none 24, Edge-Loc 1"
+lot42855,25,0,0,0,none 25
+lot42825,25,0,0,0,none 25
+lot42824,25,0,0,0,none 25
+lot42819,24,0,0,0,none 24
+lot42816,25,0,0,0,none 25
+lot42968,23,0,0,0,none 23
+lot42965,22,0,0,0,none 22
+lot42954,25,0,0,0,none 25
+lot42953,23,0,0,0,none 23
+lot42943,21,0,0,0,"none 20, Edge-Loc 1"
+lot42935,21,0,0,0,none 21
+lot42934,23,0,0,0,"none 22, Edge-Loc 1"
+lot42930,23,0,0,0,"none 22, Loc 1"
+lot42926,20,0,0,0,"none 19, Loc 1"
+lot42912,20,0,0,0,"none 18, Loc 2"
+lot42904,19,0,0,0,"none 18, Random 1"
+lot42891,22,0,0,0,"none 21, Edge-Loc 1"
+lot42888,19,0,0,0,"none 18, Center 1"
+lot42887,20,0,0,0,"none 19, Edge-Loc 1"
+lot43025,21,0,0,0,none 21
+lot43024,22,0,0,0,none 22
+lot43023,21,0,0,0,none 21
+lot43011,21,0,0,0,"none 20, Edge-Loc 1"
+lot43009,23,0,0,0,"none 22, Loc 1"
+lot43008,22,0,0,0,none 22
+lot42996,22,0,0,0,"none 20, Loc 2"
+lot42995,23,0,0,0,"none 22, Edge-Loc 1"
+lot42991,18,0,0,0,"none 17, Center 1"
+lot42990,18,0,0,0,"none 16, Edge-Loc 2"
+lot42987,22,0,0,0,"none 21, Loc 1"
+lot42979,22,0,0,0,"none 21, Edge-Loc 1"
+lot42971,24,0,0,0,none 24
+lot43119,23,0,0,0,"none 22, Edge-Loc 1"
+lot43116,25,0,0,0,none 25
+lot43115,24,0,0,0,none 24
+lot43111,22,0,0,0,none 22
+lot43100,20,0,0,0,none 20
+lot43095,23,0,0,0,none 23
+lot43085,25,0,0,0,none 25
+lot43078,23,0,0,0,none 23
+lot43069,20,0,0,0,none 20
+lot43067,23,0,0,0,"none 22, Edge-Loc 1"
+lot43061,22,0,0,0,"none 21, Loc 1"
+lot43054,23,0,0,0,none 23
+lot43053,23,0,0,0,"none 22, Loc 1"
+lot43038,23,0,0,0,none 23
+lot43214,21,0,0,0,"none 20, Loc 1"
+lot43201,19,0,0,0,none 19
+lot43200,21,0,0,0,"none 19, Edge-Loc 1, Center 1"
+lot43195,22,0,0,0,none 22
+lot43178,22,0,0,0,"none 21, Loc 1"
+lot43171,22,0,0,0,none 22
+lot43164,24,0,0,0,none 24
+lot43155,21,0,0,0,"none 19, Edge-Loc 1, Center 1"
+lot8369,1,0,0,0,Center 1
+lot43146,24,0,0,0,none 24
+lot43143,22,0,0,0,"none 21, Loc 1"
+lot8460,1,0,0,0,Scratch 1
+lot43137,21,0,0,0,none 21
+lot43134,21,0,0,0,none 21
+lot43129,24,0,0,0,none 24
+lot43302,24,0,0,0,none 24
+lot8464,1,0,0,0,Scratch 1
+lot43289,25,0,0,0,none 25
+lot43287,19,0,0,0,none 19
+lot43281,22,0,0,0,"none 20, Edge-Loc 1, Random 1"
+lot43278,21,0,0,0,none 21
+lot43267,22,0,0,0,none 22
+lot43259,23,0,0,0,none 23
+lot43258,21,0,0,0,none 21
+lot43247,24,0,0,0,"none 22, Edge-Loc 1, Loc 1"
+lot43241,22,0,0,0,none 22
+lot43239,21,0,0,0,"none 20, Random 1"
+lot43237,24,0,0,0,none 24
+lot43235,21,0,0,0,none 21
+lot43232,22,0,0,0,none 22
+lot8503,1,0,0,0,Loc 1
+lot43381,24,0,0,0,none 24
+lot43379,21,0,0,0,"none 19, Scratch 1, Edge-Loc 1"
+lot43375,24,0,0,0,none 24
+lot43367,24,0,0,0,none 24
+lot43359,24,0,0,0,none 24
+lot43358,23,0,0,0,none 23
+lot43357,24,0,0,0,"none 23, Edge-Loc 1"
+lot43352,23,0,0,0,"none 22, Loc 1"
+lot43340,22,0,0,0,none 22
+lot8522,1,0,0,0,Center 1
+lot43335,20,0,0,0,"none 19, Loc 1"
+lot43332,23,0,0,0,none 23
+lot43326,24,0,0,0,"none 23, Edge-Loc 1"
+lot43316,21,0,0,0,none 21
+lot43307,23,0,0,0,none 23
+lot43304,21,0,0,0,none 21
+lot8554,1,0,0,0,Random 1
+lot43452,24,0,0,0,"none 22, Edge-Loc 2"
+lot43445,23,0,0,0,none 23
+lot8701,1,0,0,0,Center 1
+lot8821,1,0,0,0,Scratch 1
+lot43439,24,0,0,0,"none 23, Loc 1"
+lot43430,21,0,0,0,none 21
+lot43427,24,0,0,0,"none 23, Edge-Loc 1"
+lot43423,23,0,0,0,none 23
+lot43415,23,0,0,0,none 23
+lot43407,23,0,0,0,none 23
+lot43400,25,0,0,0,"none 23, Edge-Loc 1, Random 1"
+lot8889,1,0,0,0,Scratch 1
+lot43394,25,0,0,0,"none 23, Edge-Loc 2"
+lot8892,5,0,0,0,Center 5
+lot9012,1,0,0,0,Loc 1
+lot43462,20,0,0,0,"none 19, Loc 1"
+lot15361,21,0,0,0,"none 18, Near-full 1, Center 1, Edge-Loc 1"
+lot15351,19,0,0,0,"none 18, Edge-Ring 1"
+lot15344,25,0,0,0,none 25
+lot15342,25,0,0,0,"none 24, Edge-Loc 1"
+lot15337,23,0,0,0,"none 22, Loc 1"
+lot15331,23,0,0,0,none 23
+lot15326,24,0,0,0,"none 23, Edge-Loc 1"
+lot15322,3,0,0,0,"Edge-Loc 2, Center 1"
+lot15314,1,0,0,0,Edge-Loc 1
+lot15305,1,0,0,0,Loc 1
+lot15301,4,0,0,0,Edge-Ring 4
+lot15299,1,0,0,0,Edge-Ring 1
+lot15289,2,0,0,0,Random 2
+lot15265,1,0,0,0,Edge-Ring 1
+lot43461,20,0,0,0,none 20
+lot43574,25,0,0,0,none 25
+lot4357,1,0,0,0,Edge-Loc 1
+lot43566,25,0,0,0,"none 22, Center 1, Scratch 1, Loc 1"
+lot43558,25,0,0,0,none 25
+lot43555,25,0,0,0,"none 24, Edge-Loc 1"
+lot43543,25,0,0,0,none 25
+lot7854,4,0,0,0,Loc 4
+lot43520,25,0,0,0,"none 24, Edge-Loc 1"
+lot43519,25,0,0,0,"none 24, Loc 1"
+lot43518,25,0,0,0,none 25
+lot43514,25,0,0,0,"none 24, Loc 1"
+lot107,21,0,0,0,none 21
+lot43510,25,0,0,0,"none 24, Scratch 1"
+lot43496,25,0,0,0,"none 24, Loc 1"
+lot4348,2,0,0,0,"Donut 1, Scratch 1"
+lot43471,25,0,0,0,none 25
+lot43661,25,0,0,0,none 25
+lot9997,5,0,0,0,Center 5
+lot9136,1,0,0,0,Edge-Loc 1
+lot10855,1,0,0,0,Loc 1
+lot43645,24,0,0,0,none 24
+lot43642,25,0,0,0,"none 24, Edge-Loc 1"
+lot43639,25,0,0,0,"none 24, Edge-Loc 1"
+lot43634,25,0,0,0,none 25
+lot43632,25,0,0,0,"none 23, Edge-Loc 1, Loc 1"
+lot10846,1,0,0,0,Scratch 1
+lot43609,25,0,0,0,"none 24, Loc 1"
+lot43607,25,0,0,0,none 25
+lot43597,25,0,0,0,none 25
+lot43592,25,0,0,0,none 25
+lot43580,25,0,0,0,"none 21, Edge-Loc 3, Center 1"
+lot43575,25,0,0,0,"none 24, Edge-Loc 1"
+lot98,23,0,0,0,none 23
+lot43768,25,0,0,0,none 25
+lot43760,25,0,0,0,none 25
+lot97,20,0,0,0,none 20
+lot43740,25,0,0,0,none 25
+lot43738,25,0,0,0,none 25
+lot9511,1,0,0,0,Center 1
+lot43725,25,0,0,0,"none 22, Loc 2, Edge-Loc 1"
+lot4372,1,0,0,0,Edge-Loc 1
+lot9375,1,0,0,0,Edge-Loc 1
+lot43711,25,0,0,0,none 25
+lot9344,25,0,0,0,Edge-Ring 25
+lot43689,25,0,0,0,none 25
+lot43688,25,0,0,0,none 25
+lot43671,25,0,0,0,"none 23, Loc 1, Edge-Loc 1"
+lot9333,25,0,0,0,Edge-Ring 25
+lot152,21,0,0,0,"none 19, Random 2"
+lot15187,12,0,0,0,Edge-Ring 12
+lot15173,3,0,0,0,Edge-Ring 3
+lot15152,1,0,0,0,Scratch 1
+lot15129,1,0,0,0,Random 1
+lot15127,1,0,0,0,Random 1
+lot15119,3,0,0,0,Edge-Ring 3
+lot9305,1,0,0,0,Edge-Loc 1
+lot15090,23,0,0,0,none 23
+lot15075,23,0,0,0,none 23
+lot9268,1,0,0,0,Edge-Ring 1
+lot15,22,0,0,0,none 22
+lot149,24,0,0,0,none 24
+lot14879,1,0,0,0,Scratch 1
+lot9241,2,0,0,0,"Edge-Loc 1, Center 1"
+lot43770,25,0,0,0,none 25
+lot9159,1,0,0,0,Loc 1
+lot9015,1,0,0,0,Edge-Ring 1
+lot43870,25,0,0,0,none 25
+lot43869,25,0,0,0,none 25
+lot43867,25,0,0,0,"Random 15, none 8, Near-full 1, Loc 1"
+lot43854,25,0,0,0,none 25
+lot43852,25,0,0,0,"none 23, Edge-Loc 2"
+lot43847,25,0,0,0,none 25
+lot43844,25,0,0,0,none 25
+lot43837,25,0,0,0,none 25
+lot43823,25,0,0,0,none 25
+lot43802,25,0,0,0,"none 24, Near-full 1"
+lot43793,25,0,0,0,none 25
+lot17160,2,0,0,0,Loc 2
+lot43790,25,0,0,0,none 25
+lot15258,5,0,0,0,"Center 3, Edge-Loc 2"
+lot43971,25,0,0,0,"none 24, Edge-Loc 1"
+lot43968,25,0,0,0,none 25
+lot43961,25,0,0,0,"none 21, Edge-Ring 3, Loc 1"
+lot43959,25,0,0,0,"none 23, Edge-Ring 1, Loc 1"
+lot43958,25,0,0,0,"none 21, Edge-Ring 4"
+lot17148,11,0,0,0,"Donut 10, Center 1"
+lot17141,9,0,0,0,Donut 9
+lot43951,25,0,0,0,"none 23, Center 1, Edge-Loc 1"
+lot17139,2,0,0,0,Donut 2
+lot43937,25,0,0,0,"none 24, Loc 1"
+lot43936,25,0,0,0,none 25
+lot17130,11,0,0,0,"Donut 10, Loc 1"
+lot43920,25,0,0,0,"none 23, Scratch 1, Loc 1"
+lot17123,2,0,0,0,Edge-Loc 2
+lot43903,25,0,0,0,"none 24, Center 1"
+lot43898,25,0,0,0,"none 23, Center 2"
+lot17121,1,0,0,0,Donut 1
+lot44038,25,0,0,0,"none 23, Scratch 2"
+lot17091,1,0,0,0,Edge-Loc 1
+lot44033,25,0,0,0,"none 24, Center 1"
+lot44032,25,0,0,0,"none 22, Random 1, Edge-Loc 1, Edge-Ring 1"
+lot17071,1,0,0,0,Scratch 1
+lot17034,1,0,0,0,Edge-Loc 1
+lot16988,3,0,0,0,"Donut 2, Loc 1"
+lot16827,2,0,0,0,Edge-Loc 2
+lot16775,1,0,0,0,Loc 1
+lot16716,1,0,0,0,Edge-Loc 1
+lot43994,25,0,0,0,"none 22, Edge-Loc 3"
+lot16709,1,0,0,0,Center 1
+lot10830,1,0,0,0,Center 1
+lot17626,2,0,0,0,Center 2
+lot17625,5,0,0,0,Center 5
+lot44125,25,0,0,0,"none 24, Edge-Loc 1"
+lot44123,25,0,0,0,none 25
+lot44117,25,0,0,0,none 25
+lot44111,25,0,0,0,none 25
+lot4411,1,0,0,0,Edge-Loc 1
+lot44102,25,0,0,0,none 25
+lot44101,25,0,0,0,none 25
+lot17559,1,0,0,0,Loc 1
+lot44094,25,0,0,0,none 25
+lot44091,25,0,0,0,"none 24, Edge-Loc 1"
+lot17448,1,0,0,0,Loc 1
+lot44079,25,0,0,0,none 25
+lot17441,4,0,0,0,Scratch 4
+lot17374,1,0,0,0,Loc 1
+lot44072,25,0,0,0,"none 24, Edge-Loc 1"
+lot44064,25,0,0,0,"none 24, Loc 1"
+lot44226,24,0,0,0,"none 23, Loc 1"
+lot44214,20,0,0,0,none 20
+lot44208,20,0,0,0,none 20
+lot44205,20,0,0,0,none 20
+lot44204,16,0,0,0,"none 15, Edge-Loc 1"
+lot17370,3,0,0,0,"Center 2, Random 1"
+lot44188,25,0,0,0,none 25
+lot44185,25,0,0,0,"none 24, Near-full 1"
+lot17331,1,0,0,0,Scratch 1
+lot44164,25,0,0,0,Edge-Ring 25
+lot44163,25,0,0,0,Edge-Ring 25
+lot44154,25,0,0,0,none 25
+lot44153,25,0,0,0,none 25
+lot17304,1,0,0,0,Center 1
+lot44140,25,0,0,0,"none 23, Scratch 1, Edge-Loc 1"
+lot17262,15,0,0,0,Edge-Ring 15
+lot17253,1,0,0,0,Edge-Loc 1
+lot17220,2,0,0,0,Loc 2
+lot44295,16,0,0,0,none 16
+lot44290,18,0,0,0,none 18
+lot17183,1,0,0,0,Loc 1
+lot44280,22,0,0,0,"none 20, Edge-Ring 1, Loc 1"
+lot44275,21,0,0,0,"none 18, Scratch 1, Center 1, Edge-Loc 1"
+lot44273,21,0,0,0,none 21
+lot44260,20,0,0,0,"none 19, Scratch 1"
+lot44259,21,0,0,0,"none 19, Edge-Loc 2"
+lot17175,1,0,0,0,Loc 1
+lot44256,22,0,0,0,none 22
+lot44246,23,0,0,0,none 23
+lot44242,21,0,0,0,none 21
+lot17161,2,0,0,0,Center 2
+lot18253,1,0,0,0,Loc 1
+lot44411,21,0,0,0,none 21
+lot44402,23,0,0,0,"none 22, Scratch 1"
+lot44400,21,0,0,0,"none 20, Center 1"
+lot44399,23,0,0,0,"none 22, Edge-Loc 1"
+lot44393,17,0,0,0,none 17
+lot44388,21,0,0,0,none 21
+lot44387,19,0,0,0,none 19
+lot44385,19,0,0,0,"none 18, Edge-Loc 1"
+lot44383,22,0,0,0,none 22
+lot44382,19,0,0,0,none 19
+lot44377,19,0,0,0,none 19
+lot44357,22,0,0,0,"none 20, Loc 1, Edge-Loc 1"
+lot44356,20,0,0,0,none 20
+lot44342,24,0,0,0,"none 22, Edge-Loc 1, Center 1"
+lot18193,1,0,0,0,Loc 1
+lot44320,21,0,0,0,"none 19, Center 2"
+lot44495,25,0,0,0,none 25
+lot4449,1,0,0,0,Edge-Loc 1
+lot18162,1,0,0,0,Loc 1
+lot18161,1,0,0,0,Loc 1
+lot18101,1,0,0,0,Loc 1
+lot44464,22,0,0,0,"none 21, Edge-Loc 1"
+lot44460,21,0,0,0,"none 19, Loc 2"
+lot44456,20,0,0,0,"none 19, Edge-Loc 1"
+lot44453,22,0,0,0,"none 19, Scratch 1, Loc 1, Edge-Loc 1"
+lot4445,1,0,0,0,Edge-Loc 1
+lot44443,20,0,0,0,none 20
+lot44431,21,0,0,0,none 21
+lot44428,23,0,0,0,"none 22, Edge-Loc 1"
+lot44420,24,0,0,0,"none 23, Edge-Ring 1"
+lot18083,4,0,0,0,Edge-Loc 4
+lot44414,21,0,0,0,none 21
+lot44588,25,0,0,0,"none 24, Loc 1"
+lot44578,25,0,0,0,none 25
+lot44569,25,0,0,0,none 25
+lot44566,25,0,0,0,none 25
+lot44565,25,0,0,0,"none 24, Loc 1"
+lot44563,25,0,0,0,none 25
+lot44538,25,0,0,0,"none 24, Edge-Loc 1"
+lot44534,25,0,0,0,none 25
+lot44533,25,0,0,0,"none 24, Loc 1"
+lot17996,1,0,0,0,Center 1
+lot17995,1,0,0,0,Scratch 1
+lot44515,25,0,0,0,none 25
+lot17943,1,0,0,0,Loc 1
+lot17937,1,0,0,0,Scratch 1
+lot44505,25,0,0,0,none 25
+lot44501,25,0,0,0,"none 24, Loc 1"
+lot44757,25,0,0,0,none 25
+lot44751,25,0,0,0,none 25
+lot17918,1,0,0,0,Edge-Loc 1
+lot44746,25,0,0,0,"none 24, Edge-Loc 1"
+lot44656,25,0,0,0,none 25
+lot44650,25,0,0,0,none 25
+lot17909,2,0,0,0,"Edge-Loc 1, Loc 1"
+lot44634,25,0,0,0,none 25
+lot44633,25,0,0,0,"none 24, Scratch 1"
+lot17797,1,0,0,0,Loc 1
+lot44618,25,0,0,0,none 25
+lot44606,25,0,0,0,none 25
+lot44599,25,0,0,0,"none 24, Loc 1"
+lot44597,25,0,0,0,"none 24, Loc 1"
+lot44596,25,0,0,0,"none 24, Scratch 1"
+lot44595,25,0,0,0,none 25
+lot44875,22,0,0,0,"none 20, Center 2"
+lot44873,24,0,0,0,none 24
+lot44871,25,0,0,0,"none 24, Loc 1"
+lot44866,25,0,0,0,"none 24, Loc 1"
+lot44865,24,0,0,0,"none 22, Edge-Loc 2"
+lot44855,25,0,0,0,none 25
+lot44852,21,0,0,0,"none 19, Loc 1, Edge-Loc 1"
+lot17709,1,0,0,0,Loc 1
+lot44840,24,0,0,0,none 24
+lot44838,25,0,0,0,none 25
+lot44828,25,0,0,0,none 25
+lot44819,25,0,0,0,none 25
+lot17698,1,0,0,0,Center 1
+lot18746,10,0,0,0,Edge-Ring 10
+lot44764,25,0,0,0,"none 24, Scratch 1"
+lot44761,25,0,0,0,"none 23, Center 1, Scratch 1"
+lot44956,23,0,0,0,none 23
+lot44954,24,0,0,0,none 24
+lot44952,25,0,0,0,none 25
+lot44946,23,0,0,0,none 23
+lot44934,25,0,0,0,none 25
+lot44929,25,0,0,0,none 25
+lot44922,24,0,0,0,none 24
+lot44917,25,0,0,0,"none 24, Edge-Loc 1"
+lot44915,24,0,0,0,none 24
+lot44907,23,0,0,0,none 23
+lot44905,25,0,0,0,"none 24, Center 1"
+lot44903,23,0,0,0,none 23
+lot18737,3,0,0,0,Random 3
+lot44891,24,0,0,0,"none 23, Donut 1"
+lot44888,25,0,0,0,none 25
+lot18734,1,0,0,0,Random 1
+lot45025,23,0,0,0,"none 22, Edge-Loc 1"
+lot45021,24,0,0,0,"none 23, Edge-Loc 1"
+lot45020,25,0,0,0,"none 23, Loc 1, Center 1"
+lot45019,25,0,0,0,none 25
+lot45005,23,0,0,0,"none 22, Loc 1"
+lot45004,23,0,0,0,none 23
+lot18707,1,0,0,0,Edge-Loc 1
+lot45000,25,0,0,0,none 25
+lot44997,25,0,0,0,none 25
+lot44996,25,0,0,0,none 25
+lot44995,23,0,0,0,none 23
+lot44983,25,0,0,0,none 25
+lot44979,22,0,0,0,none 22
+lot44971,25,0,0,0,none 25
+lot44958,24,0,0,0,"none 23, Edge-Loc 1"
+lot18598,1,0,0,0,Loc 1
+lot18560,1,0,0,0,Loc 1
+lot45099,24,0,0,0,"none 22, Center 1, Edge-Loc 1"
+lot45095,25,0,0,0,none 25
+lot45088,25,0,0,0,none 25
+lot45076,24,0,0,0,none 24
+lot18532,1,0,0,0,Edge-Loc 1
+lot45071,23,0,0,0,none 23
+lot45066,25,0,0,0,none 25
+lot45065,24,0,0,0,"none 23, Edge-Loc 1"
+lot18494,1,0,0,0,Scratch 1
+lot45048,24,0,0,0,none 24
+lot45044,25,0,0,0,none 25
+lot45039,25,0,0,0,"none 24, Edge-Loc 1"
+lot18483,1,0,0,0,Loc 1
+lot45032,24,0,0,0,none 24
+lot45027,25,0,0,0,none 25
+lot45185,25,0,0,0,none 25
+lot45182,25,0,0,0,none 25
+lot45174,25,0,0,0,"none 24, Edge-Loc 1"
+lot45170,25,0,0,0,none 25
+lot45157,24,0,0,0,none 24
+lot45148,23,0,0,0,none 23
+lot45141,25,0,0,0,none 25
+lot45138,25,0,0,0,none 25
+lot45136,25,0,0,0,none 25
+lot18400,3,0,0,0,Edge-Ring 3
+lot45114,25,0,0,0,none 25
+lot45112,25,0,0,0,none 25
+lot18399,4,0,0,0,Edge-Ring 4
+lot45110,25,0,0,0,none 25
+lot45105,25,0,0,0,none 25
+lot45104,23,0,0,0,none 23
+lot14307,2,0,0,0,Loc 2
+lot14260,12,0,0,0,Edge-Ring 12
+lot45245,25,0,0,0,"none 24, Loc 1"
+lot45244,25,0,0,0,none 25
+lot45243,25,0,0,0,"none 18, Near-full 4, Edge-Loc 2, Loc 1"
+lot45230,24,0,0,0,none 24
+lot18383,1,0,0,0,Loc 1
+lot45217,24,0,0,0,none 24
+lot45216,25,0,0,0,"none 24, Edge-Loc 1"
+lot45207,24,0,0,0,none 24
+lot183,23,0,0,0,none 23
+lot45204,25,0,0,0,"none 24, Center 1"
+lot45202,25,0,0,0,none 25
+lot45198,24,0,0,0,none 24
+lot45188,24,0,0,0,none 24
+lot45186,25,0,0,0,none 25
+lot45252,24,0,0,0,"none 23, Random 1"
+lot45248,25,0,0,0,none 25
+lot14866,1,0,0,0,Scratch 1
+lot14855,25,0,0,0,Edge-Ring 25
+lot14837,1,0,0,0,Scratch 1
+lot14809,1,0,0,0,Scratch 1
+lot14768,25,0,0,0,Edge-Ring 25
+lot14655,7,0,0,0,Edge-Loc 7
+lot146,24,0,0,0,none 24
+lot14524,24,0,0,0,Edge-Ring 24
+lot14502,1,0,0,0,Edge-Loc 1
+lot14495,3,0,0,0,Loc 3
+lot14489,2,0,0,0,Edge-Loc 2
+lot14374,1,0,0,0,Loc 1
+lot14347,1,0,0,0,Loc 1
+lot14340,1,0,0,0,Loc 1
+lot1828,1,0,0,0,Donut 1
+lot19250,1,0,0,0,Loc 1
+lot45310,25,0,0,0,"none 19, Edge-Loc 6"
+lot45299,25,0,0,0,"none 23, Edge-Loc 2"
+lot45280,25,0,0,0,none 25
+lot19243,5,0,0,0,Center 5
+lot19231,2,0,0,0,"Loc 1, Center 1"
+lot45275,25,0,0,0,"none 24, Edge-Loc 1"
+lot45273,25,0,0,0,"none 24, Center 1"
+lot45272,25,0,0,0,"none 24, Loc 1"
+lot19205,1,0,0,0,Scratch 1
+lot45263,25,0,0,0,none 25
+lot19204,1,0,0,0,Loc 1
+lot19190,2,0,0,0,Loc 2
+lot4526,2,0,0,0,Edge-Loc 2
+lot45253,25,0,0,0,none 25
+lot19181,1,0,0,0,Scratch 1
+lot45451,25,0,0,0,none 25
+lot45449,25,0,0,0,"none 24, Edge-Loc 1"
+lot45447,25,0,0,0,"none 24, Random 1"
+lot45438,25,0,0,0,"none 24, Loc 1"
+lot45434,25,0,0,0,"none 22, Edge-Loc 2, Center 1"
+lot19119,5,0,0,0,"Edge-Loc 3, Loc 2"
+lot45418,25,0,0,0,"none 24, Edge-Loc 1"
+lot45411,25,0,0,0,"none 23, Scratch 1, Near-full 1"
+lot45400,25,0,0,0,"none 23, Edge-Loc 2"
+lot191,23,0,0,0,none 23
+lot45383,25,0,0,0,"none 24, Edge-Loc 1"
+lot1907,1,0,0,0,Edge-Loc 1
+lot18810,2,0,0,0,"Center 1, Scratch 1"
+lot18766,1,0,0,0,Loc 1
+lot1875,2,0,0,0,Edge-Ring 2
+lot1418,12,0,0,0,Edge-Loc 12
+lot1416,1,0,0,0,Donut 1
+lot14096,1,0,0,0,Edge-Loc 1
+lot14054,1,0,0,0,Center 1
+lot13991,1,0,0,0,Loc 1
+lot13967,24,0,0,0,Edge-Ring 24
+lot13960,25,0,0,0,Edge-Ring 25
+lot13938,1,0,0,0,Scratch 1
+lot13900,1,0,0,0,Edge-Loc 1
+lot13877,1,0,0,0,Loc 1
+lot13714,25,0,0,0,Edge-Ring 25
+lot13599,7,0,0,0,Edge-Ring 7
+lot13557,1,0,0,0,Center 1
+lot195,24,0,0,0,"none 23, Edge-Ring 1"
+lot45464,25,0,0,0,"none 23, Center 1, Scratch 1"
+lot45453,25,0,0,0,"none 23, Random 2"
+lot45583,24,0,0,0,none 24
+lot45580,25,0,0,0,"none 24, Loc 1"
+lot45571,25,0,0,0,"none 19, Edge-Loc 2, Center 2, Random 1, Donut 1"
+lot19496,1,0,0,0,Loc 1
+lot19418,2,0,0,0,Loc 2
+lot45555,25,0,0,0,"none 22, Center 2, Edge-Loc 1"
+lot19404,2,0,0,0,"Loc 1, Scratch 1"
+lot19397,1,0,0,0,Loc 1
+lot19390,10,0,0,0,"Loc 8, Center 2"
+lot19386,1,0,0,0,Loc 1
+lot19357,1,0,0,0,Loc 1
+lot4550,1,0,0,0,Scratch 1
+lot45475,24,0,0,0,none 24
+lot19331,5,0,0,0,"Loc 3, Donut 2"
+lot14216,1,0,0,0,Scratch 1
+lot142,22,0,0,0,"none 20, Edge-Loc 1, Near-full 1"
+lot13398,2,0,0,0,Center 2
+lot13376,1,0,0,0,Center 1
+lot13087,1,0,0,0,Edge-Loc 1
+lot13054,1,0,0,0,Center 1
+lot13007,2,0,0,0,Edge-Loc 2
+lot12998,1,0,0,0,Edge-Loc 1
+lot12962,1,0,0,0,Center 1
+lot12909,25,0,0,0,Edge-Ring 25
+lot12851,1,0,0,0,Center 1
+lot12825,1,0,0,0,Edge-Loc 1
+lot12777,7,0,0,0,Edge-Ring 7
+lot12768,25,0,0,0,Edge-Ring 25
+lot45618,25,0,0,0,none 25
+lot19326,1,0,0,0,Loc 1
+lot45599,25,0,0,0,"none 24, Loc 1"
+lot19289,4,0,0,0,"Donut 3, Loc 1"
+lot19259,1,0,0,0,Center 1
+lot19252,9,0,0,0,"Center 5, Loc 2, Donut 2"
+lot20143,1,0,0,0,Edge-Ring 1
+lot45708,25,0,0,0,"none 18, Edge-Loc 4, Loc 2, Scratch 1"
+lot45702,25,0,0,0,"none 24, Edge-Loc 1"
+lot20123,3,0,0,0,Edge-Ring 3
+lot45689,25,0,0,0,none 25
+lot45688,25,0,0,0,"none 24, Loc 1"
+lot45682,25,0,0,0,none 25
+lot4568,1,0,0,0,Edge-Loc 1
+lot45671,20,0,0,0,none 20
+lot20119,1,0,0,0,Edge-Ring 1
+lot45658,23,0,0,0,"none 22, Edge-Loc 1"
+lot19915,1,0,0,0,Loc 1
+lot19906,1,0,0,0,Center 1
+lot134,24,0,0,0,"none 22, Edge-Loc 2"
+lot45834,25,0,0,0,"none 23, Edge-Loc 2"
+lot45833,25,0,0,0,none 25
+lot4583,1,0,0,0,Edge-Loc 1
+lot19862,2,0,0,0,Random 2
+lot19858,25,0,0,0,Edge-Ring 25
+lot45814,25,0,0,0,none 25
+lot45803,25,0,0,0,"none 22, Edge-Loc 2, Center 1"
+lot19851,23,0,0,0,Edge-Ring 23
+lot45781,25,0,0,0,"none 22, Edge-Loc 3"
+lot4578,2,0,0,0,"Edge-Ring 1, Edge-Loc 1"
+lot45779,24,0,0,0,"none 23, Edge-Loc 1"
+lot45766,25,0,0,0,"none 22, Edge-Loc 3"
+lot45756,25,0,0,0,"none 19, Edge-Loc 5, Loc 1"
+lot19850,25,0,0,0,Edge-Ring 25
+lot45747,25,0,0,0,"none 21, Edge-Loc 3, Loc 1"
+lot45732,25,0,0,0,"none 21, Edge-Loc 3, Loc 1"
+lot19848,13,0,0,0,Edge-Ring 13
+lot45930,25,0,0,0,none 25
+lot19701,1,0,0,0,Loc 1
+lot45923,25,0,0,0,"none 24, Edge-Loc 1"
+lot19690,1,0,0,0,Scratch 1
+lot19688,1,0,0,0,Edge-Loc 1
+lot45892,25,0,0,0,"none 22, Edge-Loc 3"
+lot45888,25,0,0,0,"none 22, Edge-Loc 2, Scratch 1"
+lot19528,1,0,0,0,Loc 1
+lot19512,4,0,0,0,Edge-Loc 4
+lot45860,25,0,0,0,"none 23, Scratch 2"
+lot20733,25,0,0,0,Edge-Ring 25
+lot45851,25,0,0,0,"none 22, Edge-Loc 3"
+lot45848,25,0,0,0,"none 24, Loc 1"
+lot45844,25,0,0,0,"none 22, Edge-Loc 2, Loc 1"
+lot20732,25,0,0,0,Edge-Ring 25
+lot46034,25,0,0,0,"none 24, Center 1"
+lot46026,25,0,0,0,none 25
+lot46024,25,0,0,0,"none 24, Loc 1"
+lot46022,23,0,0,0,none 23
+lot20730,24,0,0,0,Edge-Ring 24
+lot20606,2,0,0,0,Edge-Ring 2
+lot46008,25,0,0,0,"none 23, Edge-Loc 1, Loc 1"
+lot46005,25,0,0,0,none 25
+lot45996,25,0,0,0,"none 24, Edge-Loc 1"
+lot45987,25,0,0,0,"none 24, Center 1"
+lot20587,3,0,0,0,Edge-Ring 3
+lot45981,25,0,0,0,none 25
+lot20568,23,0,0,0,Edge-Ring 23
+lot20533,1,0,0,0,Center 1
+lot45966,25,0,0,0,"none 24, Loc 1"
+lot45959,25,0,0,0,none 25
+lot12760,25,0,0,0,Edge-Ring 25
+lot12747,24,0,0,0,Edge-Ring 24
+lot12745,24,0,0,0,Edge-Ring 24
+lot126,24,0,0,0,"none 22, Edge-Loc 2"
+lot12484,1,0,0,0,Center 1
+lot12480,1,0,0,0,Edge-Loc 1
+lot12443,1,0,0,0,Center 1
+lot12221,2,0,0,0,Loc 2
+lot122,22,0,0,0,"none 21, Scratch 1"
+lot12107,1,0,0,0,Loc 1
+lot12088,1,0,0,0,Center 1
+lot12076,6,0,0,0,"Center 4, Loc 2"
+lot20491,1,0,0,0,Center 1
+lot11988,25,0,0,0,Edge-Ring 25
+lot20465,1,0,0,0,Scratch 1
+lot46041,25,0,0,0,"none 23, Center 2"
+lot46134,25,0,0,0,none 25
+lot20421,1,0,0,0,Loc 1
+lot46131,25,0,0,0,none 25
+lot20396,1,0,0,0,Edge-Loc 1
+lot20347,1,0,0,0,Edge-Loc 1
+lot46097,25,0,0,0,"none 23, Loc 2"
+lot46096,25,0,0,0,none 25
+lot46077,25,0,0,0,"none 23, Random 1, Edge-Loc 1"
+lot20327,2,0,0,0,Center 2
+lot46065,25,0,0,0,none 25
+lot46062,25,0,0,0,none 25
+lot46058,25,0,0,0,"none 24, Scratch 1"
+lot20255,2,0,0,0,Edge-Ring 2
+lot46044,25,0,0,0,none 25
+lot12767,25,0,0,0,Edge-Ring 25
+lot12765,25,0,0,0,Edge-Ring 25
+lot46235,25,0,0,0,"none 24, Edge-Loc 1"
+lot46219,25,0,0,0,none 25
+lot46214,25,0,0,0,"none 24, Loc 1"
+lot2023,2,0,0,0,"Edge-Loc 1, Loc 1"
+lot20146,1,0,0,0,Scratch 1
+lot46192,25,0,0,0,none 25
+lot46184,25,0,0,0,none 25
+lot46179,25,0,0,0,none 25
+lot46177,25,0,0,0,"none 24, Scratch 1"
+lot46176,25,0,0,0,"none 24, Loc 1"
+lot46173,25,0,0,0,none 25
+lot21120,1,0,0,0,Loc 1
+lot46158,25,0,0,0,none 25
+lot46151,25,0,0,0,none 25
+lot46136,25,0,0,0,none 25
+lot46135,25,0,0,0,none 25
+lot46330,25,0,0,0,"none 24, Edge-Loc 1"
+lot46328,25,0,0,0,"none 23, Edge-Loc 1, Loc 1"
+lot46322,25,0,0,0,none 25
+lot46313,25,0,0,0,"none 24, Loc 1"
+lot46310,25,0,0,0,none 25
+lot46305,25,0,0,0,"none 24, Scratch 1"
+lot46300,25,0,0,0,"none 24, Edge-Loc 1"
+lot21043,25,0,0,0,Edge-Ring 25
+lot21041,24,0,0,0,Edge-Ring 24
+lot46284,25,0,0,0,none 25
+lot46272,25,0,0,0,none 25
+lot46262,25,0,0,0,"none 22, Edge-Loc 1, Loc 1, Scratch 1"
+lot46251,25,0,0,0,"none 24, Edge-Loc 1"
+lot46250,25,0,0,0,"none 24, Scratch 1"
+lot20980,1,0,0,0,Edge-Loc 1
+lot20961,1,0,0,0,Scratch 1
+lot46400,25,0,0,0,"none 24, Scratch 1"
+lot46399,25,0,0,0,none 25
+lot46396,25,0,0,0,none 25
+lot46385,25,0,0,0,"none 22, Scratch 1, Center 1, Loc 1"
+lot46383,25,0,0,0,"none 24, Edge-Loc 1"
+lot46382,25,0,0,0,"none 24, Loc 1"
+lot46380,25,0,0,0,none 25
+lot46379,25,0,0,0,none 25
+lot20916,1,0,0,0,Loc 1
+lot46369,25,0,0,0,"none 24, Scratch 1"
+lot46365,25,0,0,0,none 25
+lot46359,24,0,0,0,"none 22, Loc 2"
+lot46347,25,0,0,0,"none 23, Loc 1, Edge-Loc 1"
+lot20911,25,0,0,0,Edge-Ring 25
+lot46341,25,0,0,0,none 25
+lot46335,25,0,0,0,"none 23, Scratch 1, Edge-Loc 1"
+lot4648,3,0,0,0,Edge-Loc 3
+lot46478,24,0,0,0,"none 23, Center 1"
+lot46477,25,0,0,0,none 25
+lot46475,24,0,0,0,none 24
+lot46466,23,0,0,0,"none 22, Edge-Loc 1"
+lot46460,25,0,0,0,none 25
+lot46456,25,0,0,0,none 25
+lot46454,23,0,0,0,"none 22, Center 1"
+lot20908,25,0,0,0,Edge-Ring 25
+lot46441,25,0,0,0,none 25
+lot46435,25,0,0,0,none 25
+lot46432,25,0,0,0,none 25
+lot20798,2,0,0,0,Loc 2
+lot46419,25,0,0,0,none 25
+lot46413,25,0,0,0,none 25
+lot46408,25,0,0,0,"none 24, Loc 1"
+lot46561,25,0,0,0,"none 23, Edge-Loc 2"
+lot46557,25,0,0,0,none 25
+lot46546,25,0,0,0,none 25
+lot46536,25,0,0,0,none 25
+lot46535,25,0,0,0,none 25
+lot46530,25,0,0,0,none 25
+lot46524,24,0,0,0,none 24
+lot46521,22,0,0,0,none 22
+lot46518,21,0,0,0,none 21
+lot46516,24,0,0,0,"none 23, Scratch 1"
+lot46512,22,0,0,0,none 22
+lot20783,1,0,0,0,Edge-Loc 1
+lot46505,22,0,0,0,none 22
+lot20781,2,0,0,0,Loc 2
+lot46491,24,0,0,0,none 24
+lot46483,24,0,0,0,none 24
+lot20780,1,0,0,0,Edge-Loc 1
+lot4665,1,0,0,0,Edge-Loc 1
+lot20778,1,0,0,0,Edge-Loc 1
+lot20738,25,0,0,0,Edge-Ring 25
+lot46631,25,0,0,0,none 25
+lot46624,25,0,0,0,"none 24, Loc 1"
+lot46616,25,0,0,0,"none 24, Scratch 1"
+lot46612,25,0,0,0,none 25
+lot20735,25,0,0,0,Edge-Ring 25
+lot46596,25,0,0,0,none 25
+lot46594,25,0,0,0,none 25
+lot46591,25,0,0,0,none 25
+lot21646,5,0,0,0,"Loc 2, Donut 2, Edge-Loc 1"
+lot46579,25,0,0,0,"none 24, Edge-Loc 1"
+lot21639,1,0,0,0,Loc 1
+lot46572,25,0,0,0,none 25
+lot21580,25,0,0,0,Edge-Ring 25
+lot46733,25,0,0,0,none 25
+lot46729,23,0,0,0,none 23
+lot46726,24,0,0,0,none 24
+lot46724,25,0,0,0,none 25
+lot46720,20,0,0,0,"none 18, Scratch 1, Edge-Loc 1"
+lot46718,23,0,0,0,"none 22, Edge-Loc 1"
+lot46705,25,0,0,0,none 25
+lot21552,1,0,0,0,Edge-Loc 1
+lot46700,24,0,0,0,none 24
+lot2155,25,0,0,0,Edge-Ring 25
+lot21534,1,0,0,0,Center 1
+lot46671,25,0,0,0,"none 23, Loc 1, Scratch 1"
+lot4667,3,0,0,0,"Edge-Loc 2, Edge-Ring 1"
+lot46664,24,0,0,0,"none 23, Edge-Loc 1"
+lot46661,25,0,0,0,none 25
+lot46811,25,0,0,0,"none 24, Scratch 1"
+lot2151,24,0,0,0,Edge-Ring 24
+lot2149,25,0,0,0,Edge-Ring 25
+lot46793,25,0,0,0,"none 23, Edge-Loc 2"
+lot46789,25,0,0,0,"none 21, Edge-Loc 3, Center 1"
+lot21484,1,0,0,0,Edge-Ring 1
+lot46783,25,0,0,0,"none 23, Loc 1, Edge-Ring 1"
+lot46780,25,0,0,0,"none 24, Scratch 1"
+lot21465,1,0,0,0,Edge-Loc 1
+lot46774,25,0,0,0,"none 23, Edge-Ring 1, Loc 1"
+lot21444,2,0,0,0,Random 2
+lot46766,25,0,0,0,"none 23, Edge-Ring 1, Loc 1"
+lot46762,25,0,0,0,none 25
+lot46759,25,0,0,0,"none 24, Loc 1"
+lot46756,25,0,0,0,none 25
+lot46755,25,0,0,0,"none 24, Edge-Loc 1"
+lot46879,25,0,0,0,"none 24, Edge-Loc 1"
+lot46877,25,0,0,0,"none 24, Edge-Loc 1"
+lot21426,1,0,0,0,Scratch 1
+lot46861,25,0,0,0,"none 23, Edge-Loc 2"
+lot46858,25,0,0,0,"none 22, Edge-Loc 2, Random 1"
+lot2137,1,0,0,0,Scratch 1
+lot46848,25,0,0,0,none 25
+lot46843,25,0,0,0,"none 24, Edge-Loc 1"
+lot21257,1,0,0,0,Scratch 1
+lot21234,1,0,0,0,Scratch 1
+lot46827,25,0,0,0,"none 22, Edge-Loc 1, Loc 1, Center 1"
+lot46823,25,0,0,0,"none 24, Edge-Ring 1"
+lot46819,25,0,0,0,"none 24, Edge-Ring 1"
+lot46817,25,0,0,0,none 25
+lot21149,1,0,0,0,Loc 1
+lot22183,2,0,0,0,Loc 2
+lot46959,25,0,0,0,"none 24, Center 1"
+lot46952,25,0,0,0,"none 23, Scratch 2"
+lot21977,1,0,0,0,Loc 1
+lot21964,1,0,0,0,Edge-Loc 1
+lot46943,25,0,0,0,"none 24, Edge-Loc 1"
+lot21960,1,0,0,0,Loc 1
+lot46940,25,0,0,0,"none 23, Edge-Loc 1, Center 1"
+lot46935,25,0,0,0,"none 23, Edge-Loc 1, Scratch 1"
+lot46925,25,0,0,0,"none 24, Edge-Loc 1"
+lot46920,25,0,0,0,"none 24, Edge-Loc 1"
+lot45700,25,0,0,0,"none 24, Edge-Loc 1"
+lot21908,1,0,0,0,Loc 1
+lot219,24,0,0,0,none 24
+lot21879,1,0,0,0,Center 1
+lot21853,1,0,0,0,Scratch 1
+lot21844,2,0,0,0,Scratch 2
+lot11960,1,0,0,0,Loc 1
+lot11959,1,0,0,0,Loc 1
+lot11915,1,0,0,0,Center 1
+lot11909,1,0,0,0,Donut 1
+lot11872,1,0,0,0,Edge-Loc 1
+lot11868,1,0,0,0,Edge-Loc 1
+lot118,23,0,0,0,"none 22, Loc 1"
+lot11766,1,0,0,0,Edge-Loc 1
+lot11756,1,0,0,0,Scratch 1
+lot11574,2,0,0,0,Edge-Loc 2
+lot11564,1,0,0,0,Center 1
+lot11464,1,0,0,0,Loc 1
+lot11438,1,0,0,0,Loc 1
+lot21797,7,0,0,0,Loc 7
+lot21758,7,0,0,0,Random 7
+lot11316,1,0,0,0,Edge-Loc 1
+lot47067,25,0,0,0,none 25
+lot21732,1,0,0,0,Loc 1
+lot47056,25,0,0,0,none 25
+lot47050,25,0,0,0,none 25
+lot21723,2,0,0,0,"Edge-Ring 1, Loc 1"
+lot21714,1,0,0,0,Loc 1
+lot47018,25,0,0,0,"none 24, Edge-Loc 1"
+lot47008,25,0,0,0,"none 23, Edge-Loc 2"
+lot21647,2,0,0,0,Edge-Loc 2
+lot22733,1,0,0,0,Loc 1
+lot46987,25,0,0,0,none 25
+lot46982,25,0,0,0,none 25
+lot22711,1,0,0,0,Edge-Loc 1
+lot226,24,0,0,0,none 24
+lot22513,1,0,0,0,Edge-Loc 1
+lot46970,25,0,0,0,none 25
+lot22502,11,0,0,0,"Donut 9, Loc 2"
+lot22483,25,0,0,0,Edge-Ring 25
+lot22480,25,0,0,0,Edge-Ring 25
+lot22479,25,0,0,0,Edge-Ring 25
+lot22469,4,0,0,0,Edge-Ring 4
+lot47129,25,0,0,0,"none 24, Scratch 1"
+lot22418,1,0,0,0,Edge-Loc 1
+lot47125,25,0,0,0,none 25
+lot47114,25,0,0,0,"none 21, Loc 2, Donut 1, Edge-Loc 1"
+lot47108,25,0,0,0,"none 24, Scratch 1"
+lot22349,1,0,0,0,Center 1
+lot47097,25,0,0,0,"none 24, Edge-Loc 1"
+lot47095,25,0,0,0,none 25
+lot2233,2,0,0,0,"Edge-Ring 1, Scratch 1"
+lot47075,25,0,0,0,"none 24, Loc 1"
+lot22238,1,0,0,0,Loc 1
+lot22216,1,0,0,0,Loc 1
+lot22206,1,0,0,0,Loc 1
+lot47242,25,0,0,0,"none 24, Loc 1"
+lot22193,10,0,0,0,"Center 9, Loc 1"
+lot47221,25,0,0,0,none 25
+lot47220,25,0,0,0,none 25
+lot23237,1,0,0,0,Scratch 1
+lot47211,25,0,0,0,"none 24, Edge-Loc 1"
+lot47201,25,0,0,0,"none 24, Edge-Loc 1"
+lot47197,25,0,0,0,none 25
+lot23199,1,0,0,0,Center 1
+lot47194,25,0,0,0,"none 24, Scratch 1"
+lot47191,25,0,0,0,"none 23, Loc 2"
+lot23186,1,0,0,0,Edge-Loc 1
+lot47171,25,0,0,0,none 25
+lot47168,25,0,0,0,"none 24, Edge-Loc 1"
+lot23175,1,0,0,0,Random 1
+lot23173,14,0,0,0,"Center 7, Loc 4, Donut 3"
+lot47316,25,0,0,0,"none 22, Center 2, Loc 1"
+lot47309,25,0,0,0,"none 24, Loc 1"
+lot23171,1,0,0,0,Random 1
+lot47299,25,0,0,0,none 25
+lot47290,25,0,0,0,none 25
+lot2315,1,0,0,0,Scratch 1
+lot47286,25,0,0,0,"none 23, Edge-Loc 1, Center 1"
+lot23108,25,0,0,0,Edge-Ring 25
+lot47275,25,0,0,0,none 25
+lot23104,24,0,0,0,Edge-Ring 24
+lot47260,25,0,0,0,"none 24, Loc 1"
+lot47256,25,0,0,0,none 25
+lot23002,1,0,0,0,Scratch 1
+lot47250,25,0,0,0,"none 23, Loc 1, Scratch 1"
+lot22941,2,0,0,0,Scratch 2
+lot47471,25,0,0,0,"none 16, Loc 7, Donut 1, Edge-Loc 1"
+lot229,24,0,0,0,none 24
+lot47440,25,0,0,0,"none 22, Near-full 1, Center 1, Loc 1"
+lot47436,25,0,0,0,"none 23, Edge-Loc 1, Loc 1"
+lot22866,1,0,0,0,Scratch 1
+lot47416,25,0,0,0,"none 24, Scratch 1"
+lot22754,1,0,0,0,Loc 1
+lot47414,25,0,0,0,"none 24, Edge-Loc 1"
+lot2377,25,0,0,0,Random 25
+lot47405,25,0,0,0,none 25
+lot47396,25,0,0,0,"none 24, Edge-Loc 1"
+lot23679,1,0,0,0,Edge-Loc 1
+lot23672,1,0,0,0,Edge-Loc 1
+lot4736,2,0,0,0,"Edge-Loc 1, Loc 1"
+lot47354,25,0,0,0,"none 23, Loc 1, Edge-Loc 1"
+lot11201,1,0,0,0,Center 1
+lot11177,1,0,0,0,Scratch 1
+lot11170,1,0,0,0,Edge-Ring 1
+lot11143,6,0,0,0,Edge-Loc 6
+lot11100,1,0,0,0,Edge-Loc 1
+lot11057,1,0,0,0,Random 1
+lot11056,1,0,0,0,Random 1
+lot11023,1,0,0,0,Center 1
+lot10942,14,0,0,0,Edge-Loc 14
+lot1,25,0,0,0,"none 24, Loc 1"
+lot9105,1,0,0,0,Center 1
+lot9026,1,0,0,0,Edge-Loc 1
+lot23664,1,0,0,0,Center 1
+lot47496,25,0,0,0,"none 19, Edge-Loc 3, Edge-Ring 3"
+lot23661,3,0,0,0,Center 3
+lot23658,17,0,0,0,Center 17
+lot5366,1,0,0,0,Edge-Loc 1
+lot5272,1,0,0,0,Edge-Ring 1
+lot5194,6,0,0,0,Edge-Ring 6
+lot5115,1,0,0,0,Loc 1
+lot51,20,0,0,0,none 20
+lot5,24,0,0,0,"none 23, Edge-Ring 1"
+lot489,20,0,0,0,"Center 11, Loc 7, none 2"
+lot4878,4,0,0,0,Edge-Loc 4
+lot4877,4,0,0,0,Edge-Loc 4
+lot4810,2,0,0,0,Edge-Loc 2
+lot4785,1,0,0,0,Edge-Loc 1
+lot47527,25,0,0,0,"none 16, Edge-Ring 7, Loc 1, Edge-Loc 1"
+lot23625,4,0,0,0,Center 4
+lot11286,2,0,0,0,"Center 1, Loc 1"
+lot11265,1,0,0,0,Loc 1
+lot11203,1,0,0,0,Scratch 1
+lot5688,1,0,0,0,Edge-Loc 1
+lot5684,1,0,0,0,Scratch 1
+lot5657,1,0,0,0,Edge-Loc 1
+lot5650,1,0,0,0,Edge-Loc 1
+lot5621,11,0,0,0,"Edge-Loc 7, Edge-Ring 4"
+lot5616,1,0,0,0,Edge-Loc 1
+lot56,21,0,0,0,none 21
+lot5593,1,0,0,0,Loc 1
+lot5504,3,0,0,0,Loc 3
+lot5483,1,0,0,0,Edge-Loc 1
+lot5452,1,0,0,0,Edge-Loc 1
+lot5448,1,0,0,0,Edge-Loc 1
+lot5429,1,0,0,0,Edge-Loc 1
+lot5402,2,0,0,0,Edge-Loc 2
+lot54,22,0,0,0,"none 21, Edge-Loc 1"
+lot5368,1,0,0,0,Edge-Loc 1
+lot23619,1,0,0,0,Center 1
+lot6061,1,0,0,0,Center 1
+lot6059,3,0,0,0,Center 3
+lot6039,1,0,0,0,Edge-Loc 1
+lot6022,4,0,0,0,Edge-Ring 4
+lot6001,2,0,0,0,Center 2
+lot23602,1,0,0,0,Center 1
+lot5930,2,0,0,0,Edge-Loc 2
+lot5917,10,0,0,0,Edge-Loc 10
+lot5912,1,0,0,0,Loc 1
+lot5908,2,0,0,0,Edge-Loc 2
+lot5899,3,0,0,0,Edge-Loc 3
+lot5896,4,0,0,0,Edge-Loc 4
+lot5888,1,0,0,0,Loc 1
+lot5831,1,0,0,0,Loc 1
+lot5800,3,0,0,0,Edge-Loc 3
+lot6344,3,0,0,0,Loc 3
+lot6319,1,0,0,0,Center 1
+lot6318,1,0,0,0,Center 1
+lot6316,11,0,0,0,Loc 11
+lot6262,3,0,0,0,Center 3
+lot6248,1,0,0,0,Edge-Loc 1
+lot6232,2,0,0,0,Loc 2
+lot6230,1,0,0,0,Loc 1
+lot6228,1,0,0,0,Loc 1
+lot6222,3,0,0,0,Edge-Loc 3
+lot6216,1,0,0,0,Edge-Loc 1
+lot6194,1,0,0,0,Edge-Loc 1
+lot6180,1,0,0,0,Center 1
+lot6157,1,0,0,0,Edge-Loc 1
+lot6114,1,0,0,0,Center 1
+lot6094,1,0,0,0,Edge-Ring 1
+lot7265,1,0,0,0,Edge-Loc 1
+lot7264,1,0,0,0,Edge-Loc 1
+lot7258,5,0,0,0,"Loc 3, Edge-Loc 1, Center 1"
+lot7245,4,0,0,0,"Loc 3, Edge-Loc 1"
+lot7240,4,0,0,0,Loc 4
+lot7238,6,0,0,0,"Loc 4, Center 1, Edge-Loc 1"
+lot6953,6,0,0,0,Loc 6
+lot6951,1,0,0,0,Loc 1
+lot23597,8,0,0,0,"Center 7, Loc 1"
+lot6802,1,0,0,0,Loc 1
+lot6751,1,0,0,0,Center 1
+lot6714,4,0,0,0,Edge-Ring 4
+lot6642,1,0,0,0,Edge-Loc 1
+lot6410,1,0,0,0,Center 1
+lot6396,1,0,0,0,Center 1
+lot6392,1,0,0,0,Edge-Ring 1
+lot7848,5,0,0,0,"Center 4, Edge-Loc 1"
+lot7847,6,0,0,0,"Center 5, Edge-Loc 1"
+lot7838,1,0,0,0,Random 1
+lot23587,1,0,0,0,Loc 1
+lot7653,1,0,0,0,Loc 1
+lot7540,1,0,0,0,Center 1
+lot7494,1,0,0,0,Edge-Loc 1
+lot7465,6,0,0,0,"Edge-Loc 3, Loc 3"
+lot7433,1,0,0,0,Center 1
+lot74,23,0,0,0,none 23
+lot7361,1,0,0,0,Edge-Ring 1
+lot7340,1,0,0,0,Center 1
+lot7332,1,0,0,0,Edge-Ring 1
+lot7317,2,0,0,0,Loc 2
+lot7310,2,0,0,0,Loc 2
+lot7306,1,0,0,0,Scratch 1
+lot8338,1,0,0,0,Edge-Loc 1
+lot10613,1,0,0,0,Edge-Loc 1
+lot106,19,0,0,0,"none 16, Loc 2, Edge-Loc 1"
+lot10591,6,0,0,0,Edge-Loc 6
+lot10378,1,0,0,0,Center 1
+lot10376,2,0,0,0,"Center 1, Random 1"
+lot10355,1,0,0,0,Center 1
+lot10353,1,0,0,0,Center 1
+lot10326,2,0,0,0,Center 2
+lot10280,3,0,0,0,Center 3
+lot10237,4,0,0,0,Center 4
+lot10,24,0,0,0,none 24
+lot10188,18,0,0,0,Edge-Ring 18
+lot9995,4,0,0,0,"Center 3, Edge-Loc 1"
+lot9919,1,0,0,0,Center 1
+lot9148,25,0,0,0,Edge-Ring 25
+lot10900,1,0,0,0,Scratch 1
+lot8313,1,0,0,0,Edge-Loc 1
+lot8279,1,0,0,0,Scratch 1
+lot8277,1,0,0,0,Edge-Ring 1
+lot8270,5,0,0,0,Random 5
+lot8217,1,0,0,0,Random 1
+lot8210,1,0,0,0,Random 1
+lot8204,1,0,0,0,Center 1
+lot8203,1,0,0,0,Center 1
+lot8100,1,0,0,0,Edge-Loc 1
+lot81,24,0,0,0,"none 22, Loc 1, Edge-Loc 1"
+lot8006,3,0,0,0,Loc 3
+lot7994,4,0,0,0,Loc 4
+lot7941,1,0,0,0,Edge-Ring 1
+lot7884,1,0,0,0,Random 1
+lot8359,1,0,0,0,Scratch 1

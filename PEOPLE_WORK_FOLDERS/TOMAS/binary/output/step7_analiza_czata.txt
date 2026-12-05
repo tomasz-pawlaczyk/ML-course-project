@@ -1,0 +1,94 @@
+Wynik jest dobry i, co ważniejsze, wiarygodny. Model na nowych, nigdy niewidzianych lotach działa prawie tak samo jak w walidacji. Policzyłem też dodatkowo z `step7_test_scores.npz`, skąd bierze się niewielki spadek. Po kolei.
+
+### 1. Wynik główny
+Gradient Boosting, próg 0,159, fold 0 (33 812 wafli, w tym 4842 z defektem):
+
+| metryka | wynik | 95% przedział (bootstrap po 2147 lotach) |
+|---|---|---|
+| **F2** | **0,937** | 0,926 – 0,945 |
+| recall | 0,949 | 0,937 – 0,959 |
+| precision | 0,888 | 0,876 – 0,901 |
+| specificity | 0,980 | 0,978 – 0,982 |
+| PR AUC | 0,982 | 0,977 – 0,985 |
+
+**Macierz pomyłek (środkowy panel):** z 4842 wafli z defektem model złapał 4597, a przeoczył 245 (5,1%). Z 28 970 normalnych wafli fałszywie oznaczył 577 (2,0%).
+
+**Przełożenie na fabrykę:** na każde 1000 wafli (ok. 143 z defektem) model przeoczy ok. 7 wafli z defektem i podniesie ok. 17 fałszywych alarmów. Z 1000 sprawdzonych wafli tylko 24 trafi do niepotrzebnej albo pominiętej kontroli.
+
+**Jak czytać przedział ufności:** gdybyśmy wzięli inne loty z tej samej fabryki, F2 wypadałby najpewniej między 0,926 a 0,945. Przedział jest wąski, ok. ±0,01, bo test ma ponad 2000 lotów. To jest liczba do pracy: **F2 = 0,937 [0,926; 0,945]**.
+
+### 2. Czy model się nie przeuczył? Test kontra walidacja
+**Jak czytać:** porównujemy ten sam model i ten sam próg na dwóch zbiorach: na foldach 1–4 (walidacja krzyżowa) i na foldzie 0 (test). Różnica rzędu 0,01 jest normalna. Różnica rzędu 0,05 i więcej oznaczałaby przeuczenie albo wyciek danych.
+
+| przy progu 0,159 | walidacja (foldy 1–4) | test (fold 0) | różnica |
+|---|---|---|---|
+| F2 | 0,945 | 0,937 | −0,009 |
+| recall | 0,960 | 0,949 | −0,010 |
+| precision | 0,891 | 0,888 | −0,003 |
+| specificity | 0,979 | 0,980 | +0,001 |
+| PR AUC | 0,984 | 0,982 | −0,003 |
+
+Różnice są małe i dotyczą głównie recall. Precision i specificity są prawie identyczne, więc na normalnych waflach model zachowuje się dokładnie tak samo. Gorzej łapie defekty. Sprawdziłem, skąd ten spadek recall o 0,010. Składa się z trzech części:
+
+1. **Inny skład defektów w teście (ok. −0,004).** W teście jest mniej łatwych Edge-Ring (33% defektów kontra 39% w walidacji), a więcej trudniejszych Center, Loc i Scratch. Gdy przeliczyłem recall z walidacji na skład testu (recall każdego typu z walidacji ważony liczbą wafli tego typu w teście), wyszło 0,956, a nie 0,960. Model nie jest gorszy, tylko test jest trudniejszy.
+2. **Jeden lot (ok. −0,003).** W `lot18041` jest 19 wafli oznaczonych jako Edge-Ring, a model przeoczył 17 z nich. To prawie połowa wszystkich przeoczonych Edge-Ring w teście (17 z 39). Bez tego lotu recall Edge-Ring w teście wynosi 0,986, praktycznie jak w walidacji (0,990). Cały lot, w którym model konsekwentnie nie widzi pierścienia, to albo bardzo słaby wzór, albo problem z etykietą. To kandydat do obejrzenia w kroku 8, tak jak `lot15569` z walidacji.
+3. **Reszta (ok. −0,003)** to zwykły szum losowania lotów. Mieści się w przedziale ufności.
+
+**Wniosek:** różnica między testem a walidacją jest w pełni wyjaśniona przez skład testu i jeden nietypowy lot. Model **nie jest przeuczony**, a wyniki walidacji z kroków 3–5 były wiarygodne. To ważne potwierdzenie całej metodologii (podział po lotach, dobór progu na wynikach out-of-fold).
+
+### 3. Lewy panel: krzywe PR, test kontra walidacja
+**Jak czytać:** linia ciągła to test, kropkowana to walidacja. Szukasz dwóch rzeczy:
+- czy linie się pokrywają: tak, to dobra generalizacja;
+- czy kolejność modeli się nie zmieniła.
+
+**Wnioski:**
+- Niebieska ciągła (Gradient Boosting, test) biegnie tuż pod kropkowaną (walidacja) i ma ten sam kształt. Różnica pojawia się dopiero przy recall > 0,92, czyli dokładnie tam, gdzie siedzą trudne wafle.
+- Czerwona (regresja logistyczna) zachowuje się tak samo: test lekko poniżej walidacji. **Oba modele tracą podobnie**, więc spadek to cecha foldu 0, a nie problem konkretnego modelu.
+- Kropki trzech progów leżą na krzywej testowej w oczekiwanej kolejności: 0,5 (niebieska) najwyżej i najbardziej na lewo, 0,159 (pomarańczowa) najbardziej na prawo. Progi „przeniosły się” na nowe dane bez niespodzianek.
+
+### 4. Gradient Boosting kontra regresja logistyczna na teście
+Obie metody przy swoich najlepszych progach:
+
+| | F2 | przeoczone (FN) | fałszywe alarmy (FP) |
+|---|---|---|---|
+| Gradient Boosting (t = 0,159) | **0,937** | **245** | **577** |
+| Regresja logistyczna (t = 0,150) | 0,918 | 303 | 826 |
+
+Gradient Boosting jest lepszy **w obu rodzajach błędów jednocześnie**: o 19% mniej przeoczeń i o 30% mniej fałszywych alarmów. Nie ma tu wymiany jednego błędu na drugi, jest czysta wygrana. Ranking z walidacji potwierdził się na teście.
+
+### 5. Dwa progi na teście
+- **0,159 (max F2):** recall 0,949, F2 0,937.
+- **0,232 (recall ≥ 0,95):** recall 0,941, **poniżej celu 0,95.** W kroku 5 przewidzieliśmy, że reguła „recall ≥ X” jest spełniona tylko średnio, i na teście dokładnie tak się stało. Do pracy: próg ustawiony pod konkretny recall trzeba ustawiać z zapasem, jeśli recall ma być gwarantowany.
+- Różnica F2 między progami jest nadal minimalna (0,937 kontra 0,936), ale 0,232 daje o 161 fałszywych alarmów mniej (416 kontra 577) za cenę 41 przeoczeń więcej. Zgodnie z krokiem 5: oba progi są równie dobre w sensie F2, a wybór między nimi to decyzja kosztowa fabryki.
+
+### 6. Prawy panel: recall per typ, test kontra walidacja
+
+| typ | wafle w teście | test @0,159 | walidacja @0,159 |
+|---|---|---|---|
+| Near-full, Donut, Random | 300 | 0,99–1,00 | 0,99–1,00 |
+| Edge-Ring | 1610 | 0,976 | 0,990 |
+| Center | 975 | 0,973 | 0,968 |
+| Edge-Loc | 954 | 0,939 | 0,956 |
+| Loc | 737 | 0,915 | 0,915 |
+| **Scratch** | 266 | **0,789** | 0,772 |
+
+- Kolejność trudności jest identyczna jak w walidacji. Scratch pozostaje najtrudniejszy: model przeoczył 56 z 266 rys.
+- Center, Loc i Scratch wypadły na teście **tak samo albo lepiej** niż w walidacji. Gorzej wypadły tylko Edge-Ring (przez `lot18041`) i Edge-Loc.
+- Niebieskie słupki pokazują, że obniżenie progu z 0,5 do 0,159 znowu najbardziej pomogło trudnym typom: Scratch +11 pp, Loc +6 pp, Edge-Loc +6 pp. Ten sam efekt co w kroku 5, czyli zachowanie jest powtarzalne.
+
+### 7. Dodatkowe obserwacje z pliku z wynikami testu
+- **Błędy znowu skupiają się w lotach:** 37% z 822 błędów leży w 5% lotów. To ten sam efekt co w walidacji (tam 45%), więc to cecha danych, a nie przypadek.
+- **Pewne pomyłki:** 78 wafli z defektem dostało wynik ≤ 0,02 (najwięcej Scratch: 28, potem Loc: 16, Edge-Ring: 14), a 25 normalnych wafli dostało wynik ≥ 0,9. To kandydaci na błędy etykiet albo bardzo słabe wzory. Obejrzymy je w kroku 8.
+
+### Podsumowanie do pracy
+> On the held-out test fold (33,812 wafers from lots never used for training or tuning), Gradient Boosting with the threshold chosen in cross-validation reached F2 = 0.937 [0.926, 0.945], recall 0.949 and precision 0.888, flagging 2.0% of normal wafers. The gap to cross-validation (−0.009 F2) is explained by a harder defect mix in the test fold and a single lot with consistently missed Edge-Ring wafers. The model outperformed Logistic Regression in both missed defects (−19%) and false alarms (−30%).
+
+Postęp F2 w całym zadaniu, już na teście: zawsze „brak defektu” 0,000 → Naive Bayes ok. 0,68 (walidacja) → regresja logistyczna 0,918 → **Gradient Boosting 0,937**.
+
+### Co dalej: krok 8 (analiza błędów)
+Wszystko na foldzie 0, z zapisanym modelem i wynikami. Bez trenowania, więc bez ryzyka „poprawiania pod test”:
+1. **Ważność pojedynczych cech** metodą permutation importance: o ile spada PR AUC, gdy wymieszamy daną cechę.
+2. **Obejrzenie map wafli:** przeoczone rysy, 78 pewnie przeoczonych defektów, 25 pewnych fałszywych alarmów, `lot18041` (Edge-Ring) i `lot15569` z walidacji. Odpowiadamy na pytanie, czy to błędy modelu, czy etykiet.
+3. **Wspólny wykres** z kilkunastoma przykładowymi mapami do pracy. To będzie najbardziej obrazowy element całej części binarnej.
+
+Do punktu 2 potrzebne będą mapy (`waferMap`) z `LSWMD_labeled.pkl`, które skrypt wczyta po `origIndex`. Mogę pisać krok 8?

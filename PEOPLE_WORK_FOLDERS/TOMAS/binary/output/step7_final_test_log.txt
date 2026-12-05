@@ -1,0 +1,45 @@
+
+===== run started 2026-12-01 13:19 =====
+Training: folds 1-4, 135,869 wafers | final test: fold 0, 33,812 wafers, defect share 14.3%
+
+[13:19] training Gradient Boosting | none with {'model__learning_rate': 0.02, 'model__max_leaf_nodes': 63} ...
+[13:20] training Logistic Regression | none with {'model__C': 10} ...
+
+Final test on fold 0:
+                                                 F2  recall  precision  specificity  G-mean    MCC  accuracy  PR_AUC  ROC_AUC    TP   FN   FP     TN
+Gradient Boosting | default 0.5 (t=0.500)     0.920   0.910      0.961        0.994   0.951  0.925     0.982   0.982    0.995  4407  435  180  28790
+Gradient Boosting | max F2 (t=0.159)          0.937   0.949      0.888        0.980   0.965  0.904     0.976   0.982    0.995  4597  245  577  28393
+Gradient Boosting | recall >= 0.95 (t=0.232)  0.936   0.941      0.916        0.986   0.963  0.916     0.979   0.982    0.995  4556  286  416  28554
+Logistic Regression | default 0.5 (t=0.500)   0.882   0.867      0.951        0.993   0.928  0.894     0.975   0.967    0.990  4197  645  215  28755
+Logistic Regression | max F2 (t=0.150)        0.918   0.937      0.846        0.971   0.954  0.871     0.967   0.967    0.990  4539  303  826  28144
+
+Fold 0 minus cross-validation (folds 1-4), same thresholds (negative = worse on the test):
+                                                  F2  recall  precision  specificity     MCC  PR_AUC
+Gradient Boosting | default 0.5 (t=0.500)    -0.0071 -0.0086    -0.0004       0.0004 -0.0046 -0.0025
+Gradient Boosting | max F2 (t=0.159)         -0.0086 -0.0103    -0.0026       0.0010 -0.0065 -0.0025
+Gradient Boosting | recall >= 0.95 (t=0.232) -0.0070 -0.0091     0.0008       0.0013 -0.0039 -0.0025
+Logistic Regression | default 0.5 (t=0.500)  -0.0132 -0.0153    -0.0028       0.0002 -0.0098 -0.0025
+Logistic Regression | max F2 (t=0.150)       -0.0047 -0.0058    -0.0009       0.0019 -0.0025 -0.0025
+
+95% intervals for Gradient Boosting | none, threshold 0.159 (bootstrap over 2147 lots, 1000 repeats):
+               2.5%   97.5%
+F2           0.9257  0.9450
+recall       0.9367  0.9587
+precision    0.8761  0.9005
+specificity  0.9780  0.9819
+MCC          0.8934  0.9141
+PR_AUC       0.9768  0.9854
+
+Share flagged as defect per true type, Gradient Boosting (for 'none' = false alarm rate):
+           wafers in test  test @0.5  test @0.159  CV @0.159
+Near-full              24      1.000        1.000      1.000
+Donut                 101      0.980        0.990      0.996
+Random                175      0.977        0.989      0.993
+Edge-Ring            1610      0.961        0.976      0.990
+Center                975      0.936        0.973      0.968
+Edge-Loc              954      0.884        0.939      0.956
+Loc                   737      0.853        0.915      0.915
+Scratch               266      0.680        0.789      0.772
+none                28970      0.006        0.020      0.021
+
+[13:21] saved tables, test scores, final model and figure to C:\Users\tomas\DANE_komputera\Studia\Semestr_V\Machine Learning\Projekt ML\github\PEOPLE_WORK_FOLDERS\TOMAS\binary\output

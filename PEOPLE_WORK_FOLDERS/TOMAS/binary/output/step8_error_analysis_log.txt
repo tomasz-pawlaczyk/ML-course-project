@@ -1,0 +1,104 @@
+
+===== run started 2026-12-01 13:48 =====
+Fold 0: 33,812 wafers, threshold 0.159
+outcome
+TN (passed)         28393
+TP (found)           4597
+FP (false alarm)      577
+FN (missed)           245 
+
+[13:48] permutation importance (5 repeats per feature) ...
+PR AUC of the final model on fold 0: 0.9817. Top 15 features (drop in PR AUC when shuffled):
+             feature                                       meaning  PR_AUC drop    std
+      geom_perimeter         outline length of the largest cluster       0.4377 0.0054
+extra_region_density    number of separate defect clusters per die       0.0530 0.0009
+ extra_centroid_dist distance of defects' centre from wafer centre       0.0070 0.0004
+       radon_mean_02                Radon profile mean, point 2/20       0.0063 0.0002
+           geom_area            size of the largest defect cluster       0.0047 0.0003
+     dens_inner_r2c2              defective share, inner cell r2c2       0.0038 0.0002
+     geom_major_axis                 length of the largest cluster       0.0035 0.0001
+   geom_eccentricity             elongation of the largest cluster       0.0024 0.0003
+        radon_std_20 Radon profile spread over angles, point 20/20       0.0021 0.0001
+       geom_solidity            compactness of the largest cluster       0.0019 0.0001
+        radon_std_02  Radon profile spread over angles, point 2/20       0.0015 0.0002
+       radon_mean_19               Radon profile mean, point 19/20       0.0013 0.0001
+        radon_std_11 Radon profile spread over angles, point 11/20       0.0010 0.0001
+          dens_right              defective share, right edge zone       0.0009 0.0001
+       radon_mean_01                Radon profile mean, point 1/20       0.0007 0.0001
+
+Whole group shuffled at once:
+   group  features  PR_AUC drop  sum of single-feature drops
+geometry         6       0.6545                       0.4510
+   radon        40       0.0924                       0.0218
+   extra         2       0.0617                       0.0600
+ density        13       0.0127                       0.0067
+
+Defect wafers: recall by share of defective dies on the wafer:
+              wafers  recall
+defect_share                
+(0.0, 0.02]       61   0.951
+(0.02, 0.05]     289   0.903
+(0.05, 0.1]      536   0.866
+(0.1, 0.2]      2228   0.952
+(0.2, 0.4]      1462   0.977
+(0.4, 1.0]       266   1.000
+
+All wafers: results by wafer size (number of dies on the map):
+                 wafers  recall  false alarm rate
+dies                                             
+(300, 600]      12758.0   0.947             0.017
+(600, 1000]      7744.0   0.954             0.023
+(1000, 2000]    11724.0   0.935             0.020
+(2000, 5000]     1208.0   0.968             0.044
+(5000, 100000]    378.0   0.977             0.067
+
+Normal wafers: false alarm rate by share of defective dies:
+                wafers  false_alarm_rate
+defect_share                            
+(-0.001, 0.01]       9             0.222
+(0.01, 0.02]       475             0.019
+(0.02, 0.05]      3973             0.010
+(0.05, 0.1]      10622             0.018
+(0.1, 1.0]       13891             0.024
+
+Median feature values of found vs missed defect wafers, per type (geom_area = size of largest defect cluster, geom_eccentricity = its elongation, extra_region_density = separate clusters per die):
+            defect_share         geom_area         geom_eccentricity         extra_region_density        
+found              False   True      False   True              False   True                 False   True 
+failureType                                                                                              
+Center            0.0893  0.2447    0.0054  0.0415            0.8473  0.6624               0.0669  0.1068
+Donut             0.2209  0.2417    0.0094  0.0770            0.9624  0.8078               0.1134  0.0607
+Edge-Loc          0.1397  0.1578    0.0097  0.0246            0.9041  0.9366               0.0910  0.0739
+Edge-Ring         0.0907  0.1361    0.0043  0.0168            0.9852  0.9816               0.0573  0.0577
+Loc               0.1527  0.1432    0.0097  0.0230            0.8420  0.8351               0.0959  0.0684
+Near-full            NaN  0.8651       NaN  0.6678               NaN  0.3790                  NaN  0.0040
+Random            0.3536  0.4811    0.0106  0.0764            0.7533  0.8425               0.1395  0.0796
+Scratch           0.0638  0.0886    0.0034  0.0119            0.9650  0.9860               0.0494  0.0517
+
+Errors: 822 in 552 of 2147 lots; top 5% of lots hold 37% of them. Lots with most errors:
+          wafers  errors  missed  false_alarms                                      labels
+lotName                                                                                   
+lot18041      19      17      17             0                                Edge-Ring 19
+lot44793      25       7       1             6             none 17, Edge-Ring 7, Scratch 1
+lot44807      25       5       4             1  none 15, Edge-Ring 8, Random 1, Edge-Loc 1
+lot46104      25       5       0             5                 Random 18, none 6, Center 1
+lot46110      25       5       1             4                    none 22, Center 2, Loc 1
+lot45630      23       5       0             5               Center 14, none 6, Edge-Loc 3
+lot45531      25       5       2             3               none 20, Center 4, Edge-Loc 1
+lot44779      25       5       4             1                        none 21, Edge-Ring 4
+lot15356      25       5       0             5                                     none 25
+lot45340      25       4       1             3                  none 23, Edge-Loc 1, Loc 1
+
+Confident mistakes: 78 defect wafers with score <= 0.02, 25 normal wafers with score >= 0.9
+             wafers  lots  median_defect_share
+failureType                                   
+Center            6     6             0.083505
+Edge-Loc         13    13             0.175159
+Edge-Ring        14     4             0.062652
+Loc              16    16             0.172608
+Random            1     1             0.322674
+Scratch          28    26             0.046188
+none             25    25             0.135309
+
+[13:51] drawing wafer maps ...
+
+[13:51] saved tables and figures to C:\Users\tomas\DANE_komputera\Studia\Semestr_V\Machine Learning\Projekt ML\github\PEOPLE_WORK_FOLDERS\TOMAS\binary\output, wafer maps to C:\Users\tomas\DANE_komputera\Studia\Semestr_V\Machine Learning\Projekt ML\github\PEOPLE_WORK_FOLDERS\TOMAS\binary\output\step8_maps

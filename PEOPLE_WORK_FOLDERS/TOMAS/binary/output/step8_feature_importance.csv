@@ -1,0 +1,62 @@
+feature,meaning,PR_AUC drop,std
+geom_perimeter,outline length of the largest cluster,0.43771472919648496,0.00536016293341331
+extra_region_density,number of separate defect clusters per die,0.052980857364211674,0.0008738909917304481
+extra_centroid_dist,distance of defects' centre from wafer centre,0.006996139964789316,0.0003864029732441934
+radon_mean_02,"Radon profile mean, point 2/20",0.0063279035620143805,0.0001969836697049045
+geom_area,size of the largest defect cluster,0.00474228394914078,0.00026908783382786547
+dens_inner_r2c2,"defective share, inner cell r2c2",0.0037853188185652973,0.00023760593272341516
+geom_major_axis,length of the largest cluster,0.0035315126818012965,0.00010244564595650186
+geom_eccentricity,elongation of the largest cluster,0.002397009932249938,0.0003414399199660595
+radon_std_20,"Radon profile spread over angles, point 20/20",0.002125901016543619,0.00011379980231584259
+geom_solidity,compactness of the largest cluster,0.0018609088262329099,0.00014040315949507396
+radon_std_02,"Radon profile spread over angles, point 2/20",0.001531124437428355,0.00017363883790563373
+radon_mean_19,"Radon profile mean, point 19/20",0.0012588252414816425,0.0001228797619414825
+radon_std_11,"Radon profile spread over angles, point 11/20",0.0010137824195693979,8.351492681500538e-05
+dens_right,"defective share, right edge zone",0.000892345461984112,0.00011018774084714521
+radon_mean_01,"Radon profile mean, point 1/20",0.0007203217416481333,0.00010548443434234892
+geom_minor_axis,width of the largest cluster,0.0007176146221722579,0.00011687160123396405
+radon_std_17,"Radon profile spread over angles, point 17/20",0.0006160565950295461,6.872690188798379e-05
+radon_std_14,"Radon profile spread over angles, point 14/20",0.0006103738725844021,0.00011704249328271514
+radon_std_08,"Radon profile spread over angles, point 8/20",0.0005049269916644228,7.977935593887928e-05
+radon_std_05,"Radon profile spread over angles, point 5/20",0.0004976219654230674,3.295680803761768e-05
+radon_mean_03,"Radon profile mean, point 3/20",0.0004801938081345103,6.420900477455127e-05
+radon_mean_11,"Radon profile mean, point 11/20",0.00046477535816815687,8.302210121152956e-05
+radon_std_04,"Radon profile spread over angles, point 4/20",0.0004332637949297169,4.256210854139629e-05
+radon_std_01,"Radon profile spread over angles, point 1/20",0.00041313660555786225,5.394771336149706e-05
+dens_left,"defective share, left edge zone",0.00041157419167658915,6.488613843749076e-05
+radon_mean_20,"Radon profile mean, point 20/20",0.0004098146200588237,8.333707325768413e-05
+radon_mean_06,"Radon profile mean, point 6/20",0.00038222427607996766,5.815906530571025e-05
+radon_std_09,"Radon profile spread over angles, point 9/20",0.0003480142802570807,7.73315171264781e-05
+radon_std_07,"Radon profile spread over angles, point 7/20",0.00034463011917122975,5.940111298423268e-05
+radon_mean_18,"Radon profile mean, point 18/20",0.00029211924530738733,3.682495363292098e-05
+dens_inner_r3c1,"defective share, inner cell r3c1",0.0002611413115694683,5.0777248786601656e-05
+radon_std_10,"Radon profile spread over angles, point 10/20",0.0002535287042185308,2.03270881379205e-05
+dens_inner_r3c3,"defective share, inner cell r3c3",0.00025262702918955605,5.291903593641648e-05
+radon_std_19,"Radon profile spread over angles, point 19/20",0.0002520626375067003,3.7482065715218286e-05
+dens_top,"defective share, top edge zone",0.0002361766807421395,3.954559028651463e-05
+radon_std_06,"Radon profile spread over angles, point 6/20",0.00023321413919676903,6.385946422494688e-05
+dens_inner_r2c1,"defective share, inner cell r2c1",0.00022977379436956992,8.187211489651248e-05
+radon_std_18,"Radon profile spread over angles, point 18/20",0.00022504652294237372,4.740630454432775e-05
+radon_mean_17,"Radon profile mean, point 17/20",0.0002155157454659662,3.204524976803291e-05
+radon_std_03,"Radon profile spread over angles, point 3/20",0.00020444453512475925,3.1766863023141416e-05
+radon_std_12,"Radon profile spread over angles, point 12/20",0.00019948223799501897,5.542748928601098e-05
+radon_std_13,"Radon profile spread over angles, point 13/20",0.0001954711683189725,5.5163251089198384e-05
+dens_inner_r1c3,"defective share, inner cell r1c3",0.00017711365884476304,5.8748883707598445e-05
+radon_std_15,"Radon profile spread over angles, point 15/20",0.00016803115716754747,5.4512904508816624e-05
+radon_mean_04,"Radon profile mean, point 4/20",0.00015568770820437728,2.8903011492534532e-05
+dens_inner_r3c2,"defective share, inner cell r3c2",0.00015059399279768738,1.7551573330954173e-05
+radon_mean_14,"Radon profile mean, point 14/20",0.00014061418531190472,1.5517315555116553e-05
+radon_mean_05,"Radon profile mean, point 5/20",0.0001198114585491794,2.6985792775747057e-05
+radon_std_16,"Radon profile spread over angles, point 16/20",0.00011024027433308437,7.805634197634996e-05
+radon_mean_12,"Radon profile mean, point 12/20",0.00010950252250290227,2.6415513584677052e-05
+radon_mean_15,"Radon profile mean, point 15/20",9.527031834999367e-05,4.4669297967476704e-05
+dens_bottom,"defective share, bottom edge zone",9.437906016576125e-05,3.802922601389132e-05
+radon_mean_13,"Radon profile mean, point 13/20",8.518175548926088e-05,3.318813485778997e-05
+dens_inner_r2c3,"defective share, inner cell r2c3",8.148288949163529e-05,3.4278848570846456e-05
+radon_mean_16,"Radon profile mean, point 16/20",7.190108410688456e-05,4.0642859124709926e-05
+radon_mean_09,"Radon profile mean, point 9/20",7.154708533327892e-05,2.8968318869955222e-05
+dens_inner_r1c1,"defective share, inner cell r1c1",6.734944611095362e-05,2.3033631467147148e-05
+radon_mean_07,"Radon profile mean, point 7/20",5.6482725214368476e-05,1.5781119493464396e-05
+dens_inner_r1c2,"defective share, inner cell r1c2",5.474933827565032e-05,1.8799161337813095e-05
+radon_mean_10,"Radon profile mean, point 10/20",2.294849870627669e-05,5.21182669682369e-06
+radon_mean_08,"Radon profile mean, point 8/20",5.237332272511886e-06,2.022103034860399e-05
