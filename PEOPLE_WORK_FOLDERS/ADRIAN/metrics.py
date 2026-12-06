@@ -15,7 +15,8 @@ CLASSES = [
 
 SCORING = [
     "accuracy",
-    "balanced_accuracy",
+    "precision_macro",
+    "recall_macro",
     "f1_macro",
     "matthews_corrcoef"
 ]
