@@ -1,0 +1,4 @@
+representation,n_features,accuracy,macro_f1
+Weighted encoder embeddings,64,0.8116141732283465,0.7352258497430377
+Handcrafted features,61,0.9171259842519685,0.872008050441785
+Handcrafted + weighted embeddings,125,0.9175196850393701,0.875896100565281

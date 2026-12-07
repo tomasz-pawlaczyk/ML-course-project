@@ -1,0 +1,7 @@
+encoder,classifier,accuracy,macro_f1,class_weight
+Baseline,Logistic Regression,0.6238188976377953,0.544727160982087,balanced
+Weighted,Logistic Regression,0.7383858267716535,0.6572143285336758,balanced
+Baseline,SVM RBF,0.6029527559055118,0.5391885521045651,balanced
+Weighted,SVM RBF,0.7401574803149606,0.6644084241013964,balanced
+Weighted,Logistic Regression,0.7671259842519685,0.6383875313707763,none
+Weighted,Random Forest,0.8116141732283465,0.7352258497430377,balanced
