@@ -1,0 +1,7 @@
+representation,accuracy,macro_f1,classifier,training_wafers,training_folds,validation_protocol,test_fold,test_wafers
+combined,0.9163568773234201,0.8891950894775548,Random Forest,20569,"1,2,3,4",Development cross-validation,0,4842
+handcrafted,0.9144981412639405,0.8881951175155293,Random Forest,20569,"1,2,3,4",Development cross-validation,0,4842
+supervised_encoder,0.8742255266418835,0.8391470138415995,CNN softmax,15489,"1,2,3",Fold 4 early stopping,0,4842
+efficientnetb0,0.8228004956629492,0.7940426238811124,Random Forest,20569,"1,2,3,4",Development cross-validation,0,4842
+embeddings,0.7920280875671211,0.7438809258469659,Random Forest,20569,"1,2,3,4",Development cross-validation,0,4842
+mobilenetv2,0.7796365138372573,0.7401145826528253,Random Forest,20569,"1,2,3,4",Development cross-validation,0,4842

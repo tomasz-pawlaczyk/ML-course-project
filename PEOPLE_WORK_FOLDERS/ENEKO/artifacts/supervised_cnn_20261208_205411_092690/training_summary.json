@@ -1,0 +1,9 @@
+{
+  "completed_epochs": 33,
+  "best_epoch": 28,
+  "best_validation_loss": 0.34513989090919495,
+  "validation_accuracy_at_best_epoch": 0.8799212574958801,
+  "training_seconds": 257.22063416603487,
+  "stopping_reason": "early_stopping",
+  "best_model_file": "best_supervised_cnn.keras"
+}

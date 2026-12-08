@@ -1,0 +1,31 @@
+{
+  "image_size": 128,
+  "input_channels": 3,
+  "embedding_size": 64,
+  "seed": 42,
+  "batch_size": 32,
+  "learning_rate": 0.001,
+  "maximum_epochs": 50,
+  "patience": 5,
+  "min_delta": 0.0,
+  "monitor": "val_loss",
+  "restore_best_weights": true,
+  "training_folds": [
+    1,
+    2,
+    3
+  ],
+  "validation_fold": 4,
+  "pixel_weighting": "inverse_sqrt_frequency_normalized_to_mean_one",
+  "pixel_weight_source": "training_folds_only",
+  "training_order": "fixed_numpy_permutation_reused_each_epoch",
+  "training_wafers": 15489,
+  "validation_wafers": 5080,
+  "pixel_weights": [
+    0.7743064165115356,
+    2.5105056762695312,
+    6.115769863128662
+  ],
+  "tensorflow_version": "2.20.0",
+  "keras_version": "3.15.1"
+}

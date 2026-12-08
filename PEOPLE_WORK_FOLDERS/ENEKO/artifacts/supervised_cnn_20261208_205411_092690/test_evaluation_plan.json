@@ -1,0 +1,21 @@
+{
+  "model_file": "best_supervised_cnn.keras",
+  "selected_epoch": 28,
+  "selection_criterion": "minimum unweighted validation loss",
+  "training_folds": [
+    1,
+    2,
+    3
+  ],
+  "validation_fold": 4,
+  "test_fold": 0,
+  "test_wafers": 4842,
+  "prediction_rule": "argmax",
+  "metrics": [
+    "accuracy",
+    "macro_f1",
+    "per_class_precision_recall_f1",
+    "confusion_matrix"
+  ],
+  "earlier_project_test_results_already_observed": true
+}

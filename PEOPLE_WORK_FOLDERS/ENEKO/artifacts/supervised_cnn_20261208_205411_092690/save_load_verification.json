@@ -1,0 +1,7 @@
+{
+  "model_file": "best_supervised_cnn.keras",
+  "best_epoch": 28,
+  "sample_size": 8,
+  "maximum_probability_difference": 0.0,
+  "save_load_verification": "OK"
+}

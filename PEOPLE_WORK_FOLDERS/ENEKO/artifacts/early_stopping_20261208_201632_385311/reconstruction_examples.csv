@@ -1,0 +1,9 @@
+origIndex,fold,failureType,original_defect_pixels,reconstructed_defect_pixels
+6624,4,Center,73,38
+11813,4,Donut,180,225
+832,4,Edge-Loc,105,55
+4562,4,Edge-Ring,134,116
+646,4,Loc,104,64
+3980,4,Near-full,533,534
+1721,4,Random,221,312
+4082,4,Scratch,102,53

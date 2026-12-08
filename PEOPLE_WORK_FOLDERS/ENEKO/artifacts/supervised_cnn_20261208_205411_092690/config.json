@@ -1,0 +1,49 @@
+{
+  "image_size": 128,
+  "input_channels": 3,
+  "embedding_size": 64,
+  "seed": 42,
+  "batch_size": 32,
+  "learning_rate": 0.0001,
+  "maximum_epochs": 50,
+  "patience": 5,
+  "min_delta": 0.0,
+  "monitor": "val_loss",
+  "restore_best_weights": true,
+  "training_folds": [
+    1,
+    2,
+    3
+  ],
+  "validation_fold": 4,
+  "encoder_trainable": true,
+  "classification_head": "Dense(8, softmax)",
+  "class_weighting": "balanced_from_training_labels",
+  "validation_loss_weighting": "unweighted",
+  "source_autoencoder": "artifacts/early_stopping_20261208_201632_385311/best_autoencoder.keras",
+  "class_names": [
+    "Center",
+    "Donut",
+    "Edge-Loc",
+    "Edge-Ring",
+    "Loc",
+    "Near-full",
+    "Random",
+    "Scratch"
+  ],
+  "class_weights": {
+    "Center": 0.7794383764266968,
+    "Donut": 5.531785488128662,
+    "Edge-Loc": 0.6010943651199341,
+    "Edge-Ring": 0.322848916053772,
+    "Loc": 0.9043087363243103,
+    "Near-full": 24.507911682128906,
+    "Random": 3.811269760131836,
+    "Scratch": 2.7307827472686768
+  },
+  "training_order": "fixed_numpy_permutation_reused_each_epoch",
+  "training_wafers": 15489,
+  "validation_wafers": 5080,
+  "tensorflow_version": "2.20.0",
+  "keras_version": "3.15.1"
+}

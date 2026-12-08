@@ -1,0 +1,7 @@
+{
+  "model_file": "best_autoencoder.keras",
+  "best_epoch": 11,
+  "sample_size": 8,
+  "maximum_prediction_difference": 0.0,
+  "save_load_verification": "OK"
+}

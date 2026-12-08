@@ -1,0 +1,2 @@
+model,accuracy,macro_f1,test_wafers,training_wafers,selected_epoch,inference_seconds
+supervised_cnn,0.8742255266418835,0.8391470138415995,4842,15489,28,1.8870831249514595
