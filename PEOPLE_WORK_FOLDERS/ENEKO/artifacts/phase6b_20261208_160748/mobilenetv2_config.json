@@ -1,0 +1,43 @@
+{
+  "architecture": "MobileNetV2",
+  "model_name": "mobilenetv2_1.00_128",
+  "weights": "imagenet",
+  "alpha": 1.0,
+  "include_top": false,
+  "pooling": "avg",
+  "frozen": true,
+  "inference_training_argument": false,
+  "image_size": 128,
+  "feature_size": 1280,
+  "batch_size": 32,
+  "geometry_preprocessing": "downsize_only_nearest_then_centered_zero_padding",
+  "rgb_palette": [
+    [
+      211,
+      211,
+      211
+    ],
+    [
+      70,
+      130,
+      180
+    ],
+    [
+      220,
+      20,
+      60
+    ]
+  ],
+  "input_preprocessing": "keras.applications.mobilenet_v2.preprocess_input",
+  "development_folds": [
+    1,
+    2,
+    3,
+    4
+  ],
+  "reserved_test_fold": 0,
+  "preparation_seconds": 0.5276072080014274,
+  "extraction_seconds": 110.29303479101509,
+  "tensorflow_version": "2.20.0",
+  "keras_version": "3.15.1"
+}

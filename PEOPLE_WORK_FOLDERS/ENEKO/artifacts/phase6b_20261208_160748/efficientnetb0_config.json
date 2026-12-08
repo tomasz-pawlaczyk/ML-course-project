@@ -1,0 +1,45 @@
+{
+  "architecture": "EfficientNetB0",
+  "model_name": "efficientnetb0",
+  "weights": "imagenet",
+  "include_top": false,
+  "pooling": "avg",
+  "frozen": true,
+  "inference_training_argument": false,
+  "image_size": 128,
+  "feature_size": 1280,
+  "batch_size": 32,
+  "geometry_preprocessing": "downsize_only_nearest_then_centered_zero_padding",
+  "rgb_palette": [
+    [
+      211,
+      211,
+      211
+    ],
+    [
+      70,
+      130,
+      180
+    ],
+    [
+      220,
+      20,
+      60
+    ]
+  ],
+  "input_preprocessing": "built_into_model",
+  "input_intensity_range": [
+    0,
+    255
+  ],
+  "development_folds": [
+    1,
+    2,
+    3,
+    4
+  ],
+  "reserved_test_fold": 0,
+  "extraction_seconds": 197.36567633296363,
+  "tensorflow_version": "2.20.0",
+  "keras_version": "3.15.1"
+}

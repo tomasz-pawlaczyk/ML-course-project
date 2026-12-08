@@ -1,0 +1,260 @@
+{
+  "selection_metric": "mean_macro_f1_across_development_folds",
+  "development_winner": "combined",
+  "selected_models": {
+    "combined": {
+      "config_id": 0,
+      "rf_parameters": {
+        "n_estimators": 300,
+        "max_features": "sqrt",
+        "class_weight": "balanced",
+        "random_state": 42,
+        "n_jobs": -1,
+        "max_depth": null,
+        "min_samples_leaf": 1
+      },
+      "development_macro_f1_mean": 0.8855167158136765,
+      "development_macro_f1_std": 0.007304450424137314,
+      "development_accuracy_mean": 0.9141377552565967
+    },
+    "embeddings": {
+      "config_id": 3,
+      "rf_parameters": {
+        "n_estimators": 300,
+        "max_features": "sqrt",
+        "class_weight": "balanced",
+        "random_state": 42,
+        "n_jobs": -1,
+        "max_depth": 20,
+        "min_samples_leaf": 1
+      },
+      "development_macro_f1_mean": 0.719579407345892,
+      "development_macro_f1_std": 0.01720440816118338,
+      "development_accuracy_mean": 0.7800172497259131
+    },
+    "handcrafted": {
+      "config_id": 0,
+      "rf_parameters": {
+        "n_estimators": 300,
+        "max_features": "sqrt",
+        "class_weight": "balanced",
+        "random_state": 42,
+        "n_jobs": -1,
+        "max_depth": null,
+        "min_samples_leaf": 1
+      },
+      "development_macro_f1_mean": 0.8848548079272712,
+      "development_macro_f1_std": 0.009468671851230914,
+      "development_accuracy_mean": 0.9132892457050144
+    },
+    "efficientnetb0": {
+      "config_id": 0,
+      "rf_parameters": {
+        "n_estimators": 300,
+        "max_features": "sqrt",
+        "class_weight": "balanced",
+        "random_state": 42,
+        "n_jobs": -1,
+        "max_depth": null,
+        "min_samples_leaf": 1
+      },
+      "development_macro_f1_mean": 0.7858523510838392,
+      "development_macro_f1_std": 0.002663794304132012,
+      "development_accuracy_mean": 0.8339615090504503,
+      "extractor_config": {
+        "architecture": "EfficientNetB0",
+        "model_name": "efficientnetb0",
+        "weights": "imagenet",
+        "include_top": false,
+        "pooling": "avg",
+        "frozen": true,
+        "inference_training_argument": false,
+        "image_size": 128,
+        "feature_size": 1280,
+        "batch_size": 32,
+        "geometry_preprocessing": "downsize_only_nearest_then_centered_zero_padding",
+        "rgb_palette": [
+          [
+            211,
+            211,
+            211
+          ],
+          [
+            70,
+            130,
+            180
+          ],
+          [
+            220,
+            20,
+            60
+          ]
+        ],
+        "input_preprocessing": "built_into_model",
+        "input_intensity_range": [
+          0,
+          255
+        ],
+        "development_folds": [
+          1,
+          2,
+          3,
+          4
+        ],
+        "reserved_test_fold": 0,
+        "extraction_seconds": 197.36567633296363,
+        "tensorflow_version": "2.20.0",
+        "keras_version": "3.15.1"
+      }
+    },
+    "mobilenetv2": {
+      "config_id": 0,
+      "rf_parameters": {
+        "n_estimators": 300,
+        "max_features": "sqrt",
+        "class_weight": "balanced",
+        "random_state": 42,
+        "n_jobs": -1,
+        "max_depth": null,
+        "min_samples_leaf": 1
+      },
+      "development_macro_f1_mean": 0.7338224027273728,
+      "development_macro_f1_std": 0.010369467340243976,
+      "development_accuracy_mean": 0.7941675456626822,
+      "extractor_config": {
+        "architecture": "MobileNetV2",
+        "model_name": "mobilenetv2_1.00_128",
+        "weights": "imagenet",
+        "alpha": 1.0,
+        "include_top": false,
+        "pooling": "avg",
+        "frozen": true,
+        "inference_training_argument": false,
+        "image_size": 128,
+        "feature_size": 1280,
+        "batch_size": 32,
+        "geometry_preprocessing": "downsize_only_nearest_then_centered_zero_padding",
+        "rgb_palette": [
+          [
+            211,
+            211,
+            211
+          ],
+          [
+            70,
+            130,
+            180
+          ],
+          [
+            220,
+            20,
+            60
+          ]
+        ],
+        "input_preprocessing": "keras.applications.mobilenet_v2.preprocess_input",
+        "development_folds": [
+          1,
+          2,
+          3,
+          4
+        ],
+        "reserved_test_fold": 0,
+        "preparation_seconds": 0.5276072080014274,
+        "extraction_seconds": 110.29303479101509,
+        "tensorflow_version": "2.20.0",
+        "keras_version": "3.15.1"
+      }
+    }
+  },
+  "final_training_folds": [
+    1,
+    2,
+    3,
+    4
+  ],
+  "reserved_test_fold": 0,
+  "autoencoder": {
+    "image_size": 128,
+    "embedding_size": 64,
+    "epochs": 5,
+    "batch_size": 32,
+    "learning_rate": 0.001,
+    "seed": 42,
+    "pixel_weighting": "inverse_sqrt_frequency_normalized_to_mean_one",
+    "pixel_weight_source": "final_training_folds_only",
+    "training_order": "fixed_numpy_permutation_reused_each_epoch"
+  },
+  "handcrafted_columns": [
+    "dens_top",
+    "dens_bottom",
+    "dens_left",
+    "dens_right",
+    "dens_inner_r1c1",
+    "dens_inner_r1c2",
+    "dens_inner_r1c3",
+    "dens_inner_r2c1",
+    "dens_inner_r2c2",
+    "dens_inner_r2c3",
+    "dens_inner_r3c1",
+    "dens_inner_r3c2",
+    "dens_inner_r3c3",
+    "radon_mean_01",
+    "radon_mean_02",
+    "radon_mean_03",
+    "radon_mean_04",
+    "radon_mean_05",
+    "radon_mean_06",
+    "radon_mean_07",
+    "radon_mean_08",
+    "radon_mean_09",
+    "radon_mean_10",
+    "radon_mean_11",
+    "radon_mean_12",
+    "radon_mean_13",
+    "radon_mean_14",
+    "radon_mean_15",
+    "radon_mean_16",
+    "radon_mean_17",
+    "radon_mean_18",
+    "radon_mean_19",
+    "radon_mean_20",
+    "radon_std_01",
+    "radon_std_02",
+    "radon_std_03",
+    "radon_std_04",
+    "radon_std_05",
+    "radon_std_06",
+    "radon_std_07",
+    "radon_std_08",
+    "radon_std_09",
+    "radon_std_10",
+    "radon_std_11",
+    "radon_std_12",
+    "radon_std_13",
+    "radon_std_14",
+    "radon_std_15",
+    "radon_std_16",
+    "radon_std_17",
+    "radon_std_18",
+    "radon_std_19",
+    "radon_std_20",
+    "geom_area",
+    "geom_perimeter",
+    "geom_major_axis",
+    "geom_minor_axis",
+    "geom_eccentricity",
+    "geom_solidity",
+    "extra_centroid_dist",
+    "extra_region_density"
+  ],
+  "combined_feature_order": [
+    "handcrafted_columns in listed order",
+    "final weighted encoder embedding dimensions 0 to 63"
+  ],
+  "test_protocol": "Fit the three previously selected procedures on folds 1-4. For MobileNetV2 and EfficientNetB0, keep ImageNet extractors frozen and fit their selected Random Forest classifiers on folds 1-4. Evaluate all five preselected procedures on fold 0. Do not tune parameters using test results.",
+  "pretrained_experiment": {
+    "run_directory": "phase6b_20261208_160748",
+    "mode": "frozen_feature_extraction",
+    "fine_tuning_performed": false
+  }
+}

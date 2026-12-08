@@ -1,0 +1,3 @@
+extractor,config_id,max_depth,min_samples_leaf,n_folds,macro_f1_mean,macro_f1_std,accuracy_mean
+efficientnetb0,0,unlimited,1,4,0.7858523510838392,0.002663794304132012,0.8339615090504503
+mobilenetv2,0,unlimited,1,4,0.7338224027273728,0.010369467340243976,0.7941675456626822
