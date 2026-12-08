@@ -1,0 +1,6 @@
+representation,training_wafers,n_features,training_seconds,model_size_mib,model_file
+handcrafted,20569,61,6.021430792054161,17.610347747802734,rf_handcrafted_final.joblib
+embeddings,20569,64,5.196423875051551,23.177690505981445,rf_embeddings_final.joblib
+combined,20569,125,5.502851125085726,17.65612506866455,rf_combined_final.joblib
+mobilenetv2,20569,1280,9.075051249936223,27.24552345275879,rf_mobilenetv2_final.joblib
+efficientnetb0,20569,1280,16.56888666690793,23.62593650817871,rf_efficientnetb0_final.joblib

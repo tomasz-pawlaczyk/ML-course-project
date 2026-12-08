@@ -1,0 +1,24 @@
+{
+  "evaluated_at": "2026-12-08T18:22:32.421406",
+  "test_fold": 0,
+  "test_wafers": 4842,
+  "development_winner": "combined",
+  "evaluated_representations": [
+    "handcrafted",
+    "embeddings",
+    "combined",
+    "mobilenetv2",
+    "efficientnetb0"
+  ],
+  "class_order": [
+    "Center",
+    "Donut",
+    "Edge-Loc",
+    "Edge-Ring",
+    "Loc",
+    "Near-full",
+    "Random",
+    "Scratch"
+  ],
+  "test_evaluated": true
+}

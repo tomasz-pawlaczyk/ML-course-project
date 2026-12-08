@@ -1,0 +1,3 @@
+extractor,test_wafers,n_features,extraction_seconds
+mobilenetv2,4842,1280,28.904588124947622
+efficientnetb0,4842,1280,58.312104125041515

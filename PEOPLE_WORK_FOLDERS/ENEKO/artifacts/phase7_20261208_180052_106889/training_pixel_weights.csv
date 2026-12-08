@@ -1,0 +1,4 @@
+category,training_pixels,training_percentage,loss_weight
+Background,302635288,89.80209096136782,0.7736376
+Good die,29454469,8.740133782273233,2.479829
+Defective die,4912739,1.4577752563589321,6.0720525

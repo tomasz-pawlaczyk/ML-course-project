@@ -1,0 +1,22 @@
+{
+  "training_wafers": 20569,
+  "training_folds": [
+    1,
+    2,
+    3,
+    4
+  ],
+  "epochs": 5,
+  "batch_size": 32,
+  "batches_per_epoch": 643,
+  "optimizer_updates": 3215,
+  "training_seconds": 335.1786057080608,
+  "pixel_weights": [
+    0.773637592792511,
+    2.4798290729522705,
+    6.072052478790283
+  ],
+  "tensorflow_version": "2.20.0",
+  "keras_version": "3.15.1",
+  "test_evaluated": false
+}

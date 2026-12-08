@@ -1,0 +1,6 @@
+representation,checked_wafers,predictions_match,maximum_probability_difference
+handcrafted,128,True,0.0
+embeddings,128,True,2.220446049250313e-16
+combined,128,True,0.0
+mobilenetv2,128,True,0.0
+efficientnetb0,128,True,0.0
