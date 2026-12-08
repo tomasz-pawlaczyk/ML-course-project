@@ -1,0 +1,61 @@
+stage,model,configuration,feature_set,n_features,mean_mse,mean_r2,sqrt_mean_mse
+After processing,Ridge,alpha=10,numeric_and_categorical,15,0.015570377571049449,0.45068110876695533,0.12478131899867644
+After processing,Ridge,alpha=1,numeric_and_categorical,15,0.01579419892563428,0.44177417380162753,0.12567497334646338
+After processing,Regression tree,max_depth=3,numeric_and_categorical,15,0.015884217447931948,0.4449824747385701,0.12603260470184668
+After processing,Ridge,alpha=0.2,numeric_and_categorical,15,0.01596973578235322,0.4355033600400067,0.1263714199586015
+After processing,Linear regression,default,numeric_and_categorical,15,0.016026623092766517,0.4334863312020012,0.12659629968038766
+After processing,Huber,epsilon=1.9,numeric_and_categorical,15,0.01656754707423814,0.413557463524979,0.12871498387615227
+After processing,Huber,epsilon=1.75,numeric_and_categorical,15,0.01662336136722677,0.4117984659485552,0.12893161508034703
+After processing,Huber,epsilon=1.35,numeric_and_categorical,15,0.01691657547785415,0.40122134951502314,0.13006373621365083
+After processing,Regression tree,max_depth=5,numeric_and_categorical,15,0.01916093190123886,0.3255364235709103,0.1384230179603048
+After processing,Regression tree,max_depth=8,numeric_and_categorical,15,0.025499382015889784,0.10278473374588645,0.15968525923168295
+After processing,Ridge,alpha=10,numeric,9,0.030703374552487804,-0.07324142970207387,0.17522378420890186
+After processing,Ridge,alpha=1,numeric,9,0.0307191560319627,-0.07379548280625936,0.17526881077922193
+After processing,Ridge,alpha=0.2,numeric,9,0.030720588355204644,-0.07384577520556651,0.17527289680724925
+After processing,Linear regression,default,numeric,9,0.030720947205904375,-0.07385837551258306,0.17527392049561843
+After processing,Huber,epsilon=1.9,numeric,9,0.030886339955582813,-0.07813877349448828,0.1757450993785682
+After processing,Huber,epsilon=1.75,numeric,9,0.031016606945213108,-0.08195555014335199,0.17611532285753306
+After processing,Regression tree,max_depth=3,numeric,9,0.031326496891236656,-0.09967640411787942,0.17699292893004698
+After processing,Huber,epsilon=1.35,numeric,9,0.03190397113944711,-0.10967243762056095,0.17861682770513843
+After processing,Regression tree,max_depth=5,numeric,9,0.03333783658399965,-0.16938347420228234,0.18258651807841578
+After processing,Regression tree,max_depth=8,numeric,9,0.04151707384761946,-0.4582128386612705,0.20375738967610343
+After inline measurements,Regression tree,max_depth=3,numeric,15,0.0121603999351455,0.5739635129623657,0.11027420339837192
+After inline measurements,Regression tree,max_depth=3,numeric_and_categorical,21,0.0121603999351455,0.5739635129623657,0.11027420339837192
+After inline measurements,Ridge,alpha=10,numeric_and_categorical,21,0.013252075085664916,0.5352673290181519,0.11511765757547761
+After inline measurements,Ridge,alpha=1,numeric_and_categorical,21,0.013548113049447322,0.5235055268352788,0.1163963618393948
+After inline measurements,Ridge,alpha=0.2,numeric_and_categorical,21,0.013644819117429874,0.5198506174163852,0.11681104022064813
+After inline measurements,Linear regression,default,numeric_and_categorical,21,0.013674724943252236,0.5187282441184964,0.11693897957162204
+After inline measurements,Huber,epsilon=1.9,numeric_and_categorical,21,0.014080590029236511,0.5037522546364135,0.11866166200267259
+After inline measurements,Huber,epsilon=1.75,numeric_and_categorical,21,0.014132339064123315,0.5019062432025648,0.11887951490531627
+After inline measurements,Huber,epsilon=1.35,numeric_and_categorical,21,0.014312689660264888,0.4955514412244262,0.11963565380046572
+After inline measurements,Regression tree,max_depth=5,numeric_and_categorical,21,0.01460513224487153,0.4933391441515176,0.12085169525030061
+After inline measurements,Regression tree,max_depth=5,numeric,15,0.014846096782121957,0.4845180889693744,0.12184455992009638
+After inline measurements,Huber,epsilon=1.9,numeric,15,0.016016282909423515,0.44138328601620913,0.1265554538904725
+After inline measurements,Huber,epsilon=1.75,numeric,15,0.016024714717006134,0.44118785141044004,0.1265887622066277
+After inline measurements,Ridge,alpha=10,numeric,15,0.01602982819576903,0.4406738562835866,0.12660895780223858
+After inline measurements,Ridge,alpha=1,numeric,15,0.016051024582845446,0.439914227864978,0.12669263823460875
+After inline measurements,Ridge,alpha=0.2,numeric,15,0.01605341753573664,0.4398280425008546,0.1267020818129546
+After inline measurements,Linear regression,default,numeric,15,0.016054031731653665,0.4398059119082554,0.12670450556966656
+After inline measurements,Huber,epsilon=1.35,numeric,15,0.01608223643384136,0.43947620569734097,0.12681575782938553
+After inline measurements,Regression tree,max_depth=8,numeric,15,0.018566118537602275,0.35456594723042123,0.1362575448832184
+After inline measurements,Regression tree,max_depth=8,numeric_and_categorical,21,0.01886674954801531,0.34290495406116617,0.13735628688929863
+After electrical measurements,Regression tree,max_depth=3,numeric,18,0.0102631209648703,0.6405346255707351,0.10130706275907075
+After electrical measurements,Regression tree,max_depth=3,numeric_and_categorical,24,0.0102631209648703,0.6405346255707351,0.10130706275907075
+After electrical measurements,Regression tree,max_depth=5,numeric_and_categorical,24,0.0118468064852413,0.5880798111871989,0.10884303599790526
+After electrical measurements,Regression tree,max_depth=5,numeric,18,0.0119842591711342,0.5827838983438812,0.10947264119922474
+After electrical measurements,Ridge,alpha=10,numeric_and_categorical,24,0.0129607327605187,0.5445354667598077,0.11384521404309757
+After electrical measurements,Ridge,alpha=1,numeric_and_categorical,24,0.0132008343505798,0.5349267492798166,0.11489488391821369
+After electrical measurements,Ridge,alpha=0.2,numeric_and_categorical,24,0.0132899164224296,0.5315905521233556,0.11528189980404382
+After electrical measurements,Linear regression,default,numeric_and_categorical,24,0.0133179368143067,0.5305500493977435,0.11540336569748172
+After electrical measurements,Huber,epsilon=1.9,numeric_and_categorical,24,0.0136556144037103,0.5184129687451458,0.11685723941506705
+After electrical measurements,Huber,epsilon=1.75,numeric_and_categorical,24,0.0136986186519996,0.5169112230697803,0.11704109813223558
+After electrical measurements,Huber,epsilon=1.35,numeric_and_categorical,24,0.014030978431195,0.5050626222794503,0.1184524310902693
+After electrical measurements,Regression tree,max_depth=8,numeric,18,0.0150257998717114,0.4759377176599235,0.12257976942265555
+After electrical measurements,Ridge,alpha=10,numeric,18,0.0156874101921969,0.4515951563978345,0.12524939198334217
+After electrical measurements,Ridge,alpha=1,numeric,18,0.0157116618423298,0.4507796357257699,0.12534616804007134
+After electrical measurements,Ridge,alpha=0.2,numeric,18,0.0157142854112071,0.4506906353991962,0.12535663289673626
+After electrical measurements,Huber,epsilon=1.9,numeric,18,0.0157147479971544,0.451062887452714,0.1253584779628183
+After electrical measurements,Linear regression,default,numeric,18,0.0157149562053368,0.4506678593114167,0.12535930841120974
+After electrical measurements,Regression tree,max_depth=8,numeric_and_categorical,24,0.0157290748055988,0.4562527193188053,0.12541560830135456
+After electrical measurements,Huber,epsilon=1.75,numeric,18,0.0157333894865692,0.450568033414692,0.1254328086529565
+After electrical measurements,Huber,epsilon=1.35,numeric,18,0.0157812986470186,0.4492198067063506,0.1256236388862327

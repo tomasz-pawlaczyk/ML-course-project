@@ -1,0 +1,4 @@
+stage,model,configuration,feature_set,n_features,mean_mse,mean_r2,sqrt_mean_mse,baseline_sqrt_mean_mse
+After processing,Ridge,alpha=10,numeric_and_categorical,15,0.015570377571049449,0.45068110876695533,0.12478131899867644,0.1726438902016452
+After inline measurements,Regression tree,max_depth=3,numeric,15,0.0121603999351455,0.5739635129623657,0.11027420339837192,0.1726438902016452
+After electrical measurements,Regression tree,max_depth=3,numeric,18,0.0102631209648703,0.6405346255707351,0.10130706275907075,0.1726438902016452
