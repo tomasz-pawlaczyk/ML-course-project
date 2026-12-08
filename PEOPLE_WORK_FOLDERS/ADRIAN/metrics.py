@@ -1,4 +1,3 @@
-import numpy as np
 from sklearn.metrics import (
     accuracy_score,
     confusion_matrix,
@@ -20,18 +19,6 @@ SCORING = [
     "f1_macro",
     "matthews_corrcoef"
 ]
-
-
-def summarize_results(results):
-    summary = {}
-
-    for metric in SCORING:
-        scores = results[f"test_{metric}"]
-
-        summary[f"{metric}_mean"] = float(np.mean(scores))
-        summary[f"{metric}_std"] = float(np.std(scores))
-
-    return summary
 
 
 def evaluate_predictions(actual, predicted):
