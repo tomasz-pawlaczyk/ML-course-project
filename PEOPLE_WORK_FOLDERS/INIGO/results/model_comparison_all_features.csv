@@ -1,0 +1,11 @@
+model,configuration,feature_set,n_features,mean_mse,mean_r2
+Regression tree,max_depth=3,numeric_and_categorical,24,0.01026312096487034,0.6405346255707351
+Regression tree,max_depth=5,numeric_and_categorical,24,0.011846806485241328,0.5880798111871989
+Ridge,alpha=10,numeric_and_categorical,24,0.012960732760518711,0.5445354667598077
+Ridge,alpha=1,numeric_and_categorical,24,0.013200834350579829,0.5349267492798166
+Ridge,alpha=0.2,numeric_and_categorical,24,0.013289916422429684,0.5315905521233556
+Linear regression,default,numeric_and_categorical,24,0.013317936814306788,0.5305500493977435
+Huber,epsilon=1.9,numeric_and_categorical,24,0.013655614403710303,0.5184129687451458
+Huber,epsilon=1.75,numeric_and_categorical,24,0.01369861865199969,0.5169112230697803
+Huber,epsilon=1.35,numeric_and_categorical,24,0.01403097843119503,0.5050626222794503
+Regression tree,max_depth=8,numeric_and_categorical,24,0.01572907480559883,0.4562527193188053

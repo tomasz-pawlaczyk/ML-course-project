@@ -1,0 +1,25 @@
+Numeric thresholds in the rules are standardized.
+First split in original units: critical_dimension <= 23.9992
+
+|--- critical_dimension <= -0.30
+|   |--- vth <= -0.73
+|   |   |--- thickness_uniformity <= -0.85
+|   |   |   |--- value: [0.80]
+|   |   |--- thickness_uniformity >  -0.85
+|   |   |   |--- value: [0.65]
+|   |--- vth >  -0.73
+|   |   |--- defect_count <= -0.32
+|   |   |   |--- value: [0.62]
+|   |   |--- defect_count >  -0.32
+|   |   |   |--- value: [0.51]
+|--- critical_dimension >  -0.30
+|   |--- thickness_uniformity <= -0.35
+|   |   |--- vth <= -0.83
+|   |   |   |--- value: [0.45]
+|   |   |--- vth >  -0.83
+|   |   |   |--- value: [0.36]
+|   |--- thickness_uniformity >  -0.35
+|   |   |--- oxide_thickness <= 1.63
+|   |   |   |--- value: [0.32]
+|   |   |--- oxide_thickness >  1.63
+|   |   |   |--- value: [0.22]
