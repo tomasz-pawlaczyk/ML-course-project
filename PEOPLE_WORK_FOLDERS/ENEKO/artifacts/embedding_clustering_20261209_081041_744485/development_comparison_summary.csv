@@ -1,0 +1,13 @@
+algorithm,comparison,representation,parameters,ari,nmi
+KMeans,shared_k8,handcrafted,"{""n_clusters"": 8}",0.18821325748454223,0.33932896165498644
+KMeans,shared_k10,handcrafted,"{""n_clusters"": 10}",0.23374310620962527,0.3821976580558096
+KMeans,development_selected_k,handcrafted,"{""n_clusters"": 10}",0.23374310620962527,0.3821976580558096
+AgglomerativeClustering,shared_ward_k8,handcrafted,"{""n_clusters"": 8, ""linkage"": ""ward""}",0.184761751229682,0.33409436629325967
+DBSCAN,shared_ruben_configuration,handcrafted,"{""eps"": 3.5, ""min_samples"": 10}",0.12080074380231778,0.15210176768831887
+DBSCAN,development_selected_configuration,handcrafted,"{""eps"": 3.5, ""min_samples"": 10}",0.12080074380231778,0.15210176768831887
+KMeans,shared_k8,embeddings,"{""n_clusters"": 8}",0.06710580412103657,0.14882932605579544
+KMeans,shared_k10,embeddings,"{""n_clusters"": 10}",0.06707886203784118,0.1520319626380034
+KMeans,development_selected_k,embeddings,"{""n_clusters"": 15}",0.12999489765346636,0.2313306788111243
+AgglomerativeClustering,shared_ward_k8,embeddings,"{""n_clusters"": 8, ""linkage"": ""ward""}",0.05604726197433577,0.14705416347907943
+DBSCAN,shared_ruben_configuration,embeddings,"{""eps"": 3.5, ""min_samples"": 10}",-0.010746503507220595,0.05106338003958308
+DBSCAN,development_selected_configuration,embeddings,"{""eps"": 3.0, ""min_samples"": 10}",-0.006441481437854952,0.05552610338478852

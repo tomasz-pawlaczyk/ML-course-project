@@ -1,0 +1,23 @@
+{
+  "test_fold": 0,
+  "test_wafers": 4842,
+  "training_folds": [
+    1,
+    2,
+    3,
+    4
+  ],
+  "scaler_fit_source": "development_only",
+  "cluster_fit_source": "development_only",
+  "test_assignment": "KMeans.predict",
+  "refit_on_test": false,
+  "metrics": [
+    "ARI",
+    "NMI"
+  ],
+  "shared_reference_k": 10,
+  "development_selected_k": {
+    "embeddings": 15,
+    "handcrafted": 10
+  }
+}

@@ -1,0 +1,3 @@
+representation,algorithm,n_clusters,linkage,metric,n_features,n_wafers,ari,nmi,fitting_seconds
+handcrafted,AgglomerativeClustering,8,ward,euclidean,61,20569,0.184761751229682,0.33409436629325967,12.368890375015326
+embeddings,AgglomerativeClustering,8,ward,euclidean,64,20569,0.05604726197433577,0.14705416347907943,10.20582479191944

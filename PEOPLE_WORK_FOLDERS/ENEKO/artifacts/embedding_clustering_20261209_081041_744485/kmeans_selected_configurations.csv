@@ -1,0 +1,3 @@
+representation,k,n_features,n_wafers,actual_clusters,ari,nmi,inertia,n_iterations,fitting_seconds,model_file
+embeddings,15,64,20569,15,0.12999489765346636,0.2313306788111243,189733.79251241585,17,0.3368447500979528,kmeans_models/kmeans_embeddings_k15.joblib
+handcrafted,10,61,20569,10,0.23374310620962527,0.3821976580558096,444097.5301124526,43,0.29451016697566956,kmeans_models/kmeans_handcrafted_k10.joblib

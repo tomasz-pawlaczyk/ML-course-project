@@ -1,0 +1,22 @@
+{
+  "sample_size": 5000,
+  "sampling": "uniform_without_replacement",
+  "sampling_seed": 42,
+  "sampling_uses_labels": false,
+  "source": "development_folds_1_to_4",
+  "input": "features_standardized_with_development_scalers",
+  "separate_PCA_reduction_before_TSNE": false,
+  "parameters": {
+    "n_components": 2,
+    "perplexity": 30.0,
+    "learning_rate": "auto",
+    "max_iter": 1000,
+    "init": "pca",
+    "random_state": 42,
+    "metric": "euclidean",
+    "method": "barnes_hut",
+    "angle": 0.5
+  },
+  "sklearn_version": "1.9.1",
+  "purpose": "visualization_only"
+}
