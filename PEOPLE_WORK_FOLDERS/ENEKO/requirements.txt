@@ -1,0 +1,15 @@
+# Entorno original: Python 3.12.15, macOS Apple Silicon.
+# Versiones registradas; instalacion limpia pendiente de verificar.
+
+numpy==2.5.5
+pandas==3.1.1
+Pillow==13.0.0
+matplotlib==3.11.2
+scipy==1.18.1
+scikit-learn==1.9.1
+joblib==1.6.0
+tensorflow==2.20.0
+keras==3.15.1
+ipykernel==7.4.0
+nbformat==5.11.1
+nbconvert==7.17.2
