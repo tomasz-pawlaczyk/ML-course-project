@@ -1,5 +1,4 @@
-# Defect Pattern Clustering
-
+# Semiconductor Wafer Defect Clustering
 Author: Rubén Rodríguez Conde
 
 ## Objective
