@@ -115,6 +115,7 @@ Execute the initial experiment-selection cell before standalone inspection.
 | `06_final_evaluation.ipynb` | Train final models, evaluate fold 0, and export embeddings | Dataset, phase 6B plan and feature caches | Models, test results, figures, and embedding CSV in `phase7_*` |
 | `07_autoencoder_early_stopping.ipynb` | Study reconstruction with early stopping | Dataset and preprocessing module | Best autoencoder, curves, and reconstructions in `early_stopping_*` |
 | `08_supervised_cnn.ipynb` | Fine-tune the encoder with an eight-class softmax output | Dataset, early-stopping model/configuration, and phase 7 results | Best CNN, curves, reports, and comparisons in `supervised_cnn_*` |
+| `09_embedding_clustering.ipynb` | Compare handcrafted features and autoencoder embeddings using K-Means, Ward clustering, DBSCAN, and t-SNE | Dataset and phase 7 embedding CSV | Configurations, assignments, ARI/NMI results, models, and figures in `embedding_clustering_*` |
 
 Notebook numbers and phase numbers are different: for example, notebook
 06 implements phase 7.
@@ -157,10 +158,16 @@ Additional sequence:
 
 1. Run 07; update `early_stopping`.
 2. Run 08, using phase 7 results for its final comparison.
+3. Run 09 after the phase 7 embedding CSV is available. Notebook 09 does not depend on notebooks 07 or 08.
 
 Notebook 07 does not require rerunning notebooks 02–06.
 Notebook 08 requires the trained early-stopping encoder.
 Its final comparison also requires the phase 7 test results.
+
+Notebook 09 reads `wafer_embeddings_final.csv` from the directory selected
+by `phase7` in `experiment_paths.json`. It does not need the autoencoder
+model or the original NPZ embedding caches when that CSV is available.
+It creates a separate `embedding_clustering_*` output directory.
 
 Some original configurations and models are already included in Git,
 allowing later stages to use them without repeating all earlier stages.
@@ -185,6 +192,7 @@ metrics in a repository download.
 | Final autoencoder, RF classifiers, and probability arrays | 06 | Reloading models and predictions |
 | Early-stopping `best_autoencoder.keras` | 07 | CNN initialisation in 08 |
 | `best_supervised_cnn.keras` and CNN probability arrays | 08 | Reloading the CNN and its predictions |
+| Clustering scalers and K-Means models | 09 | Reloading fitted clustering pipelines; regenerated during a full run of 09 |
 
 Regenerate missing artifacts using their producing notebook.
 If regeneration creates a new directory, update the corresponding
@@ -226,7 +234,9 @@ Completed:
 - Original environment and dependency versions recorded.
 - Original environment passes `pip check`.
 - Clean installation, dependency checks, and imports verified on macOS arm64.
-- All eight notebooks pass notebook-format and Python-syntax checks.
+- Notebooks 01–08 passed notebook-format and Python-syntax checks.
+- Notebook 09 also passed format and syntax checks; its eight code cells
+  and Markdown conclusions were verified as saved.
 - Personal repository paths replaced with root discovery.
 - Experiment inputs centralised in `experiment_paths.json`.
 - All 28 inspected input/artifact files exist on the original computer;
@@ -235,12 +245,95 @@ Completed:
 - Notebook 02 now includes explicit metric recalculation after five epochs.
   The inserted cell passes syntax checks but has not yet been executed.
 
+- Clustering experiments completed: K-Means, Ward hierarchical clustering,
+  DBSCAN, held-out K-Means evaluation, and paired t-SNE visualisations.
+  Results and figures were saved.
+
 Still pending:
 
 - Runtime verification of the newly inserted evaluation cell.
 - Sequential execution verification of the corrected notebooks and
   their file dependencies. Syntax checks do not replace execution tests.
-- Clustering comparison using Ruben's protocol.
 
 The README documents how to execute the work; it does not claim that a
 complete fresh execution of every corrected notebook has been verified.
+
+## 10. Clustering comparison
+
+Notebook `09_embedding_clustering.ipynb` compares the 61 handcrafted
+features with the 64-dimensional embeddings exported by notebook 06.
+These embeddings come from the five-epoch autoencoder trained on folds
+1–4, not from the later early-stopping autoencoder or supervised CNN.
+
+The recorded run is:
+`artifacts/embedding_clustering_20261209_081041_744485/`.
+
+### Protocol
+
+- Check wafer identities, labels, folds, finite values, and lot separation.
+- Fit a separate StandardScaler for each representation on the 20,569
+  development wafers. Transform test features using those fitted scalers.
+- K-Means: k = 2–15, random_state = 42, n_init = 10.
+- Agglomerative clustering: eight clusters with Ward linkage.
+- DBSCAN: eps = 1.5–5.5 in increments of 0.5 and min_samples = 5, 10, or 20.
+- Compare representations using ARI and NMI. DBSCAN evaluation includes
+  noise labels (-1).
+- Evaluate fitted K-Means models on fold 0 without refitting models or
+  scalers. Report both a shared k = 10 and k selected separately for each
+  representation using development ARI.
+- Plot separate t-SNE projections of the same 5,000 development wafers,
+  with the same settings and class colours. Test wafers are excluded.
+
+The clustering algorithms do not receive defect labels during fitting.
+However, development labels are used to select configurations through
+ARI. Therefore, configuration selection is not label-free.
+
+Ward and DBSCAN results are development comparisons. The held-out
+clustering comparison uses K-Means.
+
+### Held-out K-Means results
+
+| Comparison | Representation | k | ARI | NMI |
+|---|---|---:|---:|---:|
+| Shared configuration | Handcrafted | 10 | 0.2253 | 0.3698 |
+| Shared configuration | Embeddings | 10 | 0.0838 | 0.1565 |
+| Development-selected k | Handcrafted | 10 | 0.2253 | 0.3698 |
+| Development-selected k | Embeddings | 15 | 0.1385 | 0.2300 |
+
+Handcrafted features achieved higher ARI and NMI in these comparisons.
+Selecting k separately improved the embedding results but did not close
+the gap.
+
+DBSCAN performed poorly on embeddings over the tested grid: all ARI
+values were negative, and the highest-ARI configuration assigned about
+93.50% of development wafers to one cluster. Equal eps values do not imply
+equivalent density neighbourhoods in different feature spaces.
+
+t-SNE is a qualitative visualisation, not a quantitative ranking of
+representations. Silhouette scores are not used to compare the two
+feature spaces.
+
+These findings concern this encoder, preprocessing, and clustering
+protocol; they do not establish that learned representations are
+generally inferior to handcrafted features.
+
+Clustering was added after the earlier classification test results had
+been observed. Clustering configuration selection used development
+results, and test features were not used to fit scalers or models.
+
+### Saved outputs
+
+- Configuration and partition metadata.
+- Development search results, cluster assignments, and selected configurations.
+- K-Means test metrics, assignments, and contingency tables.
+- `development_comparison_summary.csv`.
+- `test_results/paired_representation_comparison.csv`.
+- t-SNE configuration, sample identities, class counts, coordinates, and figures.
+- Fitted scalers and K-Means models generated locally by notebook 09.
+
+CSV, JSON, PNG, and PDF outputs accompany the notebook in the repository.
+The local joblib models were excluded from the clustering commit and can
+be regenerated by running notebook 09.
+
+This completed experiment does not replace the pending fresh sequential
+execution checks listed in Section 9.
