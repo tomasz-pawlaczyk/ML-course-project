@@ -14,7 +14,7 @@ from wafer_load_and_scale import make_pipeline
 
 
 def configurations():
-    for strategy in ("most_frequent", "stratified", "uniform"):
+    for strategy in ("most_frequent", "stratified"):
         yield make_pipeline(DummyClassifier(strategy=strategy, random_state=42), scaler=None)
 
 

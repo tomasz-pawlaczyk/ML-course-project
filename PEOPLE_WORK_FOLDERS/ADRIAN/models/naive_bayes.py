@@ -18,23 +18,11 @@ from wafer_load_and_scale import make_pipeline
 
 
 def configurations():
-    uniform = [1 / len(CLASSES)] * len(CLASSES)
-    for scaler in (None, QuantileTransformer(
-            n_quantiles=256, output_distribution="normal", subsample=None, random_state=42)):
-        grid = {"var_smoothing": [1e-9, 1e-7, 1e-3, 0.01, 0.1], "priors": [None, uniform]}
-        for params in ParameterGrid(grid):
-            yield make_pipeline(GaussianNB(**params), scaler=scaler)
-
-    for components in (12, 30, 61):
-        scaler = PCA(n_components=components, whiten=True, svd_solver="full")
-        for smoothing in (1e-9, 0.01):
-            yield make_pipeline(GaussianNB(var_smoothing=smoothing), scaler=scaler)
-
-    for components in (6, 8, 10, 16, 20):
-        scaler = PCA(n_components=components, whiten=True, svd_solver="full")
-        for prior in (None, uniform):
-            yield make_pipeline(GaussianNB(priors=prior), scaler=scaler)
-
+    for smoothing in (1e-9, 0.01):
+        yield make_pipeline(GaussianNB(var_smoothing=smoothing), scaler=None)
+    for count in (12, 16, 61):
+        scaler = PCA(n_components=count, whiten=True, svd_solver="full")
+        yield make_pipeline(GaussianNB(), scaler=scaler)
 
 def main():
     run_family(configurations())

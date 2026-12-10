@@ -16,16 +16,13 @@ from wafer_load_and_scale import make_pipeline
 
 def configurations():
     grids = [
-        {"max_depth": [None], "min_samples_leaf": [1]},
-        {"max_depth": [10, 12, 16, None], "min_samples_leaf": [3, 5, 10],
-         "criterion": ["gini", "entropy"]},
-        {"max_depth": [12, 16], "min_samples_leaf": [5], "criterion": ["entropy"],
-         "class_weight": ["balanced"]},
+        {},
+        {"max_depth": 12, "min_samples_leaf": 5},
+        {"max_depth": 12, "min_samples_leaf": 5, "criterion": "entropy"},
+        {"min_samples_leaf": 3, "criterion": "entropy"},
+        {"min_samples_leaf": 3, "criterion": "entropy", "ccp_alpha": 0.0005},
     ]
-
-    grids.append({"max_depth": [None], "min_samples_leaf": [3], "criterion": ["gini", "entropy"],
-                  "ccp_alpha": [0.00005, 0.0002, 0.0005]})
-    for params in ParameterGrid(grids):
+    for params in grids:
         yield make_pipeline(DecisionTreeClassifier(random_state=42, **params), scaler=None)
 
 

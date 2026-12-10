@@ -16,24 +16,14 @@ from wafer_load_and_scale import make_pipeline
 
 def configurations():
     grids = [
-        {"n_estimators": [100, 300], "class_weight": [None, "balanced_subsample"]},
-        {"n_estimators": [160], "class_weight": ["balanced_subsample"],
-         "max_features": ["log2", "sqrt", 0.25], "min_samples_leaf": [1, 2]},
-        {"n_estimators": [160], "class_weight": ["balanced_subsample"],
-         "max_features": ["sqrt"], "max_depth": [16, 24]},
-        {"n_estimators": [160], "class_weight": ["balanced_subsample"],
-         "max_features": ["sqrt"], "criterion": ["entropy"]},
-    ]
-    grids.extend([
-        {"n_estimators": [160], "min_samples_leaf": [2, 3, 4], "criterion": ["entropy"],
-         "class_weight": ["balanced_subsample"]},
-        {"n_estimators": [160], "min_samples_leaf": [3, 4], "class_weight": ["balanced_subsample"]},
-        {"n_estimators": [300], "min_samples_leaf": [2, 3], "class_weight": ["balanced_subsample"]},
-        {"n_estimators": [160], "min_samples_leaf": [2], "class_weight": [None, "balanced"]},
-    ])
-    grids.append({"n_estimators": [160], "min_samples_leaf": [1, 2],
-                  "max_features": [0.4, 0.6], "class_weight": ["balanced_subsample"]})
-    for params in ParameterGrid(grids):
+        {"n_estimators": 100},
+        {"n_estimators": 100, "class_weight": "balanced_subsample"},
+        {"n_estimators": 160, "class_weight": "balanced_subsample"},
+        {"n_estimators": 160, "class_weight": "balanced_subsample", "min_samples_leaf": 2},
+        {"n_estimators": 160, "class_weight": "balanced_subsample", "min_samples_leaf": 2,
+         "max_features": 0.4},
+    ]  
+    for params in grids:
         forest = RandomForestClassifier(random_state=42, n_jobs=4, **params)
         yield make_pipeline(forest, scaler=None)
 
