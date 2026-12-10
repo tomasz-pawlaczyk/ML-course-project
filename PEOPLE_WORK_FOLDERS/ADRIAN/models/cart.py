@@ -2,7 +2,6 @@ import sys
 from pathlib import Path
 
 from sklearn.tree import DecisionTreeClassifier
-from sklearn.model_selection import ParameterGrid
 
 ROOT = Path(__file__).resolve().parents[3]
 TRAIN_DIR = Path(__file__).resolve().parents[1]

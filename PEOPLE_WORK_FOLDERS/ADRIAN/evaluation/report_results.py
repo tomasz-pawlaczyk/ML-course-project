@@ -12,8 +12,8 @@ from sklearn.base import clone
 from sklearn.metrics import confusion_matrix
 from sklearn.model_selection import cross_val_predict
 
-from metrics import CLASSES, SCORING
-from save_results import load_result, save_result
+from .metrics import CLASSES, SCORING
+from .save_results import load_result, save_result
 from train import FOLDS, HERE
 
 SUMMARY_DIR = HERE / "output" / "training" / "summary"

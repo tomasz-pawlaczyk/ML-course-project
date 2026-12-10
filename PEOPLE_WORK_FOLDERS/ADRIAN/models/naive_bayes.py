@@ -12,7 +12,6 @@ TRAIN_DIR = Path(__file__).resolve().parents[1]
 sys.path.insert(0, str(ROOT / "code" / "data_preprocessing"))
 sys.path.insert(0, str(TRAIN_DIR))
 
-from metrics import CLASSES
 from train import run_family
 from wafer_load_and_scale import make_pipeline
 

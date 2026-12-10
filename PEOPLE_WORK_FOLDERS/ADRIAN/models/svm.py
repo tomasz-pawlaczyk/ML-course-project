@@ -2,9 +2,8 @@ import sys
 from pathlib import Path
 
 from sklearn.svm import SVC
-from sklearn.model_selection import ParameterGrid
 from sklearn.compose import ColumnTransformer, make_column_selector
-from sklearn.preprocessing import MinMaxScaler, PowerTransformer, QuantileTransformer, StandardScaler
+from sklearn.preprocessing import PowerTransformer, StandardScaler
 
 ROOT = Path(__file__).resolve().parents[3]
 TRAIN_DIR = Path(__file__).resolve().parents[1]

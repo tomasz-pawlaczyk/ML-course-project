@@ -11,11 +11,11 @@ from joblib import Parallel, delayed
 from sklearn.base import clone
 from sklearn.compose import ColumnTransformer
 
-from metrics import CLASSES, evaluate_predictions
-from save_results import load_result, save_result
+from evaluation.metrics import CLASSES, evaluate_predictions
+from evaluation.save_results import load_result, save_result
 
 HERE = Path(__file__).resolve().parent
-sys.path.insert(0, str(HERE.parents[1] / "code" / "data_preprocessing"))
+sys.path.insert(0, str(HERE.parents[1] / "code" / "data-preprocessing"))
 from wafer_load_and_scale import load_split
 
 RESULTS_DIR = HERE / "output" / "training" / "tuning"
@@ -95,20 +95,21 @@ def run_family(candidates, split=None, signature=None):
         score = mean(f["metrics"]["f1_macro"] for f in scores.values())
         scaler = model.named_steps.get("scaler")
         preprocessor = type(scaler).__name__ if scaler is not None else "None"
-        print(f"{model.named_steps['model']} | {preprocessor} | F1 macro {score:.5f}", flush=True)
+        #print(f"{model.named_steps['model']} | {preprocessor} | F1 macro {score:.5f}", flush=True)
         evaluations.append((model, path))
     return evaluations
 
 
 def main():
     from models import cart, dummy, naive_bayes, random_forest, svm
+    from evaluation.report_results import export_selection
 
     split = load_split(task="patterns")
     signature = training_signature(split)
     candidates = []
     for family in (dummy, naive_bayes, cart, random_forest, svm):
         candidates.extend(run_family(family.configurations(), split, signature))
-
+    export_selection(candidates, split)
 
 if __name__ == "__main__":
     main()
