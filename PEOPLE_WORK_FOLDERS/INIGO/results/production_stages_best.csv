@@ -1,4 +1,4 @@
-stage,model,configuration,feature_set,n_features,mean_mse,mean_r2,sqrt_mean_mse,baseline_sqrt_mean_mse
-After processing,Ridge,alpha=10,numeric_and_categorical,15,0.015570377571049449,0.45068110876695533,0.12478131899867644,0.1726438902016452
-After inline measurements,Regression tree,max_depth=3,numeric,15,0.0121603999351455,0.5739635129623657,0.11027420339837192,0.1726438902016452
-After electrical measurements,Regression tree,max_depth=3,numeric,18,0.0102631209648703,0.6405346255707351,0.10130706275907075,0.1726438902016452
+stage,model,configuration,feature_set,n_features,mean_mse,mean_mae,sqrt_mean_mse,mean_r2,baseline_sqrt_mean_mse
+After processing,Ridge,alpha=10,numeric_and_categorical,15,0.01557037757104944,0.09772696245225246,0.12478131899867641,0.45068110876695555,0.17264389020164517
+After inline measurements,Regression tree,max_depth=3,numeric,15,0.012160399935145496,0.08643778120409334,0.11027420339837189,0.5739635129623657,0.17264389020164517
+After electrical measurements,Regression tree,max_depth=3,numeric,18,0.01026312096487034,0.08362112698097168,0.10130706275907095,0.6405346255707351,0.17264389020164517

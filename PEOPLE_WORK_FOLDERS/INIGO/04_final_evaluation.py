@@ -1,80 +1,54 @@
 import pandas as pd
 from sklearn.metrics import mean_absolute_error, mean_squared_error, r2_score
-from sklearn.tree import export_text
+from sklearn.tree import DecisionTreeRegressor, export_text
 
+from compare_stage_models import compare_stages
 from wafer_yield import (
-    CATEGORICAL_FEATURES,
-    PRODUCTION_STAGES,
     RESULTS_FOLDER,
-    cross_validate_model,
     get_features,
-    in_csv_order,
     load_data,
-    load_model_comparisons,
     make_model,
     model_configurations,
     select_best_model,
 )
 
 
-def compare_production_stages(model, development, features):
-    rows = []
-    for stage, available in PRODUCTION_STAGES.items():
-        stage_features = in_csv_order(development, set(features) & set(available))
-        metrics = cross_validate_model(model, development, stage_features)
-        rows.append({
-            "stage": stage,
-            "n_features": len(stage_features),
-            **metrics,
-            "sqrt_mean_mse": metrics["mean_mse"] ** 0.5,
-        })
-
-    return pd.DataFrame(rows)
-
-
 def describe_model(pipeline, features):
-    preprocessing = pipeline.steps[0][1]
-    model = pipeline.steps[-1][1]
-    categorical = [column for column in features if column in CATEGORICAL_FEATURES]
-    source_features = [column for column in features if column not in CATEGORICAL_FEATURES]
+    preprocessing = pipeline.named_steps["preprocessing"]
+    model = pipeline.named_steps["model"]
+    feature_names = features
+    if preprocessing != "passthrough":
+        feature_names = preprocessing.get_feature_names_out().tolist()
 
-    if categorical:
-        encoder = preprocessing.named_transformers_["cat"]
-        for name, categories in zip(categorical, encoder.categories_):
-            source_features.extend([name] * len(categories))
-
-    if hasattr(model, "feature_importances_"):
-        values = model.feature_importances_
-        method = "tree_impurity_importance"
-        tree_rules = export_text(
-            model, feature_names=preprocessing.get_feature_names_out().tolist()
+    rules_path = RESULTS_FOLDER / "tree_rules.txt"
+    if isinstance(model, DecisionTreeRegressor):
+        rules = export_text(model, feature_names=feature_names, decimals=5)
+        rules_path.write_text(
+            "Numeric thresholds use the original dataset units.\n\n" + rules, encoding="utf-8"
         )
-        rules_text = "Numeric thresholds in the rules are standardized.\n"
-        if not categorical and model.tree_.feature[0] >= 0:
-            root_feature = model.tree_.feature[0]
-            raw_threshold = (
-                model.tree_.threshold[0] * preprocessing.scale_[root_feature]
-                + preprocessing.mean_[root_feature]
-            )
-            rules_text += f"First split in original units: {features[root_feature]} <= {raw_threshold:.6g}\n"
-        (RESULTS_FOLDER / "tree_rules.txt").write_text(rules_text + "\n" + tree_rules, encoding="utf-8")
+        importance = pd.DataFrame({
+            "feature": feature_names,
+            "importance": model.feature_importances_,
+            "method": "tree_impurity_importance",
+        })
     else:
-        values = abs(model.coef_)
-        method = "absolute_coefficient"
-
-    importance = pd.DataFrame({"feature": source_features, "importance": values})
-    importance = importance.groupby("feature", as_index=False)["importance"].sum()
-    importance["method"] = method
+        importance = pd.DataFrame({
+            "feature": feature_names,
+            "importance": abs(model.coef_),
+            "coefficient": model.coef_,
+            "method": "absolute_coefficient_in_model_input_units",
+        })
+        rules_path.unlink(missing_ok=True)
     return importance.sort_values("importance", ascending=False)
 
 
 def main():
     development, test = load_data()
-    selected = select_best_model(load_model_comparisons())
+    comparison = compare_stages(development)
+    selected = select_best_model(comparison)
     features = get_features(development, selected["feature_set"])
     model = model_configurations()[selected["model"], selected["configuration"]]
 
-    stages = compare_production_stages(model, development, features)
     pipeline = make_model(model, features)
     pipeline.fit(development[features], development["yield"])
     importance = describe_model(pipeline, features)
@@ -98,13 +72,10 @@ def main():
     }])
 
     final.to_csv(RESULTS_FOLDER / "final_test.csv", index=False)
-    stages.to_csv(RESULTS_FOLDER / "production_stages.csv", index=False)
     importance.to_csv(RESULTS_FOLDER / "feature_importance.csv", index=False)
 
     print("Final test")
     print(final.round(5).to_string(index=False))
-    print("\nProduction stages (cross-validation)")
-    print(stages.round(5).to_string(index=False))
     print("\nTop features")
     print(importance.head(5).round(5).to_string(index=False))
 

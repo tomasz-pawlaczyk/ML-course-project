@@ -1,11 +1,12 @@
 from pathlib import Path
 
+import numpy as np
 import pandas as pd
 from sklearn import linear_model
 from sklearn.base import clone
 from sklearn.compose import ColumnTransformer
-from sklearn.metrics import mean_squared_error, r2_score
-from sklearn.pipeline import make_pipeline
+from sklearn.metrics import mean_absolute_error, mean_squared_error, r2_score
+from sklearn.pipeline import Pipeline
 from sklearn.preprocessing import OneHotEncoder, StandardScaler
 from sklearn.tree import DecisionTreeRegressor
 
@@ -39,35 +40,45 @@ PRODUCTION_STAGES = {
 
 def load_data():
     wafers = pd.read_csv(DATA_PATH)
-    splits = pd.read_csv(RESULTS_FOLDER / "lot_splits.csv")
+    columns = (
+        ["lot_id", "wafer_id", "process_date", "yield"]
+        + NUMERICAL_FEATURES + CATEGORICAL_FEATURES
+    )
+    missing_columns = set(columns) - set(wafers.columns)
+    if missing_columns:
+        raise ValueError(f"Missing wafer columns: {sorted(missing_columns)}")
+    wafer_key = ["lot_id", "wafer_id"]
+    if wafers[wafer_key].isna().any().any() or wafers.duplicated(wafer_key).any():
+        raise ValueError("Each wafer must have a unique (lot_id, wafer_id) pair.")
+    lot_sizes = wafers.groupby("lot_id").size()
+    if len(lot_sizes) != 50 or not lot_sizes.eq(25).all():
+        raise ValueError("Expected 50 lots with 25 wafers per lot.")
 
-    if splits["lot_id"].duplicated().any() or set(wafers["lot_id"]) != set(splits["lot_id"]):
-        raise ValueError("lot_splits.csv must contain one assignment per lot. Run 01_load_data.py.")
+    split_path = RESULTS_FOLDER / "lot_splits.csv"
+    if not split_path.is_file():
+        raise FileNotFoundError("Restore the project's original results/lot_splits.csv.")
+    splits = pd.read_csv(split_path)
+    if splits["lot_id"].duplicated().any() or set(splits["lot_id"]) != set(lot_sizes.index):
+        raise ValueError("lot_splits.csv must contain exactly one assignment per lot.")
 
     data = wafers.merge(splits, on="lot_id", validate="many_to_one")
     development = data.loc[data["split"] == "development"]
     test = data.loc[data["split"] == "test"]
-    if (
-        development.empty or test.empty
-        or development["validation_fold"].isna().any()
-        or development["validation_fold"].nunique() != 4
-        or test["validation_fold"].notna().any()
-        or len(development) + len(test) != len(wafers)
-    ):
-        raise ValueError("Expected four development folds and a separate test set.")
-
+    fold_sizes = development.groupby("validation_fold")["lot_id"].nunique().to_dict()
+    if fold_sizes != {1: 10, 2: 10, 3: 10, 4: 10}:
+        raise ValueError("Expected 10 development lots in each of folds 1 to 4.")
+    if len(test) != 250 or test["validation_fold"].notna().any():
+        raise ValueError("Expected 10 separate test lots without a validation fold.")
     return development, test
 
 
-def in_csv_order(data, features):
-    return [column for column in data.columns if column in features]
-
-
 def get_features(data, feature_set):
-    features = NUMERICAL_FEATURES
-    if feature_set == "numeric_and_categorical":
-        features = features + CATEGORICAL_FEATURES
-    return in_csv_order(data, features)
+    feature_sets = {
+        "numeric": NUMERICAL_FEATURES,
+        "numeric_and_categorical": NUMERICAL_FEATURES + CATEGORICAL_FEATURES,
+    }
+    features = feature_sets[feature_set]
+    return [column for column in data.columns if column in features]
 
 
 def model_configurations():
@@ -93,16 +104,19 @@ def make_model(model, features):
     categorical = [column for column in features if column in CATEGORICAL_FEATURES]
     numerical = [column for column in features if column not in CATEGORICAL_FEATURES]
 
-    preprocessing = StandardScaler()
+    # Keep tree thresholds in the original measurement units.
+    numeric_step = "passthrough" if isinstance(model, DecisionTreeRegressor) else StandardScaler()
+    preprocessing = numeric_step
     if categorical:
         preprocessing = ColumnTransformer(
             transformers=[
-                ("num", StandardScaler(), numerical),
+                ("num", numeric_step, numerical),
                 ("cat", OneHotEncoder(handle_unknown="ignore"), categorical),
-            ]
+            ],
+            verbose_feature_names_out=False,
         )
 
-    return make_pipeline(preprocessing, clone(model))
+    return Pipeline([("preprocessing", preprocessing), ("model", clone(model))])
 
 
 def cross_validate_model(model, development, features):
@@ -111,6 +125,7 @@ def cross_validate_model(model, development, features):
     folds = development["validation_fold"]
 
     mse_values = []
+    mae_values = []
     r2_values = []
     for fold in sorted(folds.unique()):
         train_rows = folds != fold
@@ -120,11 +135,15 @@ def cross_validate_model(model, development, features):
         predictions = pipeline.predict(X.loc[val_rows])
 
         mse_values.append(mean_squared_error(y.loc[val_rows], predictions))
+        mae_values.append(mean_absolute_error(y.loc[val_rows], predictions))
         r2_values.append(r2_score(y.loc[val_rows], predictions))
 
+    mean_mse = np.mean(mse_values)
     return {
-        "mean_mse": sum(mse_values) / len(mse_values),
-        "mean_r2": sum(r2_values) / len(r2_values),
+        "mean_mse": mean_mse,
+        "mean_mae": np.mean(mae_values),
+        "sqrt_mean_mse": np.sqrt(mean_mse),
+        "mean_r2": np.mean(r2_values),
     }
 
 
@@ -144,12 +163,6 @@ def compare_models(development, feature_set, available_features=None):
         })
 
     return pd.DataFrame(rows).sort_values("mean_mse")
-
-
-def load_model_comparisons():
-    numeric = pd.read_csv(RESULTS_FOLDER / "model_comparison_numeric.csv")
-    full = pd.read_csv(RESULTS_FOLDER / "model_comparison_all_features.csv")
-    return pd.concat([numeric, full], ignore_index=True)
 
 
 def select_best_model(comparison):

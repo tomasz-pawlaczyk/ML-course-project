@@ -1,53 +1,35 @@
-from pathlib import Path
-
 import pandas as pd
 from sklearn.model_selection import KFold, train_test_split
 
+from wafer_yield import RANDOM_STATE, load_data
 
-work_folder = Path(__file__).resolve().parent
-project_root = work_folder.parent.parent
-csv_path = project_root / "data" / "semiconductor_yield_forecasting_data.csv"
 
-wafers = pd.read_csv(csv_path)
+def main():
+    development, test = load_data()
+    wafers = pd.concat([development, test]).drop(columns=["split", "validation_fold"])
+    print("Dataset shape:", wafers.shape)
+    print("Missing values:", wafers.isna().sum().sum())
+    print("Duplicate rows:", wafers.duplicated().sum())
 
-print("Shape:", wafers.shape)
-print("Missing values:", wafers.isna().sum().sum())
-print("Duplicate rows:", wafers.duplicated().sum())
+    # Reconstruct the original split in memory to check the saved assignments.
+    lot_ids = wafers["lot_id"].drop_duplicates().sort_values().to_numpy()
+    development_lots, test_lots = train_test_split(
+        lot_ids, test_size=0.20, random_state=RANDOM_STATE
+    )
+    if set(test_lots) != set(test["lot_id"]):
+        raise ValueError("The test lots differ from the original split.")
 
-# Split the lot IDs so all wafers from a lot stay together
-lot_ids = wafers["lot_id"].drop_duplicates().sort_values().to_numpy()
-development_lots, test_lots = train_test_split(
-    lot_ids, test_size=0.20, random_state=42
-)
+    folds = KFold(n_splits=4, shuffle=True, random_state=RANDOM_STATE)
+    for fold, (_, val_index) in enumerate(folds.split(development_lots), start=1):
+        saved = development.loc[development["validation_fold"] == fold, "lot_id"]
+        if set(development_lots[val_index]) != set(saved):
+            raise ValueError(f"The lots in validation fold {fold} differ from the original split.")
+        print(f"Validation fold {fold}: {saved.nunique()} lots, {len(saved)} wafers")
 
-print("Development lots:", len(development_lots))
-print("Final test lots:", len(test_lots))
-print("Shared lots:", len(set(development_lots) & set(test_lots)))
+    print(f"Development: {len(development_lots)} lots, {len(development)} wafers")
+    print(f"Test: {len(test_lots)} lots, {len(test)} wafers")
+    print("Verified results/lot_splits.csv")
 
-# Record the validation fold of each development lot
-cv = KFold(n_splits=4, shuffle=True, random_state=42)
-lot_rows = []
 
-for fold_number, (_, val_idx) in enumerate(cv.split(development_lots), start=1):
-    for lot in development_lots[val_idx]:
-        lot_rows.append({
-            "lot_id": lot,
-            "split": "development",
-            "validation_fold": fold_number,
-        })
-
-for lot in test_lots:
-    lot_rows.append({
-        "lot_id": lot,
-        "split": "test",
-        "validation_fold": None,
-    })
-
-lot_splits = pd.DataFrame(lot_rows).sort_values("lot_id")
-lot_splits["validation_fold"] = lot_splits["validation_fold"].astype("Int64")
-
-results_folder = work_folder / "results"
-results_folder.mkdir(exist_ok=True)
-lot_splits.to_csv(results_folder / "lot_splits.csv", index=False)
-
-print("Saved: results/lot_splits.csv")
+if __name__ == "__main__":
+    main()

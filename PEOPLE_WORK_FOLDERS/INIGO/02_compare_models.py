@@ -6,8 +6,8 @@ def main():
     comparison = compare_models(development, "numeric")
     comparison.to_csv(RESULTS_FOLDER / "model_comparison_numeric.csv", index=False)
 
-    print("Development wafers:", len(development))
-    print(comparison[["model", "configuration", "mean_mse", "mean_r2"]].round(5).to_string(index=False))
+    print("Development results with numeric predictors")
+    print(comparison.round(5).to_string(index=False))
     print("Saved: results/model_comparison_numeric.csv")
 
 

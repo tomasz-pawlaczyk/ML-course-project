@@ -1,25 +1,24 @@
-Numeric thresholds in the rules are standardized.
-First split in original units: critical_dimension <= 23.9992
+Numeric thresholds use the original dataset units.
 
-|--- critical_dimension <= -0.30
-|   |--- vth <= -0.73
-|   |   |--- thickness_uniformity <= -0.85
-|   |   |   |--- value: [0.80]
-|   |   |--- thickness_uniformity >  -0.85
-|   |   |   |--- value: [0.65]
-|   |--- vth >  -0.73
-|   |   |--- defect_count <= -0.32
-|   |   |   |--- value: [0.62]
-|   |   |--- defect_count >  -0.32
-|   |   |   |--- value: [0.51]
-|--- critical_dimension >  -0.30
-|   |--- thickness_uniformity <= -0.35
-|   |   |--- vth <= -0.83
-|   |   |   |--- value: [0.45]
-|   |   |--- vth >  -0.83
-|   |   |   |--- value: [0.36]
-|   |--- thickness_uniformity >  -0.35
-|   |   |--- oxide_thickness <= 1.63
-|   |   |   |--- value: [0.32]
-|   |   |--- oxide_thickness >  1.63
-|   |   |   |--- value: [0.22]
+|--- critical_dimension <= 23.99918
+|   |--- vth <= 0.60036
+|   |   |--- thickness_uniformity <= 1.48846
+|   |   |   |--- value: [0.80398]
+|   |   |--- thickness_uniformity >  1.48846
+|   |   |   |--- value: [0.64739]
+|   |--- vth >  0.60036
+|   |   |--- defect_count <= 651.50000
+|   |   |   |--- value: [0.62451]
+|   |   |--- defect_count >  651.50000
+|   |   |   |--- value: [0.50961]
+|--- critical_dimension >  23.99918
+|   |--- thickness_uniformity <= 1.60859
+|   |   |--- vth <= 0.59374
+|   |   |   |--- value: [0.45089]
+|   |   |--- vth >  0.59374
+|   |   |   |--- value: [0.35851]
+|   |--- thickness_uniformity >  1.60859
+|   |   |--- oxide_thickness <= 64.82480
+|   |   |   |--- value: [0.31905]
+|   |   |--- oxide_thickness >  64.82480
+|   |   |   |--- value: [0.21540]
