@@ -1,0 +1,2 @@
+model,configuration,feature_set,n_features,n_test_lots,n_test_wafers,cv_mse,mse,rmse,mae,r2
+Regression tree,max_depth=3,numeric,18,10,250,0.01026312096487034,0.01288716361985103,0.1135216438387457,0.09495793327354031,0.588859292983746

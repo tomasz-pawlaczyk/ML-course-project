@@ -40,7 +40,6 @@ def compare_stages(development):
     best_results = pd.DataFrame(best_models).reset_index(drop=True)
     best_results["baseline_sqrt_mean_mse"] = baseline_rmse(development)
 
-    # The fixed tree is one of the candidates already fitted at each stage.
     fixed_tree = all_results.loc[
         (all_results["model"] == "Regression tree")
         & (all_results["configuration"] == "max_depth=3")
@@ -51,7 +50,6 @@ def compare_stages(development):
     all_results.to_csv(RESULTS_FOLDER / "production_stage_comparison.csv", index=False)
     best_results.to_csv(RESULTS_FOLDER / "production_stages_best.csv", index=False)
 
-    # The electrical stage includes all available predictors.
     full_comparison = all_results.loc[
         all_results["stage"] == "After electrical measurements"
     ].drop(columns="stage")

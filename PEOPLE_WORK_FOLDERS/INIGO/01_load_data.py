@@ -10,8 +10,7 @@ def main():
     print("Dataset shape:", wafers.shape)
     print("Missing values:", wafers.isna().sum().sum())
     print("Duplicate rows:", wafers.duplicated().sum())
-
-    # Reconstruct the original split in memory to check the saved assignments.
+    
     lot_ids = wafers["lot_id"].drop_duplicates().sort_values().to_numpy()
     development_lots, test_lots = train_test_split(
         lot_ids, test_size=0.20, random_state=RANDOM_STATE

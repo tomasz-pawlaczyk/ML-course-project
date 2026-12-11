@@ -1,0 +1,24 @@
+Numeric thresholds use the original dataset units.
+
+|--- critical_dimension <= 23.99918
+|   |--- vth <= 0.60036
+|   |   |--- thickness_uniformity <= 1.48846
+|   |   |   |--- value: [0.80398]
+|   |   |--- thickness_uniformity >  1.48846
+|   |   |   |--- value: [0.64739]
+|   |--- vth >  0.60036
+|   |   |--- defect_count <= 651.50000
+|   |   |   |--- value: [0.62451]
+|   |   |--- defect_count >  651.50000
+|   |   |   |--- value: [0.50961]
+|--- critical_dimension >  23.99918
+|   |--- thickness_uniformity <= 1.60859
+|   |   |--- vth <= 0.59374
+|   |   |   |--- value: [0.45089]
+|   |   |--- vth >  0.59374
+|   |   |   |--- value: [0.35851]
+|   |--- thickness_uniformity >  1.60859
+|   |   |--- oxide_thickness <= 64.82480
+|   |   |   |--- value: [0.31905]
+|   |   |--- oxide_thickness >  64.82480
+|   |   |   |--- value: [0.21540]
