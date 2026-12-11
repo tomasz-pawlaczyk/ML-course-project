@@ -57,9 +57,9 @@ or prove that every notebook executes successfully from start to finish.
 From the repository root, create a new environment if needed:
 
 ```bash
-python3.12 -m venv PEOPLE_WORK_FOLDERS/ENEKO/.venv
-PEOPLE_WORK_FOLDERS/ENEKO/.venv/bin/python -m pip install -r PEOPLE_WORK_FOLDERS/ENEKO/requirements.txt
-PEOPLE_WORK_FOLDERS/ENEKO/.venv/bin/python -m pip check
+python3.12 -m venv code/deep-learning/.venv
+code/deep-learning/.venv/bin/python -m pip install -r code/deep-learning/requirements.txt
+code/deep-learning/.venv/bin/python -m pip check
 ```
 
 These commands target macOS/Linux. In VS Code, select this environment's
@@ -71,7 +71,7 @@ ImageNet weights may require an Internet download on first use.
 ## 3. Paths and experiment selection
 
 Run notebooks from the repository root or one of its subdirectories.
-Root discovery uses `data` and `PEOPLE_WORK_FOLDERS/ENEKO`, rather than
+Root discovery uses `data` and `code/deep-learning`, rather than
 a personal filesystem path.
 
 `experiment_paths.json` selects input directories under `artifacts`:
