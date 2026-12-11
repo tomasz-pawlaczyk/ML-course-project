@@ -15,7 +15,7 @@ from evaluation.metrics import CLASSES, evaluate_predictions
 from evaluation.save_results import load_result, save_result
 
 HERE = Path(__file__).resolve().parent
-sys.path.insert(0, str(HERE.parents[1] / "code" / "data-preprocessing"))
+sys.path.insert(0, str(HERE.parents[2] / "code" / "data-preprocessing"))
 from wafer_load_and_scale import load_split
 
 RESULTS_DIR = HERE / "output" / "training" / "tuning"
